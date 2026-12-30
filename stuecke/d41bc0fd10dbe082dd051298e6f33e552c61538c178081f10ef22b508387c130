@@ -1,0 +1,34 @@
+SONARI: ECHO DER STILLE (Version 0.48.0)
+
+Starten:   EchoDerStille.exe doppelklicken. Keine Installation nötig.
+           Die Datei EchoDerStille.pck muss im selben Ordner bleiben.
+Neueste Version holen: Gibt es eine, steht am Titelbild "Neue Version". Dort laden und neu starten. Dafür braucht es Internet.
+Warnung?   Windows kennt den Herausgeber nicht. "Weitere Informationen" und dann "Trotzdem ausführen" klicken.
+
+Steuerung (alles umstellbar: Menü, Optionen, Steuerung)
+  Pfeiltasten oder WASD   gehen, auswählen
+  Umschalt                rennen
+  R oder F                aufs Radl steigen und wieder absteigen (sobald du eines hast)
+  P                       Fotomodus (am Controller die rechte Schultertaste). Fotos liegen im Ordner Bilder\Sonari
+  Enter oder Leertaste    ansprechen, bestätigen
+  Esc oder Rücktaste      zurück
+  Esc oder M              Menü
+  I oder Q                Erklärung (im Kampf: Attacke oder Kampfregeln), sonst die letzten Gespräche nachlesen,
+                          im Menü bei Team: alle auf einmal versorgen, im Sagenbuch: das nächste, das dir fehlt
+  F11                     Vollbild
+  Controller: einfach anstecken, er wird von selbst erkannt.
+
+Speichern: im Menü oder bei einem Marterl (Bildstock am Weg).
+           Fünf Plätze: am Titelbild unter "Spielstände" laden, kopieren, löschen.
+Challenges: Nuzlocke und andere Regeln beim neuen Spiel oder im Menü einschalten.
+Online:    am Titelbild "Online": mit einem Freund kämpfen oder Sonari tauschen. Einer startet die Lobby und schickt
+           den Code, der andere fügt ihn ein. Beide brauchen dieselbe Version. Fragt die Windows-Firewall, erlauben.
+           Im Code steht deine IP-Adresse, schick ihn nur Leuten, die du kennst.
+Soul Link: am Titelbild "Online", dann "Soul Link": ein eigener Lauf zu zweit, zu dritt oder zu viert. Was ihr im selben Gebiet fangt, ist
+           verbunden, fällt eines, fallen alle. Einer legt den Lauf an und stellt Spieler und Regeln ein, die anderen
+           treten mit dem Code bei.
+           Spielen könnt ihr ihn nur gemeinsam, eure normalen Spielstände bleiben, wie sie sind.
+Spielstand: %APPDATA%\Godot\app_userdata\Echo der Stille   (heißt noch wie früher, damit alte Spielstände weitergehen)
+Ein Update ändert den Spielstand nicht.
+
+Lizenzen: siehe LIZENZEN.txt
