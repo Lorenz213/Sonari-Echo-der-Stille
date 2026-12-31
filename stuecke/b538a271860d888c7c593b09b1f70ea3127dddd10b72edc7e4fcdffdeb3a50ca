@@ -1048,6 +1048,22 @@ y": 672
    ]
   },
   {
+   "x": 21,
+   "y": 18,
+   "wer": "",
+   "t": [
+    "Mikus Fahrrad. Am Lenker hängt eine Klingel ohne Klöppel."
+   ]
+  },
+  {
+   "x": 22,
+   "y": 18,
+   "wer": "",
+   "t": [
+    "Mikus Fahrrad. Am Lenker hängt eine Klingel ohne Klöppel."
+   ]
+  },
+  {
    "x": 8,
    "y": 20,
    "wer": "",
@@ -1061,6 +1077,14 @@ y": 672
    "wer": "",
    "t": [
     "Der Briefkasten ist seit Wochen nicht geleert worden."
+   ],
+   "nach": [
+    [
+     "kap10_ende",
+     [
+      "Der Briefkasten ist leer. Opa hat die Post von einem Vierteljahr auf einmal gelesen."
+     ]
+    ]
    ]
   },
   {
@@ -1452,32 +1476,6 @@ y": 672
    "wer": "",
    "t": [
     "Brennholz, nach Größe sortiert. Opa nimmt so etwas sehr ernst."
-   ],
-   "seite": true
-  },
-  {
-   "x": 21,
-   "y": 18,
-   "wer": "",
-   "t": [
-    "Mikus Fahrrad. Am Lenker hängt eine Klingel ohne Klöppel."
-   ],
-   "seite": true
-  },
-  {
-   "x": 22,
-   "y": 18,
-   "wer": "",
-   "t": [
-    "Mikus Fahrrad. Am Lenker hängt eine Klingel ohne Klöppel."
-   ]
-  },
-  {
-   "x": 23,
-   "y": 18,
-   "wer": "",
-   "t": [
-    "Mikus Fahrrad. Am Lenker hängt eine Klingel ohne Klöppel."
    ],
    "seite": true
   },
@@ -2020,7 +2018,27 @@ y": 672
    "portrait": "eric",
    "skript": "eric_daheim",
    "wenn": "kap10_ende",
-   "zeit": "tag"
+   "zeit": "tag",
+   "weg": [
+    [
+     "ei1",
+     "ei_da"
+    ]
+   ]
+  },
+  {
+   "id": "klimpi_d",
+   "bild": "echo_zieserl",
+   "x": 29,
+   "y": 23,
+   "blick": "s",
+   "wandert": true,
+   "skript": "klimpi_dorf",
+   "wenn": "ei_da",
+   "zeit": "tag",
+   "t": [
+    ""
+   ]
   },
   {
    "id": "weyr_d",
@@ -2661,8 +2679,8 @@ y": 672
   },
   {
    "img": "fahrrad",
-   "x": 344,
-   "y": 306
+   "x": 224,
+   "y": 338
   },
   {
    "img": "briefkasten",
@@ -4311,129 +4329,139 @@ y": 672
    "y": 318
   },
   {
-   "img": "gras1",
-   "x": 240,
+   "img": "blume_gelb",
+   "x": 496,
    "y": 335
   },
   {
-   "img": "blume_gelb",
-   "x": 497,
-   "y": 334
+   "img": "gras3",
+   "x": 657,
+   "y": 335
   },
   {
    "img": "gras3",
-   "x": 561,
-   "y": 332
+   "x": 449,
+   "y": 351
+  },
+  {
+   "img": "gras1",
+   "x": 512,
+   "y": 350
   },
   {
    "img": "gras2",
-   "x": 657,
-   "y": 334
-  },
-  {
-   "img": "gras2",
-   "x": 481,
+   "x": 513,
    "y": 394
   },
   {
    "img": "gras3",
-   "x": 512,
+   "x": 576,
    "y": 398
   },
   {
    "img": "gras1",
-   "x": 210,
+   "x": 226,
    "y": 411
   },
   {
    "img": "gras3",
-   "x": 450,
+   "x": 466,
    "y": 413
   },
   {
-   "img": "gras3",
-   "x": 529,
-   "y": 414
+   "img": "gras2",
+   "x": 514,
+   "y": 412
   },
   {
-   "img": "gras3",
-   "x": 562,
-   "y": 414
+   "img": "gras2",
+   "x": 657,
+   "y": 409
   },
   {
-   "img": "gras1",
-   "x": 640,
-   "y": 411
-  },
-  {
-   "img": "blume_rot",
-   "x": 65,
+   "img": "gras2",
+   "x": 97,
    "y": 428
   },
   {
    "img": "gras1",
-   "x": 81,
+   "x": 241,
    "y": 427
   },
   {
-   "img": "gras3",
-   "x": 209,
-   "y": 430
-  },
-  {
-   "img": "blume_rot",
-   "x": 82,
-   "y": 443
-  },
-  {
-   "img": "gras2",
-   "x": 194,
-   "y": 446
-  },
-  {
-   "img": "gras1",
-   "x": 210,
+   "img": "blume_weiss",
+   "x": 144,
    "y": 447
   },
   {
-   "img": "gras1",
-   "x": 289,
-   "y": 443
-  },
-  {
    "img": "gras3",
-   "x": 690,
+   "x": 226,
+   "y": 444
+  },
+  {
+   "img": "blume_weiss",
+   "x": 322,
    "y": 443
   },
   {
-   "img": "blume_rot",
-   "x": 32,
+   "img": "blume_gelb",
+   "x": 81,
+   "y": 462
+  },
+  {
+   "img": "gras1",
+   "x": 176,
+   "y": 461
+  },
+  {
+   "img": "gras1",
+   "x": 690,
    "y": 459
   },
   {
    "img": "blume_weiss",
-   "x": 337,
-   "y": 463
-  },
-  {
-   "img": "blume_weiss",
-   "x": 290,
+   "x": 322,
    "y": 478
   },
   {
-   "img": "gras3",
-   "x": 65,
-   "y": 495
-  },
-  {
-   "img": "gras1",
-   "x": 690,
-   "y": 489
+   "img": "blume_gelb",
+   "x": 688,
+   "y": 476
   },
   {
    "img": "gras2",
-   "x": 49,
-   "y": 524
+   "x": 82,
+   "y": 494
+  },
+  {
+   "img": "gras1",
+   "x": 178,
+   "y": 495
+  },
+  {
+   "img": "gras3",
+   "x": 689,
+   "y": 492
+  },
+  {
+   "img": "gras1",
+   "x": 34,
+   "y": 505
+  },
+  {
+   "img": "gras1",
+   "x": 64,
+   "y": 509
+  },
+  {
+   "img": "gras2",
+   "x": 65,
+   "y": 523
+  },
+  {
+   "img": "gras2",
+   "x": 80,
+   "y": 526
   },
   {
    "img": "gras2",
@@ -5171,9 +5199,9 @@ y": 672
   "##..#...................................#...##",
   "##............#..........#..................##",
   "##......#####.########......#####.#######...##",
-  "##..###.#####.##########..#.#####.#######..###",
+  "##..###.#####.#######.....#.#####.#######..###",
   "##......##.##.###.####......##.######.###...##",
-  "##..#...#...##...........###.....#......#.#.##",
+  "##..#...#...####.........###.....#......#.#.##",
   "#.......#..........###...........####..###....",
   "..............................................",
   "..............................................",
@@ -5302,7 +5330,7 @@ y": 672
   "..............................................",
   ".............................................."
  ]
-} {
+}      {
  "musik": "dorf",
  "innen": false,
  "texte": [
@@ -5763,6 +5791,22 @@ y": 672
    ]
   },
   {
+   "x": 21,
+   "y": 18,
+   "wer": "",
+   "t": [
+    "Mikus Fahrrad. Am Lenker hängt eine Klingel ohne Klöppel."
+   ]
+  },
+  {
+   "x": 22,
+   "y": 18,
+   "wer": "",
+   "t": [
+    "Mikus Fahrrad. Am Lenker hängt eine Klingel ohne Klöppel."
+   ]
+  },
+  {
    "x": 8,
    "y": 20,
    "wer": "",
@@ -5776,6 +5820,14 @@ y": 672
    "wer": "",
    "t": [
     "Der Briefkasten ist seit Wochen nicht geleert worden."
+   ],
+   "nach": [
+    [
+     "kap10_ende",
+     [
+      "Der Briefkasten ist leer. Opa hat die Post von einem Vierteljahr auf einmal gelesen."
+     ]
+    ]
    ]
   },
   {
@@ -6167,32 +6219,6 @@ y": 672
    "wer": "",
    "t": [
     "Brennholz, nach Größe sortiert. Opa nimmt so etwas sehr ernst."
-   ],
-   "seite": true
-  },
-  {
-   "x": 21,
-   "y": 18,
-   "wer": "",
-   "t": [
-    "Mikus Fahrrad. Am Lenker hängt eine Klingel ohne Klöppel."
-   ],
-   "seite": true
-  },
-  {
-   "x": 22,
-   "y": 18,
-   "wer": "",
-   "t": [
-    "Mikus Fahrrad. Am Lenker hängt eine Klingel ohne Klöppel."
-   ]
-  },
-  {
-   "x": 23,
-   "y": 18,
-   "wer": "",
-   "t": [
-    "Mikus Fahrrad. Am Lenker hängt eine Klingel ohne Klöppel."
    ],
    "seite": true
   },
@@ -6735,7 +6761,27 @@ y": 672
    "portrait": "eric",
    "skript": "eric_daheim",
    "wenn": "kap10_ende",
-   "zeit": "tag"
+   "zeit": "tag",
+   "weg": [
+    [
+     "ei1",
+     "ei_da"
+    ]
+   ]
+  },
+  {
+   "id": "klimpi_d",
+   "bild": "echo_zieserl",
+   "x": 29,
+   "y": 23,
+   "blick": "s",
+   "wandert": true,
+   "skript": "klimpi_dorf",
+   "wenn": "ei_da",
+   "zeit": "tag",
+   "t": [
+    ""
+   ]
   },
   {
    "id": "weyr_d",
@@ -7347,8 +7393,8 @@ y": 672
   },
   {
    "img": "fahrrad_w",
-   "x": 344,
-   "y": 306
+   "x": 224,
+   "y": 338
   },
   {
    "img": "briefkasten_w",
@@ -8997,129 +9043,139 @@ y": 672
    "y": 318
   },
   {
-   "img": "gras1",
-   "x": 240,
+   "img": "blume_gelb",
+   "x": 496,
    "y": 335
   },
   {
-   "img": "blume_gelb",
-   "x": 497,
-   "y": 334
+   "img": "gras3",
+   "x": 657,
+   "y": 335
   },
   {
    "img": "gras3",
-   "x": 561,
-   "y": 332
+   "x": 449,
+   "y": 351
+  },
+  {
+   "img": "gras1",
+   "x": 512,
+   "y": 350
   },
   {
    "img": "gras2",
-   "x": 657,
-   "y": 334
-  },
-  {
-   "img": "gras2",
-   "x": 481,
+   "x": 513,
    "y": 394
   },
   {
    "img": "gras3",
-   "x": 512,
+   "x": 576,
    "y": 398
   },
   {
    "img": "gras1",
-   "x": 210,
+   "x": 226,
    "y": 411
   },
   {
    "img": "gras3",
-   "x": 450,
+   "x": 466,
    "y": 413
   },
   {
-   "img": "gras3",
-   "x": 529,
-   "y": 414
+   "img": "gras2",
+   "x": 514,
+   "y": 412
   },
   {
-   "img": "gras3",
-   "x": 562,
-   "y": 414
+   "img": "gras2",
+   "x": 657,
+   "y": 409
   },
   {
-   "img": "gras1",
-   "x": 640,
-   "y": 411
-  },
-  {
-   "img": "blume_rot",
-   "x": 65,
+   "img": "gras2",
+   "x": 97,
    "y": 428
   },
   {
    "img": "gras1",
-   "x": 81,
+   "x": 241,
    "y": 427
   },
   {
-   "img": "gras3",
-   "x": 209,
-   "y": 430
-  },
-  {
-   "img": "blume_rot",
-   "x": 82,
-   "y": 443
-  },
-  {
-   "img": "gras2",
-   "x": 194,
-   "y": 446
-  },
-  {
-   "img": "gras1",
-   "x": 210,
+   "img": "blume_weiss",
+   "x": 144,
    "y": 447
   },
   {
-   "img": "gras1",
-   "x": 289,
-   "y": 443
-  },
-  {
    "img": "gras3",
-   "x": 690,
+   "x": 226,
+   "y": 444
+  },
+  {
+   "img": "blume_weiss",
+   "x": 322,
    "y": 443
   },
   {
-   "img": "blume_rot",
-   "x": 32,
+   "img": "blume_gelb",
+   "x": 81,
+   "y": 462
+  },
+  {
+   "img": "gras1",
+   "x": 176,
+   "y": 461
+  },
+  {
+   "img": "gras1",
+   "x": 690,
    "y": 459
   },
   {
    "img": "blume_weiss",
-   "x": 337,
-   "y": 463
-  },
-  {
-   "img": "blume_weiss",
-   "x": 290,
+   "x": 322,
    "y": 478
   },
   {
-   "img": "gras3",
-   "x": 65,
-   "y": 495
-  },
-  {
-   "img": "gras1",
-   "x": 690,
-   "y": 489
+   "img": "blume_gelb",
+   "x": 688,
+   "y": 476
   },
   {
    "img": "gras2",
-   "x": 49,
-   "y": 524
+   "x": 82,
+   "y": 494
+  },
+  {
+   "img": "gras1",
+   "x": 178,
+   "y": 495
+  },
+  {
+   "img": "gras3",
+   "x": 689,
+   "y": 492
+  },
+  {
+   "img": "gras1",
+   "x": 34,
+   "y": 505
+  },
+  {
+   "img": "gras1",
+   "x": 64,
+   "y": 509
+  },
+  {
+   "img": "gras2",
+   "x": 65,
+   "y": 523
+  },
+  {
+   "img": "gras2",
+   "x": 80,
+   "y": 526
   },
   {
    "img": "gras2",
@@ -9857,9 +9913,9 @@ y": 672
   "##..#...................................#...##",
   "##............#..........#..................##",
   "##......#####.########......#####.#######...##",
-  "##..###.#####.##########..#.#####.#######..###",
+  "##..###.#####.#######.....#.#####.#######..###",
   "##......##.##.###.####......##.######.###...##",
-  "##..#...#...##...........###.....#......#.#.##",
+  "##..#...#...####.........###.....#......#.#.##",
   "#.......#..........###...........####..###....",
   "..............................................",
   "..............................................",
@@ -9988,7 +10044,853 @@ y": 672
   "..............................................",
   ".............................................."
  ]
-} {
+}      {
+ "musik": "dom",
+ "innen": true,
+ "texte": [
+  {
+   "x": 12,
+   "y": 10,
+   "wer": "",
+   "t": [
+    "Ein leerer Sarg für die Führung. Innen hat jemand mit Kuli hineingeschrieben: „Unbequem. Zwei Sterne.“"
+   ]
+  },
+  {
+   "x": 13,
+   "y": 10,
+   "wer": "",
+   "t": [
+    "Ein leerer Sarg für die Führung. Innen hat jemand mit Kuli hineingeschrieben: „Unbequem. Zwei Sterne.“"
+   ]
+  },
+  {
+   "x": 14,
+   "y": 10,
+   "wer": "",
+   "t": [
+    "Ein leerer Sarg für die Führung. Innen hat jemand mit Kuli hineingeschrieben: „Unbequem. Zwei Sterne.“"
+   ]
+  },
+  {
+   "x": 6,
+   "y": 2,
+   "wer": "",
+   "t": [
+    "Ein Seitenaltar. Zwölf Kerzen brennen, für jeden Besucher von heute eine. Die dreizehnte ist aus. Der Docht raucht noch."
+   ]
+  },
+  {
+   "x": 7,
+   "y": 2,
+   "wer": "",
+   "t": [
+    "Ein Seitenaltar. Zwölf Kerzen brennen, für jeden Besucher von heute eine. Die dreizehnte ist aus. Der Docht raucht noch."
+   ]
+  },
+  {
+   "x": 8,
+   "y": 2,
+   "wer": "",
+   "t": [
+    "Ein Seitenaltar. Zwölf Kerzen brennen, für jeden Besucher von heute eine. Die dreizehnte ist aus. Der Docht raucht noch."
+   ]
+  },
+  {
+   "x": 11,
+   "y": 6,
+   "wer": "",
+   "t": [
+    "Ein Kerzenständer. Die Flammen neigen sich alle zur Stiege, als würde dort jemand einatmen."
+   ]
+  }
+ ],
+ "warps": [
+  {
+   "x": 8,
+   "y": 12,
+   "ziel": "wien",
+   "zx": 55,
+   "zy": 38,
+   "blick": "f",
+   "matte": true
+  },
+  {
+   "x": 13,
+   "y": 2,
+   "ziel": "kat_gang",
+   "zx": 4,
+   "zy": 4,
+   "blick": "f",
+   "tuer": true,
+   "blatt": {
+    "x": 200,
+    "y": -18,
+    "w": 32,
+    "h": 50,
+    "offen": true,
+    "bild": "",
+    "linie": 32
+   }
+  }
+ ],
+ "npcs": [
+  {
+   "id": "kat_mesnerin",
+   "bild": "nb_oma",
+   "x": 12,
+   "y": 4,
+   "blick": "s",
+   "skript": "kat_mesnerin"
+  }
+ ],
+ "trigger": [],
+ "spawns": {},
+ "titel": "Dom zu St. Stephan",
+ "rand": [
+  10,
+  34,
+  10,
+  9
+ ],
+ "buntglas": [
+  [
+   4,
+   -22
+  ],
+  [
+   34,
+   -22
+  ],
+  [
+   212,
+   -22
+  ],
+  [
+   242,
+   -22
+  ]
+ ],
+ "dunkel": "#8088b4",
+ "kampfort": "gang",
+ "tritt": "stein",
+ "allein": 1,
+ "sperren": [
+  {
+   "x0": 13,
+   "y0": 2,
+   "x1": 13,
+   "y1": 2,
+   "bis": "kat1",
+   "t": [
+    "Eine schmale Tür, dahinter eine Stiege. Ein Schild: „Nur mit Führung.“ Von unten zieht es kalt herauf."
+   ]
+  }
+ ],
+ "beginn": [
+  {
+   "id": "kat_ende",
+   "wenn": "kat_drei_auf",
+   "bis": "kat_fertig"
+  },
+  {
+   "id": "kat_erst",
+   "bis": "kat_da"
+  }
+ ],
+ "name": "kat_dom",
+ "w": 17,
+ "h": 13,
+ "objekte": [
+  {
+   "img": "altar",
+   "x": 93,
+   "y": 48
+  },
+  {
+   "img": "kerzen",
+   "x": 76,
+   "y": 48
+  },
+  {
+   "img": "kerzen",
+   "x": 140,
+   "y": 48
+  },
+  {
+   "img": "kirchenbank",
+   "x": 31,
+   "y": 112
+  },
+  {
+   "img": "kirchenbank",
+   "x": 31,
+   "y": 144
+  },
+  {
+   "img": "kirchenbank",
+   "x": 31,
+   "y": 176
+  },
+  {
+   "img": "pfeiler",
+   "x": -7,
+   "y": 96
+  },
+  {
+   "img": "pfeiler",
+   "x": 249,
+   "y": 96
+  },
+  {
+   "img": "pfeiler",
+   "x": -7,
+   "y": 160
+  },
+  {
+   "img": "pfeiler",
+   "x": 249,
+   "y": 160
+  },
+  {
+   "img": "kerzen",
+   "x": 172,
+   "y": 112
+  },
+  {
+   "img": "sarg",
+   "x": 191,
+   "y": 176
+  },
+  {
+   "img": "blumentopf",
+   "x": 14,
+   "y": 192
+  }
+ ],
+ "lichter": [
+  {
+   "x": 17,
+   "y": 44,
+   "r": 34,
+   "c": "c8b0ff",
+   "fenster": true
+  },
+  {
+   "x": 47,
+   "y": 44,
+   "r": 34,
+   "c": "c8b0ff",
+   "fenster": true
+  },
+  {
+   "x": 225,
+   "y": 44,
+   "r": 34,
+   "c": "c8b0ff",
+   "fenster": true
+  },
+  {
+   "x": 255,
+   "y": 44,
+   "r": 34,
+   "c": "c8b0ff",
+   "fenster": true
+  },
+  {
+   "x": 100,
+   "y": 5,
+   "r": 40,
+   "c": "ffb858"
+  },
+  {
+   "x": 136,
+   "y": 5,
+   "r": 40,
+   "c": "ffb858"
+  },
+  {
+   "x": 87,
+   "y": 10,
+   "r": 52,
+   "c": "ffb050"
+  },
+  {
+   "x": 151,
+   "y": 10,
+   "r": 52,
+   "c": "ffb050"
+  },
+  {
+   "x": 183,
+   "y": 74,
+   "r": 52,
+   "c": "ffb050"
+  },
+  {
+   "x": 88,
+   "y": 34,
+   "r": 60,
+   "c": "ffc070"
+  },
+  {
+   "x": 152,
+   "y": 34,
+   "r": 60,
+   "c": "ffc070"
+  },
+  {
+   "x": 184,
+   "y": 96,
+   "r": 56,
+   "c": "ffc070"
+  },
+  {
+   "x": 40,
+   "y": 50,
+   "r": 44,
+   "c": "8ca8e8"
+  },
+  {
+   "x": 240,
+   "y": 50,
+   "r": 44,
+   "c": "8ca8e8"
+  }
+ ],
+ "solid": [
+  "#################",
+  "#################",
+  ".....#####.......",
+  ".................",
+  ".................",
+  "#...............#",
+  "..####.....#.....",
+  ".................",
+  "..####...........",
+  "#...............#",
+  "..####......###..",
+  ".#...............",
+  "................."
+ ],
+ "boden": [
+  "WWWWWWWWWWWWWWWWW",
+  "WWWWWWWWWWWWWWWWW",
+  ".................",
+  ".................",
+  ".......ttt.......",
+  ".......ttt.......",
+  ".......ttt.......",
+  ".......ttt.......",
+  ".......ttt.......",
+  ".......ttt.......",
+  ".......ttt.......",
+  ".......ttt.......",
+  "................."
+ ],
+ "zone": [
+  ".................",
+  ".................",
+  ".................",
+  ".................",
+  ".................",
+  ".................",
+  ".................",
+  ".................",
+  ".................",
+  ".................",
+  ".................",
+  ".................",
+  "................."
+ ]
+}        {
+ "musik": "katakomben",
+ "innen": true,
+ "texte": [
+  {
+   "x": 4,
+   "y": 10,
+   "wer": "",
+   "t": [
+    ""
+   ],
+   "skript": "kat_ton1"
+  },
+  {
+   "x": 26,
+   "y": 9,
+   "wer": "",
+   "t": [
+    ""
+   ],
+   "skript": "kat_ton2"
+  },
+  {
+   "x": 12,
+   "y": 21,
+   "wer": "",
+   "t": [
+    ""
+   ],
+   "skript": "kat_ton3"
+  },
+  {
+   "x": 26,
+   "y": 18,
+   "wer": "",
+   "t": [
+    ""
+   ],
+   "skript": "kat_leiter"
+  },
+  {
+   "x": 23,
+   "y": 17,
+   "wer": "",
+   "t": [
+    "Eine Steinplatte. Die Schrift ist abgetreten, nur eine Zeile kann man noch lesen: „Alles ist hin.“"
+   ]
+  },
+  {
+   "x": 24,
+   "y": 17,
+   "wer": "",
+   "t": [
+    "Eine Steinplatte. Die Schrift ist abgetreten, nur eine Zeile kann man noch lesen: „Alles ist hin.“"
+   ]
+  },
+  {
+   "x": 25,
+   "y": 17,
+   "wer": "",
+   "t": [
+    "Eine Steinplatte. Die Schrift ist abgetreten, nur eine Zeile kann man noch lesen: „Alles ist hin.“"
+   ]
+  }
+ ],
+ "warps": [
+  {
+   "x": 4,
+   "y": 2,
+   "ziel": "kat_dom",
+   "zx": 13,
+   "zy": 3,
+   "blick": "f",
+   "tuer": true,
+   "blatt": {
+    "x": 56,
+    "y": -18,
+    "w": 32,
+    "h": 50,
+    "offen": true,
+    "bild": "",
+    "linie": 32
+   }
+  }
+ ],
+ "npcs": [],
+ "trigger": [],
+ "spawns": {
+  "n": [
+   [
+    "gullino",
+    34,
+    14,
+    17
+   ],
+   [
+    "quallaun",
+    30,
+    14,
+    17
+   ],
+   [
+    "habergeist",
+    22,
+    15,
+    18
+   ],
+   [
+    "fadinand",
+    14,
+    14,
+    17
+   ]
+  ]
+ },
+ "titel": "Unter dem Stephansplatz",
+ "rand": [
+  10,
+  34,
+  10,
+  9
+ ],
+ "kampfort": "gang",
+ "tritt": "stein",
+ "schleier": {
+  "farbe": "#07050e",
+  "sicht": 26
+ },
+ "dunkel": "#c8c0d4",
+ "allein": 1,
+ "katakomben": {
+  "dinge": [
+   [
+    4,
+    10,
+    "kat_ton1"
+   ],
+   [
+    26,
+    9,
+    "kat_ton2"
+   ],
+   [
+    12,
+    21,
+    "kat_ton3"
+   ]
+  ],
+  "ziel": [
+   26,
+   19
+  ],
+  "hinaus": [
+   4,
+   3
+  ]
+ },
+ "echos": [
+  {
+   "x": 4,
+   "y": 10,
+   "art": "fund",
+   "bis": "kat_ton1"
+  },
+  {
+   "x": 26,
+   "y": 9,
+   "art": "fund",
+   "bis": "kat_ton2"
+  },
+  {
+   "x": 12,
+   "y": 21,
+   "art": "fund",
+   "bis": "kat_ton3"
+  }
+ ],
+ "funde": [
+  {
+   "id": "kat_gang_14_6",
+   "x": 14,
+   "y": 6,
+   "ding": "hallball",
+   "n": 3,
+   "offen": true
+  },
+  {
+   "id": "kat_gang_16_14",
+   "x": 16,
+   "y": 14,
+   "ding": "almtee",
+   "n": 2,
+   "offen": true
+  },
+  {
+   "id": "kat_gang_27_6",
+   "x": 27,
+   "y": 6,
+   "ding": "geist",
+   "n": 1,
+   "offen": true
+  },
+  {
+   "id": "kat_gang_14_22",
+   "x": 14,
+   "y": 22,
+   "ding": "nachtball",
+   "n": 4,
+   "offen": true
+  }
+ ],
+ "beginn": [
+  {
+   "id": "kat_unten",
+   "bis": "kat_unten"
+  }
+ ],
+ "name": "kat_gang",
+ "w": 31,
+ "h": 24,
+ "objekte": [
+  {
+   "img": "kat_gloeckerl",
+   "x": 64,
+   "y": 176
+  },
+  {
+   "img": "kat_becken",
+   "x": 413,
+   "y": 160
+  },
+  {
+   "img": "kat_pfeife",
+   "x": 188,
+   "y": 352
+  },
+  {
+   "img": "gruftstein",
+   "x": 369,
+   "y": 288
+  },
+  {
+   "img": "knochenhaufen",
+   "x": 28,
+   "y": 224
+  },
+  {
+   "img": "knochenhaufen",
+   "x": 92,
+   "y": 176
+  },
+  {
+   "img": "knochenhaufen",
+   "x": 444,
+   "y": 208
+  },
+  {
+   "img": "knochenhaufen",
+   "x": 140,
+   "y": 368
+  },
+  {
+   "img": "knochenhaufen",
+   "x": 252,
+   "y": 336
+  },
+  {
+   "img": "knochenhaufen",
+   "x": 444,
+   "y": 336
+  }
+ ],
+ "lichter": [],
+ "solid": [
+  "###############################",
+  "###############################",
+  "####.##########################",
+  "##.....########################",
+  "##..........................###",
+  "##..........................###",
+  "##########..##..###..#####..###",
+  "##########..##..###..##########",
+  "##########..##..###..##########",
+  "##########..#######..##...#..##",
+  "##..#.####..#######..........##",
+  "##.....###..#######..........##",
+  "##..........#######..##.....###",
+  "###.........#######..##########",
+  "###..##########..##..##########",
+  "###..##########..##..##########",
+  "###..##########..##..##......##",
+  "###....................###...##",
+  "###.......................#..##",
+  "############..#########......##",
+  "#########.......#######.....###",
+  "#########...#....##############",
+  "##########.......##############",
+  "###############################"
+ ],
+ "boden": [
+  "WWWWWWWWWWWWWWWWWWWWWWWWWWWWWWW",
+  "WWWWWWWWWWWWWWWWWWWWWWWWWWWWWWW",
+  "...............................",
+  "...............................",
+  "...............................",
+  "...............................",
+  "...............................",
+  "...............................",
+  "...............................",
+  "...............................",
+  "...............................",
+  "...............................",
+  "...............................",
+  "...............................",
+  "...............................",
+  "...............................",
+  "...............................",
+  "...............................",
+  "...............................",
+  "...............................",
+  "...............................",
+  "...............................",
+  "...............................",
+  "..............................."
+ ],
+ "zone": [
+  "...............................",
+  "...............................",
+  "...............................",
+  "...............................",
+  "................nnn...nnn......",
+  "................nnn...nnn......",
+  "...............................",
+  "...............................",
+  "..........nn...................",
+  "..........nn...................",
+  "..........nn...................",
+  "........................nnn....",
+  "........................nnn....",
+  "...................nn..........",
+  "...nn..............nn..........",
+  "...nn..............nn..........",
+  "...nn..........................",
+  ".......nnnnn...................",
+  ".......nnnnn...................",
+  "...............................",
+  "...............................",
+  "...............................",
+  "...............................",
+  "..............................."
+ ]
+}      {
+ "musik": "katakomben",
+ "innen": true,
+ "texte": [
+  {
+   "x": 3,
+   "y": 4,
+   "wer": "",
+   "t": [
+    ""
+   ],
+   "skript": "kat_hinauf"
+  }
+ ],
+ "warps": [],
+ "npcs": [
+  {
+   "id": "kat_augustin",
+   "bild": "kat_schatten",
+   "x": 10,
+   "y": 7,
+   "blick": "b",
+   "bis": "kat_lied",
+   "skript": "kat_augustin"
+  }
+ ],
+ "trigger": [],
+ "spawns": {},
+ "titel": "Die Grube",
+ "rand": [
+  10,
+  34,
+  10,
+  9
+ ],
+ "kampfort": "gang",
+ "tritt": "stein",
+ "dunkel": "#7c84b4",
+ "allein": 1,
+ "beginn": [
+  {
+   "id": "kat_grube_da",
+   "bis": "kat_grube_da"
+  }
+ ],
+ "name": "kat_grube",
+ "w": 17,
+ "h": 12,
+ "objekte": [
+  {
+   "img": "kat_leiter",
+   "x": 48,
+   "y": 80
+  },
+  {
+   "img": "knochenhaufen",
+   "x": 28,
+   "y": 160
+  },
+  {
+   "img": "knochenhaufen",
+   "x": 204,
+   "y": 96
+  },
+  {
+   "img": "knochenhaufen",
+   "x": 220,
+   "y": 160
+  },
+  {
+   "img": "knochenhaufen",
+   "x": 92,
+   "y": 176
+  },
+  {
+   "img": "knochenhaufen",
+   "x": 156,
+   "y": 80
+  }
+ ],
+ "lichter": [
+  {
+   "x": 56,
+   "y": 60,
+   "r": 60,
+   "c": "8ca8e8"
+  },
+  {
+   "x": 168,
+   "y": 116,
+   "r": 70,
+   "c": "7c90d8"
+  }
+ ],
+ "solid": [
+  "#################",
+  "#################",
+  "#################",
+  "#################",
+  "##.#......#....##",
+  "#............#..#",
+  "##.............##",
+  "##.............##",
+  "##.............##",
+  "###...........###",
+  "##....#........##",
+  "#################"
+ ],
+ "boden": [
+  "WWWWWWWWWWWWWWWWW",
+  "WWWWWWWWWWWWWWWWW",
+  ".................",
+  ".................",
+  ".................",
+  ".................",
+  ".................",
+  ".................",
+  ".................",
+  ".................",
+  ".................",
+  "................."
+ ],
+ "zone": [
+  ".................",
+  ".................",
+  ".................",
+  ".................",
+  ".................",
+  ".................",
+  ".................",
+  ".................",
+  ".................",
+  ".................",
+  ".................",
+  "................."
+ ]
+}             {
  "musik": "keller",
  "innen": true,
  "texte": [
@@ -14225,7 +15127,12 @@ y": 672
     "Maxi: Du warst auch da? In der 8A? Dann hast du ja überlebt!",
     "Maxi/froh: Sag, stimmt es, dass man den Stoff nachher nie wieder braucht? Sag bitte ja."
    ],
-   "zeit": "tag"
+   "zeit": "tag",
+   "fort": [
+    "su_ende",
+    "nie",
+    "tag"
+   ]
   },
   {
    "id": "km_bub",
@@ -14234,6 +15141,11 @@ y": 672
    "y": 17,
    "blick": "b",
    "zeit": "tag",
+   "fort": [
+    "su_ende",
+    "nie",
+    "tag"
+   ],
    "t": [
     "Bub: Siebenunddreißig Mal daneben. Ich will den Weltrekord.",
     "Bub/froh: Nicht im Treffen. Im Danebenwerfen. Da ist die Konkurrenz kleiner."
@@ -14246,6 +15158,11 @@ y": 672
    "y": 20,
    "blick": "l",
    "zeit": "tag",
+   "fort": [
+    "su_ende",
+    "nie",
+    "tag"
+   ],
    "t": [
     "Mädchen: Neunzehn beide. Seit Dienstag.",
     "Mädchen/ernst: Keine von uns kann verlieren. Also spielen wir so lang, bis wir die Matura haben."
@@ -14258,6 +15175,11 @@ y": 672
    "y": 20,
    "blick": "s",
    "zeit": "tag",
+   "fort": [
+    "su_ende",
+    "nie",
+    "tag"
+   ],
    "t": [
     "Schülerin: Der Ball ist eigentlich eine Kastanie. Der richtige liegt am Dach. Alle richtigen liegen am Dach."
    ]
@@ -14269,7 +15191,195 @@ y": 672
    "y": 11,
    "blick": "l",
    "zeit": "tag",
+   "fort": [
+    "su_ende",
+    "nie",
+    "tag"
+   ],
    "skript": "pater_garten"
+  },
+  {
+   "id": "le_schwarz",
+   "bild": "schwarz",
+   "x": 38,
+   "y": 17,
+   "blick": "l",
+   "rufer": {
+    "fragt": "Schwarz: Magst du kämpfen? Ganz ohne Stress.",
+    "nein": [
+     "Schwarz/froh: Passt. Ich lauf dir nicht davon. Ich lauf generell ungern."
+    ],
+    "name": "Schwarz",
+    "bild": "schwarz",
+    "team": [
+     [
+      "muskelkater",
+      11
+     ],
+     [
+      "kikerzack",
+      12
+     ],
+     [
+      "rotorix",
+      13
+     ]
+    ],
+    "geld": 140,
+    "vor": [
+     "Schwarz/froh: Servas! Turnsaal ist zu, Physiksaal ist zu, Sonne scheint. Besser wird der Tag nicht mehr.",
+     "Schwarz: Alles fällt mit neun Komma acht eins. Du auch, ich auch. Da braucht man sich nicht stressen."
+    ],
+    "sieg": [
+     "Schwarz/froh: Na bitte! Sauber! Wer verliert, verliert. Hat trotzdem Spaß gemacht."
+    ],
+    "sicht": 0,
+    "musik": "kampf"
+   },
+   "t": [
+    "Schwarz: Weißt du, was der Trick ist? Nicht verkrampfen. Beim Werfen, beim Kämpfen, bei der Matura.",
+    "Schwarz/froh: Und wenn du doch verkrampfst, ist es auch wurscht. Dann probierst du es halt noch einmal."
+   ],
+   "nach": [
+    [
+     "su_fertig",
+     [
+      "Schwarz: Heut sind alle so ausgeschlafen. Unheimlich, oder? Ich bin immer ausgeschlafen, mir fällt das gar nicht auf."
+     ]
+    ]
+   ],
+   "zeit": "tag",
+   "fort": [
+    "su_alle",
+    "nie",
+    "tag"
+   ]
+  },
+  {
+   "id": "le_olf",
+   "bild": "olf",
+   "x": 37,
+   "y": 24,
+   "blick": "f",
+   "zeit": "tag",
+   "fort": [
+    "su_ende",
+    "nie",
+    "tag"
+   ],
+   "t": [
+    "Olf: Servus.",
+    "Neben Olf kracht ein Ast vom Baum. Olf schaut nicht hin.",
+    "Olf: Die Schularbeit? Ja, die war. Oder kommt die erst? Egal.",
+    "Olf: Zwei plus zwei ist vier. Wenn du fünf schreibst, ist mir das auch egal."
+   ],
+   "nach": [
+    [
+     "su1",
+     [
+      "Olf: Eine Klasse, die es nicht gibt? Die muss ich nicht verbessern. Passt.",
+      "Olf: Gestern ist in der Nacht jemand ohne Gesicht an meinem Fenster gestanden. Ich hab den Vorhang zugezogen. War mir egal."
+     ]
+    ],
+    [
+     "su_fertig",
+     [
+      "Olf: Alle reden davon, wie gut sie geschlafen haben. Ich schlaf immer gut.",
+      "Olf: Ob du die Welt rettest oder nicht: Montag ist Mathe. Oder auch nicht. Mir egal."
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "le_wiesinger",
+   "bild": "wiesinger",
+   "x": 30,
+   "y": 17,
+   "blick": "s",
+   "zeit": "tag",
+   "fort": [
+    "su_alle",
+    "nie",
+    "tag"
+   ],
+   "t": [
+    "Wiesinger/ernst: Wer rennt, steht. Wer redet, schweigt. Wer beides macht, kommt zu mir.",
+    "Wiesinger schaut nach links und nach rechts. Dann wird sie leiser.",
+    "Wiesinger/froh: Du nicht. Du darfst. Aber mach ein ernstes Gesicht, sonst wollen das alle."
+   ],
+   "nach": [
+    [
+     "su_fertig",
+     [
+      "Wiesinger/ernst: Heute Früh war es in der Schule vier Minuten lang vollkommen still. Niemand gibt es zu.",
+      "Wiesinger/froh: Falls du das warst: Danke. Falls dich wer fragt: Ich hab mit dir geschimpft."
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "le_herr_poetscher",
+   "bild": "herr_poetscher",
+   "x": 24,
+   "y": 17,
+   "blick": "f",
+   "zeit": "tag",
+   "fort": [
+    "su_alle",
+    "nie",
+    "tag"
+   ],
+   "rennt": true,
+   "lustig": true,
+   "t": [
+    "Herr Pötscher/froh: Hoppla! Hopp! Tschuldigung, ich brems so schlecht!",
+    "Herr Pötscher: Ich geh nicht komisch. Ich geh effizient. Der Rest der Welt geht komisch.",
+    "Herr Pötscher/ernst: Aber gelacht wird erst in der Pause.",
+    "Es ist Pause.",
+    "Herr Pötscher/ernst: Dann aber leise."
+   ],
+   "nach": [
+    [
+     "su_fertig",
+     [
+      "Herr Pötscher/froh: So gut geschlafen! Nur die Schuhe sind in der Früh ganz staubig gewesen. Als wär ich die ganze Nacht gerannt.",
+      "Herr Pötscher: Na ja. Ich renn ja wirklich gern."
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "le_gschwendtner",
+   "bild": "gschwendtner",
+   "x": 7,
+   "y": 9,
+   "blick": "s",
+   "zeit": "tag",
+   "fort": [
+    "su_alle",
+    "nie",
+    "tag"
+   ],
+   "t": [
+    "Gschwendtner: Die Kürbisse wissen, dass Herbst ist. Woher weißt du es?",
+    "Gschwendtner: Ich geb jeder Frage einen Tag Zeit. Manche brauchen zwei. Die Frage, was es zu Mittag gibt, liegt seit März bei mir.",
+    "Gschwendtner/froh: Heute trag ich den linken Socken rechts. Bis jetzt hat sich nichts verändert. Aber es ist ja erst Vormittag."
+   ],
+   "nach": [
+    [
+     "su1",
+     [
+      "Gschwendtner/ernst: Manchmal ist Schweigen die Antwort. Leider kann man es nicht benoten."
+     ]
+    ],
+    [
+     "su_fertig",
+     [
+      "Gschwendtner: Wenn eine Klasse frei hat, die es nicht gibt: Wer genießt dann die Ferien?",
+      "Gschwendtner/froh: Ich hab beschlossen, das nicht zu beantworten. Es geht mir ausgezeichnet damit."
+     ]
+    ]
+   ]
   },
   {
    "id": "burli",
@@ -16169,7 +17279,1259 @@ y": 672
   "............................................",
   "............................................"
  ]
-}          {
+} {
+ "musik": "nachsitzen",
+ "innen": true,
+ "texte": [
+  {
+   "x": 8,
+   "y": 1,
+   "wer": "",
+   "t": [
+    "Die Tafel. „9Z“ steht da, in Spiegelschrift. Als hätte es jemand von der anderen Seite geschrieben."
+   ]
+  },
+  {
+   "x": 8,
+   "y": 2,
+   "wer": "",
+   "t": [
+    "Die Tafel. „9Z“ steht da, in Spiegelschrift. Als hätte es jemand von der anderen Seite geschrieben."
+   ]
+  },
+  {
+   "x": 9,
+   "y": 1,
+   "wer": "",
+   "t": [
+    "Die Tafel. „9Z“ steht da, in Spiegelschrift. Als hätte es jemand von der anderen Seite geschrieben."
+   ]
+  },
+  {
+   "x": 9,
+   "y": 2,
+   "wer": "",
+   "t": [
+    "Die Tafel. „9Z“ steht da, in Spiegelschrift. Als hätte es jemand von der anderen Seite geschrieben."
+   ]
+  },
+  {
+   "x": 10,
+   "y": 1,
+   "wer": "",
+   "t": [
+    "Die Tafel. „9Z“ steht da, in Spiegelschrift. Als hätte es jemand von der anderen Seite geschrieben."
+   ]
+  },
+  {
+   "x": 10,
+   "y": 2,
+   "wer": "",
+   "t": [
+    "Die Tafel. „9Z“ steht da, in Spiegelschrift. Als hätte es jemand von der anderen Seite geschrieben."
+   ]
+  },
+  {
+   "x": 11,
+   "y": 1,
+   "wer": "",
+   "t": [
+    "Die Tafel. „9Z“ steht da, in Spiegelschrift. Als hätte es jemand von der anderen Seite geschrieben."
+   ]
+  },
+  {
+   "x": 11,
+   "y": 2,
+   "wer": "",
+   "t": [
+    "Die Tafel. „9Z“ steht da, in Spiegelschrift. Als hätte es jemand von der anderen Seite geschrieben."
+   ]
+  },
+  {
+   "x": 12,
+   "y": 1,
+   "wer": "",
+   "t": [
+    "Die Tafel. „9Z“ steht da, in Spiegelschrift. Als hätte es jemand von der anderen Seite geschrieben."
+   ]
+  },
+  {
+   "x": 12,
+   "y": 2,
+   "wer": "",
+   "t": [
+    "Die Tafel. „9Z“ steht da, in Spiegelschrift. Als hätte es jemand von der anderen Seite geschrieben."
+   ]
+  },
+  {
+   "x": 13,
+   "y": 1,
+   "wer": "",
+   "t": [
+    "Die Tafel. „9Z“ steht da, in Spiegelschrift. Als hätte es jemand von der anderen Seite geschrieben."
+   ]
+  },
+  {
+   "x": 13,
+   "y": 2,
+   "wer": "",
+   "t": [
+    "Die Tafel. „9Z“ steht da, in Spiegelschrift. Als hätte es jemand von der anderen Seite geschrieben."
+   ]
+  },
+  {
+   "x": 14,
+   "y": 1,
+   "wer": "",
+   "t": [
+    "Die Tafel. „9Z“ steht da, in Spiegelschrift. Als hätte es jemand von der anderen Seite geschrieben."
+   ]
+  },
+  {
+   "x": 14,
+   "y": 2,
+   "wer": "",
+   "t": [
+    "Die Tafel. „9Z“ steht da, in Spiegelschrift. Als hätte es jemand von der anderen Seite geschrieben."
+   ]
+  },
+  {
+   "x": 15,
+   "y": 1,
+   "wer": "",
+   "t": [
+    "Die Tafel. „9Z“ steht da, in Spiegelschrift. Als hätte es jemand von der anderen Seite geschrieben."
+   ]
+  },
+  {
+   "x": 15,
+   "y": 2,
+   "wer": "",
+   "t": [
+    "Die Tafel. „9Z“ steht da, in Spiegelschrift. Als hätte es jemand von der anderen Seite geschrieben."
+   ]
+  },
+  {
+   "x": 16,
+   "y": 1,
+   "wer": "",
+   "t": [
+    "Die Tafel. „9Z“ steht da, in Spiegelschrift. Als hätte es jemand von der anderen Seite geschrieben."
+   ]
+  },
+  {
+   "x": 16,
+   "y": 2,
+   "wer": "",
+   "t": [
+    "Die Tafel. „9Z“ steht da, in Spiegelschrift. Als hätte es jemand von der anderen Seite geschrieben."
+   ]
+  },
+  {
+   "x": 11,
+   "y": 4,
+   "wer": "",
+   "t": [
+    ""
+   ],
+   "skript": "su_buch"
+  },
+  {
+   "x": 12,
+   "y": 4,
+   "wer": "",
+   "t": [
+    ""
+   ],
+   "skript": "su_buch"
+  },
+  {
+   "x": 13,
+   "y": 4,
+   "wer": "",
+   "t": [
+    ""
+   ],
+   "skript": "su_buch"
+  },
+  {
+   "x": 3,
+   "y": 7,
+   "wer": "",
+   "t": [
+    "Auf der Bank steht nichts. Keine Namen, keine Herzen, kein „war da“. Nur Kreidestaub, mit Fingerspuren."
+   ],
+   "seite": true
+  },
+  {
+   "x": 4,
+   "y": 7,
+   "wer": "",
+   "t": [
+    "Auf der Bank steht nichts. Keine Namen, keine Herzen, kein „war da“. Nur Kreidestaub, mit Fingerspuren."
+   ]
+  },
+  {
+   "x": 5,
+   "y": 7,
+   "wer": "",
+   "t": [
+    "Auf der Bank steht nichts. Keine Namen, keine Herzen, kein „war da“. Nur Kreidestaub, mit Fingerspuren."
+   ],
+   "seite": true
+  },
+  {
+   "x": 6,
+   "y": 7,
+   "wer": "",
+   "t": [
+    "Auf der Bank steht nichts. Keine Namen, keine Herzen, kein „war da“. Nur Kreidestaub, mit Fingerspuren."
+   ],
+   "seite": true
+  },
+  {
+   "x": 7,
+   "y": 7,
+   "wer": "",
+   "t": [
+    "Auf der Bank steht nichts. Keine Namen, keine Herzen, kein „war da“. Nur Kreidestaub, mit Fingerspuren."
+   ]
+  },
+  {
+   "x": 8,
+   "y": 7,
+   "wer": "",
+   "t": [
+    "Auf der Bank steht nichts. Keine Namen, keine Herzen, kein „war da“. Nur Kreidestaub, mit Fingerspuren."
+   ],
+   "seite": true
+  },
+  {
+   "x": 9,
+   "y": 7,
+   "wer": "",
+   "t": [
+    "Auf der Bank steht nichts. Keine Namen, keine Herzen, kein „war da“. Nur Kreidestaub, mit Fingerspuren."
+   ],
+   "seite": true
+  },
+  {
+   "x": 10,
+   "y": 7,
+   "wer": "",
+   "t": [
+    "Auf der Bank steht nichts. Keine Namen, keine Herzen, kein „war da“. Nur Kreidestaub, mit Fingerspuren."
+   ]
+  },
+  {
+   "x": 11,
+   "y": 7,
+   "wer": "",
+   "t": [
+    "Auf der Bank steht nichts. Keine Namen, keine Herzen, kein „war da“. Nur Kreidestaub, mit Fingerspuren."
+   ],
+   "seite": true
+  },
+  {
+   "x": 14,
+   "y": 7,
+   "wer": "",
+   "t": [
+    "Auf der Bank steht nichts. Keine Namen, keine Herzen, kein „war da“. Nur Kreidestaub, mit Fingerspuren."
+   ],
+   "seite": true
+  },
+  {
+   "x": 15,
+   "y": 7,
+   "wer": "",
+   "t": [
+    "Auf der Bank steht nichts. Keine Namen, keine Herzen, kein „war da“. Nur Kreidestaub, mit Fingerspuren."
+   ]
+  },
+  {
+   "x": 16,
+   "y": 7,
+   "wer": "",
+   "t": [
+    "Auf der Bank steht nichts. Keine Namen, keine Herzen, kein „war da“. Nur Kreidestaub, mit Fingerspuren."
+   ],
+   "seite": true
+  },
+  {
+   "x": 17,
+   "y": 7,
+   "wer": "",
+   "t": [
+    "Auf der Bank steht nichts. Keine Namen, keine Herzen, kein „war da“. Nur Kreidestaub, mit Fingerspuren."
+   ],
+   "seite": true
+  },
+  {
+   "x": 18,
+   "y": 7,
+   "wer": "",
+   "t": [
+    "Auf der Bank steht nichts. Keine Namen, keine Herzen, kein „war da“. Nur Kreidestaub, mit Fingerspuren."
+   ]
+  },
+  {
+   "x": 19,
+   "y": 7,
+   "wer": "",
+   "t": [
+    "Auf der Bank steht nichts. Keine Namen, keine Herzen, kein „war da“. Nur Kreidestaub, mit Fingerspuren."
+   ],
+   "seite": true
+  },
+  {
+   "x": 20,
+   "y": 7,
+   "wer": "",
+   "t": [
+    "Auf der Bank steht nichts. Keine Namen, keine Herzen, kein „war da“. Nur Kreidestaub, mit Fingerspuren."
+   ],
+   "seite": true
+  },
+  {
+   "x": 21,
+   "y": 7,
+   "wer": "",
+   "t": [
+    "Auf der Bank steht nichts. Keine Namen, keine Herzen, kein „war da“. Nur Kreidestaub, mit Fingerspuren."
+   ]
+  },
+  {
+   "x": 22,
+   "y": 7,
+   "wer": "",
+   "t": [
+    "Auf der Bank steht nichts. Keine Namen, keine Herzen, kein „war da“. Nur Kreidestaub, mit Fingerspuren."
+   ],
+   "seite": true
+  },
+  {
+   "x": 3,
+   "y": 9,
+   "wer": "",
+   "t": [
+    "Auf der Bank steht nichts. Keine Namen, keine Herzen, kein „war da“. Nur Kreidestaub, mit Fingerspuren."
+   ],
+   "seite": true
+  },
+  {
+   "x": 4,
+   "y": 9,
+   "wer": "",
+   "t": [
+    "Auf der Bank steht nichts. Keine Namen, keine Herzen, kein „war da“. Nur Kreidestaub, mit Fingerspuren."
+   ]
+  },
+  {
+   "x": 5,
+   "y": 9,
+   "wer": "",
+   "t": [
+    "Auf der Bank steht nichts. Keine Namen, keine Herzen, kein „war da“. Nur Kreidestaub, mit Fingerspuren."
+   ],
+   "seite": true
+  },
+  {
+   "x": 6,
+   "y": 9,
+   "wer": "",
+   "t": [
+    "Auf der Bank steht nichts. Keine Namen, keine Herzen, kein „war da“. Nur Kreidestaub, mit Fingerspuren."
+   ],
+   "seite": true
+  },
+  {
+   "x": 7,
+   "y": 9,
+   "wer": "",
+   "t": [
+    "Auf der Bank steht nichts. Keine Namen, keine Herzen, kein „war da“. Nur Kreidestaub, mit Fingerspuren."
+   ]
+  },
+  {
+   "x": 8,
+   "y": 9,
+   "wer": "",
+   "t": [
+    "Auf der Bank steht nichts. Keine Namen, keine Herzen, kein „war da“. Nur Kreidestaub, mit Fingerspuren."
+   ],
+   "seite": true
+  },
+  {
+   "x": 9,
+   "y": 9,
+   "wer": "",
+   "t": [
+    "Auf der Bank steht nichts. Keine Namen, keine Herzen, kein „war da“. Nur Kreidestaub, mit Fingerspuren."
+   ],
+   "seite": true
+  },
+  {
+   "x": 10,
+   "y": 9,
+   "wer": "",
+   "t": [
+    "Auf der Bank steht nichts. Keine Namen, keine Herzen, kein „war da“. Nur Kreidestaub, mit Fingerspuren."
+   ]
+  },
+  {
+   "x": 11,
+   "y": 9,
+   "wer": "",
+   "t": [
+    "Auf der Bank steht nichts. Keine Namen, keine Herzen, kein „war da“. Nur Kreidestaub, mit Fingerspuren."
+   ],
+   "seite": true
+  },
+  {
+   "x": 14,
+   "y": 9,
+   "wer": "",
+   "t": [
+    "Auf der Bank steht nichts. Keine Namen, keine Herzen, kein „war da“. Nur Kreidestaub, mit Fingerspuren."
+   ],
+   "seite": true
+  },
+  {
+   "x": 15,
+   "y": 9,
+   "wer": "",
+   "t": [
+    "Auf der Bank steht nichts. Keine Namen, keine Herzen, kein „war da“. Nur Kreidestaub, mit Fingerspuren."
+   ]
+  },
+  {
+   "x": 16,
+   "y": 9,
+   "wer": "",
+   "t": [
+    "Auf der Bank steht nichts. Keine Namen, keine Herzen, kein „war da“. Nur Kreidestaub, mit Fingerspuren."
+   ],
+   "seite": true
+  },
+  {
+   "x": 17,
+   "y": 9,
+   "wer": "",
+   "t": [
+    "Auf der Bank steht nichts. Keine Namen, keine Herzen, kein „war da“. Nur Kreidestaub, mit Fingerspuren."
+   ],
+   "seite": true
+  },
+  {
+   "x": 18,
+   "y": 9,
+   "wer": "",
+   "t": [
+    "Auf der Bank steht nichts. Keine Namen, keine Herzen, kein „war da“. Nur Kreidestaub, mit Fingerspuren."
+   ]
+  },
+  {
+   "x": 19,
+   "y": 9,
+   "wer": "",
+   "t": [
+    "Auf der Bank steht nichts. Keine Namen, keine Herzen, kein „war da“. Nur Kreidestaub, mit Fingerspuren."
+   ],
+   "seite": true
+  },
+  {
+   "x": 20,
+   "y": 9,
+   "wer": "",
+   "t": [
+    "Auf der Bank steht nichts. Keine Namen, keine Herzen, kein „war da“. Nur Kreidestaub, mit Fingerspuren."
+   ],
+   "seite": true
+  },
+  {
+   "x": 21,
+   "y": 9,
+   "wer": "",
+   "t": [
+    "Auf der Bank steht nichts. Keine Namen, keine Herzen, kein „war da“. Nur Kreidestaub, mit Fingerspuren."
+   ]
+  },
+  {
+   "x": 22,
+   "y": 9,
+   "wer": "",
+   "t": [
+    "Auf der Bank steht nichts. Keine Namen, keine Herzen, kein „war da“. Nur Kreidestaub, mit Fingerspuren."
+   ],
+   "seite": true
+  },
+  {
+   "x": 3,
+   "y": 11,
+   "wer": "",
+   "t": [
+    "Auf der Bank steht nichts. Keine Namen, keine Herzen, kein „war da“. Nur Kreidestaub, mit Fingerspuren."
+   ],
+   "seite": true
+  },
+  {
+   "x": 4,
+   "y": 11,
+   "wer": "",
+   "t": [
+    "Auf der Bank steht nichts. Keine Namen, keine Herzen, kein „war da“. Nur Kreidestaub, mit Fingerspuren."
+   ]
+  },
+  {
+   "x": 5,
+   "y": 11,
+   "wer": "",
+   "t": [
+    "Auf der Bank steht nichts. Keine Namen, keine Herzen, kein „war da“. Nur Kreidestaub, mit Fingerspuren."
+   ],
+   "seite": true
+  },
+  {
+   "x": 6,
+   "y": 11,
+   "wer": "",
+   "t": [
+    "Auf der Bank steht nichts. Keine Namen, keine Herzen, kein „war da“. Nur Kreidestaub, mit Fingerspuren."
+   ],
+   "seite": true
+  },
+  {
+   "x": 7,
+   "y": 11,
+   "wer": "",
+   "t": [
+    "Auf der Bank steht nichts. Keine Namen, keine Herzen, kein „war da“. Nur Kreidestaub, mit Fingerspuren."
+   ]
+  },
+  {
+   "x": 8,
+   "y": 11,
+   "wer": "",
+   "t": [
+    "Auf der Bank steht nichts. Keine Namen, keine Herzen, kein „war da“. Nur Kreidestaub, mit Fingerspuren."
+   ],
+   "seite": true
+  },
+  {
+   "x": 9,
+   "y": 11,
+   "wer": "",
+   "t": [
+    "Auf der Bank steht nichts. Keine Namen, keine Herzen, kein „war da“. Nur Kreidestaub, mit Fingerspuren."
+   ],
+   "seite": true
+  },
+  {
+   "x": 10,
+   "y": 11,
+   "wer": "",
+   "t": [
+    "Auf der Bank steht nichts. Keine Namen, keine Herzen, kein „war da“. Nur Kreidestaub, mit Fingerspuren."
+   ]
+  },
+  {
+   "x": 11,
+   "y": 11,
+   "wer": "",
+   "t": [
+    "Auf der Bank steht nichts. Keine Namen, keine Herzen, kein „war da“. Nur Kreidestaub, mit Fingerspuren."
+   ],
+   "seite": true
+  },
+  {
+   "x": 14,
+   "y": 11,
+   "wer": "",
+   "t": [
+    "Auf der Bank steht nichts. Keine Namen, keine Herzen, kein „war da“. Nur Kreidestaub, mit Fingerspuren."
+   ],
+   "seite": true
+  },
+  {
+   "x": 15,
+   "y": 11,
+   "wer": "",
+   "t": [
+    "Auf der Bank steht nichts. Keine Namen, keine Herzen, kein „war da“. Nur Kreidestaub, mit Fingerspuren."
+   ]
+  },
+  {
+   "x": 16,
+   "y": 11,
+   "wer": "",
+   "t": [
+    "Auf der Bank steht nichts. Keine Namen, keine Herzen, kein „war da“. Nur Kreidestaub, mit Fingerspuren."
+   ],
+   "seite": true
+  },
+  {
+   "x": 17,
+   "y": 11,
+   "wer": "",
+   "t": [
+    "Auf der Bank steht nichts. Keine Namen, keine Herzen, kein „war da“. Nur Kreidestaub, mit Fingerspuren."
+   ],
+   "seite": true
+  },
+  {
+   "x": 18,
+   "y": 11,
+   "wer": "",
+   "t": [
+    "Auf der Bank steht nichts. Keine Namen, keine Herzen, kein „war da“. Nur Kreidestaub, mit Fingerspuren."
+   ]
+  },
+  {
+   "x": 19,
+   "y": 11,
+   "wer": "",
+   "t": [
+    "Auf der Bank steht nichts. Keine Namen, keine Herzen, kein „war da“. Nur Kreidestaub, mit Fingerspuren."
+   ],
+   "seite": true
+  },
+  {
+   "x": 20,
+   "y": 11,
+   "wer": "",
+   "t": [
+    "Auf der Bank steht nichts. Keine Namen, keine Herzen, kein „war da“. Nur Kreidestaub, mit Fingerspuren."
+   ],
+   "seite": true
+  },
+  {
+   "x": 21,
+   "y": 11,
+   "wer": "",
+   "t": [
+    "Auf der Bank steht nichts. Keine Namen, keine Herzen, kein „war da“. Nur Kreidestaub, mit Fingerspuren."
+   ]
+  },
+  {
+   "x": 22,
+   "y": 11,
+   "wer": "",
+   "t": [
+    "Auf der Bank steht nichts. Keine Namen, keine Herzen, kein „war da“. Nur Kreidestaub, mit Fingerspuren."
+   ],
+   "seite": true
+  },
+  {
+   "x": 3,
+   "y": 13,
+   "wer": "",
+   "t": [
+    "Auf der Bank steht nichts. Keine Namen, keine Herzen, kein „war da“. Nur Kreidestaub, mit Fingerspuren."
+   ],
+   "seite": true
+  },
+  {
+   "x": 4,
+   "y": 13,
+   "wer": "",
+   "t": [
+    "Auf der Bank steht nichts. Keine Namen, keine Herzen, kein „war da“. Nur Kreidestaub, mit Fingerspuren."
+   ]
+  },
+  {
+   "x": 5,
+   "y": 13,
+   "wer": "",
+   "t": [
+    "Auf der Bank steht nichts. Keine Namen, keine Herzen, kein „war da“. Nur Kreidestaub, mit Fingerspuren."
+   ],
+   "seite": true
+  },
+  {
+   "x": 6,
+   "y": 13,
+   "wer": "",
+   "t": [
+    "Auf der Bank steht nichts. Keine Namen, keine Herzen, kein „war da“. Nur Kreidestaub, mit Fingerspuren."
+   ],
+   "seite": true
+  },
+  {
+   "x": 7,
+   "y": 13,
+   "wer": "",
+   "t": [
+    "Auf der Bank steht nichts. Keine Namen, keine Herzen, kein „war da“. Nur Kreidestaub, mit Fingerspuren."
+   ]
+  },
+  {
+   "x": 8,
+   "y": 13,
+   "wer": "",
+   "t": [
+    "Auf der Bank steht nichts. Keine Namen, keine Herzen, kein „war da“. Nur Kreidestaub, mit Fingerspuren."
+   ],
+   "seite": true
+  },
+  {
+   "x": 9,
+   "y": 13,
+   "wer": "",
+   "t": [
+    "Auf der Bank steht nichts. Keine Namen, keine Herzen, kein „war da“. Nur Kreidestaub, mit Fingerspuren."
+   ],
+   "seite": true
+  },
+  {
+   "x": 10,
+   "y": 13,
+   "wer": "",
+   "t": [
+    "Auf der Bank steht nichts. Keine Namen, keine Herzen, kein „war da“. Nur Kreidestaub, mit Fingerspuren."
+   ]
+  },
+  {
+   "x": 11,
+   "y": 13,
+   "wer": "",
+   "t": [
+    "Auf der Bank steht nichts. Keine Namen, keine Herzen, kein „war da“. Nur Kreidestaub, mit Fingerspuren."
+   ],
+   "seite": true
+  },
+  {
+   "x": 14,
+   "y": 13,
+   "wer": "",
+   "t": [
+    "Auf der Bank steht nichts. Keine Namen, keine Herzen, kein „war da“. Nur Kreidestaub, mit Fingerspuren."
+   ],
+   "seite": true
+  },
+  {
+   "x": 15,
+   "y": 13,
+   "wer": "",
+   "t": [
+    "Auf der Bank steht nichts. Keine Namen, keine Herzen, kein „war da“. Nur Kreidestaub, mit Fingerspuren."
+   ]
+  },
+  {
+   "x": 16,
+   "y": 13,
+   "wer": "",
+   "t": [
+    "Auf der Bank steht nichts. Keine Namen, keine Herzen, kein „war da“. Nur Kreidestaub, mit Fingerspuren."
+   ],
+   "seite": true
+  },
+  {
+   "x": 17,
+   "y": 13,
+   "wer": "",
+   "t": [
+    "Auf der Bank steht nichts. Keine Namen, keine Herzen, kein „war da“. Nur Kreidestaub, mit Fingerspuren."
+   ],
+   "seite": true
+  },
+  {
+   "x": 18,
+   "y": 13,
+   "wer": "",
+   "t": [
+    "Auf der Bank steht nichts. Keine Namen, keine Herzen, kein „war da“. Nur Kreidestaub, mit Fingerspuren."
+   ]
+  },
+  {
+   "x": 19,
+   "y": 13,
+   "wer": "",
+   "t": [
+    "Auf der Bank steht nichts. Keine Namen, keine Herzen, kein „war da“. Nur Kreidestaub, mit Fingerspuren."
+   ],
+   "seite": true
+  },
+  {
+   "x": 20,
+   "y": 13,
+   "wer": "",
+   "t": [
+    "Auf der Bank steht nichts. Keine Namen, keine Herzen, kein „war da“. Nur Kreidestaub, mit Fingerspuren."
+   ],
+   "seite": true
+  },
+  {
+   "x": 21,
+   "y": 13,
+   "wer": "",
+   "t": [
+    "Auf der Bank steht nichts. Keine Namen, keine Herzen, kein „war da“. Nur Kreidestaub, mit Fingerspuren."
+   ]
+  },
+  {
+   "x": 22,
+   "y": 13,
+   "wer": "",
+   "t": [
+    "Auf der Bank steht nichts. Keine Namen, keine Herzen, kein „war da“. Nur Kreidestaub, mit Fingerspuren."
+   ],
+   "seite": true
+  }
+ ],
+ "warps": [
+  {
+   "x": 3,
+   "y": 2,
+   "ziel": "kmh_aula",
+   "zx": 17,
+   "zy": 3,
+   "blick": "f",
+   "tuer": true,
+   "blatt": {
+    "x": 46,
+    "y": -12,
+    "w": 22,
+    "h": 43,
+    "bild": "",
+    "linie": 32
+   }
+  },
+  {
+   "x": 6,
+   "y": 2,
+   "ziel": "kmh_su1",
+   "zx": 6,
+   "zy": 8,
+   "blick": "b",
+   "tuer": true,
+   "blatt": {
+    "x": 94,
+    "y": -12,
+    "w": 22,
+    "h": 43,
+    "bild": "",
+    "linie": 32
+   }
+  },
+  {
+   "x": 18,
+   "y": 2,
+   "ziel": "kmh_su2",
+   "zx": 5,
+   "zy": 8,
+   "blick": "b",
+   "tuer": true,
+   "blatt": {
+    "x": 286,
+    "y": -12,
+    "w": 22,
+    "h": 43,
+    "bild": "",
+    "linie": 32
+   }
+  },
+  {
+   "x": 21,
+   "y": 2,
+   "ziel": "kmh_su3",
+   "zx": 9,
+   "zy": 10,
+   "blick": "b",
+   "tuer": true,
+   "blatt": {
+    "x": 334,
+    "y": -12,
+    "w": 22,
+    "h": 43,
+    "bild": "",
+    "linie": 32
+   }
+  }
+ ],
+ "npcs": [],
+ "trigger": [],
+ "spawns": {},
+ "titel": "KMH Gymnasium, 9Z",
+ "rand": [
+  10,
+  34,
+  10,
+  9
+ ],
+ "sperren": [
+  {
+   "ding": 1,
+   "x0": 6,
+   "y0": 2,
+   "x1": 6,
+   "y1": 2,
+   "wenn": "su_vogt",
+   "t": [
+    "Zugesperrt. Drinnen ist es still. Ganz normal still."
+   ]
+  },
+  {
+   "ding": 1,
+   "x0": 18,
+   "y0": 2,
+   "x1": 18,
+   "y1": 2,
+   "wenn": "su_frage",
+   "t": [
+    "Zugesperrt. Drinnen ist es still. Ganz normal still."
+   ]
+  },
+  {
+   "ding": 1,
+   "x0": 21,
+   "y0": 2,
+   "x1": 21,
+   "y1": 2,
+   "wenn": "su_laeuten",
+   "t": [
+    "Zugesperrt. Drinnen ist es still. Ganz normal still."
+   ]
+  }
+ ],
+ "dunkel": "#5c648c",
+ "kampfort": "gang",
+ "allein": 1,
+ "supplier": {
+  "art": "klasse",
+  "sitze": [
+   [
+    3,
+    8
+   ],
+   [
+    6,
+    8
+   ],
+   [
+    9,
+    8
+   ],
+   [
+    14,
+    8
+   ],
+   [
+    17,
+    8
+   ],
+   [
+    20,
+    8
+   ],
+   [
+    3,
+    10
+   ],
+   [
+    6,
+    10
+   ],
+   [
+    9,
+    10
+   ],
+   [
+    14,
+    10
+   ],
+   [
+    17,
+    10
+   ],
+   [
+    20,
+    10
+   ],
+   [
+    3,
+    12
+   ],
+   [
+    6,
+    12
+   ],
+   [
+    9,
+    12
+   ],
+   [
+    14,
+    12
+   ],
+   [
+    17,
+    12
+   ],
+   [
+    20,
+    12
+   ],
+   [
+    3,
+    14
+   ],
+   [
+    6,
+    14
+   ],
+   [
+    9,
+    14
+   ],
+   [
+    14,
+    14
+   ],
+   [
+    17,
+    14
+   ],
+   [
+    20,
+    14
+   ]
+  ]
+ },
+ "beginn": [
+  {
+   "id": "su_finale",
+   "wenn": "su_drei",
+   "bis": "su_ende"
+  },
+  {
+   "id": "su_klasse",
+   "bis": "su_drin"
+  }
+ ],
+ "name": "kmh_9z",
+ "w": 25,
+ "h": 18,
+ "objekte": [
+  {
+   "img": "kreide_9z",
+   "x": 138,
+   "y": 24,
+   "hoch": 2
+  },
+  {
+   "img": "pult_schule",
+   "x": 175,
+   "y": 80
+  },
+  {
+   "img": "schulbank",
+   "x": 51,
+   "y": 128
+  },
+  {
+   "img": "schulbank",
+   "x": 99,
+   "y": 128
+  },
+  {
+   "img": "schulbank",
+   "x": 147,
+   "y": 128
+  },
+  {
+   "img": "schulbank",
+   "x": 227,
+   "y": 128
+  },
+  {
+   "img": "schulbank",
+   "x": 275,
+   "y": 128
+  },
+  {
+   "img": "schulbank",
+   "x": 323,
+   "y": 128
+  },
+  {
+   "img": "schulbank",
+   "x": 51,
+   "y": 160
+  },
+  {
+   "img": "schulbank",
+   "x": 99,
+   "y": 160
+  },
+  {
+   "img": "schulbank",
+   "x": 147,
+   "y": 160
+  },
+  {
+   "img": "schulbank",
+   "x": 227,
+   "y": 160
+  },
+  {
+   "img": "schulbank",
+   "x": 275,
+   "y": 160
+  },
+  {
+   "img": "schulbank",
+   "x": 323,
+   "y": 160
+  },
+  {
+   "img": "schulbank",
+   "x": 51,
+   "y": 192
+  },
+  {
+   "img": "schulbank",
+   "x": 99,
+   "y": 192
+  },
+  {
+   "img": "schulbank",
+   "x": 147,
+   "y": 192
+  },
+  {
+   "img": "schulbank",
+   "x": 227,
+   "y": 192
+  },
+  {
+   "img": "schulbank",
+   "x": 275,
+   "y": 192
+  },
+  {
+   "img": "schulbank",
+   "x": 323,
+   "y": 192
+  },
+  {
+   "img": "schulbank",
+   "x": 51,
+   "y": 224
+  },
+  {
+   "img": "schulbank",
+   "x": 99,
+   "y": 224
+  },
+  {
+   "img": "schulbank",
+   "x": 147,
+   "y": 224
+  },
+  {
+   "img": "schulbank",
+   "x": 227,
+   "y": 224
+  },
+  {
+   "img": "schulbank",
+   "x": 275,
+   "y": 224
+  },
+  {
+   "img": "schulbank",
+   "x": 323,
+   "y": 224
+  }
+ ],
+ "lichter": [
+  {
+   "x": 200,
+   "y": 30,
+   "r": 70,
+   "c": "dce8ff"
+  },
+  {
+   "x": 56,
+   "y": 40,
+   "r": 34,
+   "c": "a8c4f0"
+  },
+  {
+   "x": 320,
+   "y": 40,
+   "r": 40,
+   "c": "a8c4f0"
+  },
+  {
+   "x": 200,
+   "y": 150,
+   "r": 90,
+   "c": "5c689c"
+  }
+ ],
+ "solid": [
+  "#########################",
+  "#########################",
+  ".........................",
+  ".........................",
+  "...........####..........",
+  ".........................",
+  ".........................",
+  "...#########..#########..",
+  ".........................",
+  "...#########..#########..",
+  ".........................",
+  "...#########..#########..",
+  ".........................",
+  "...#########..#########..",
+  ".........................",
+  ".........................",
+  ".........................",
+  "........................."
+ ],
+ "boden": [
+  "WWWWWWWWWWWWWWWWWWWWWWWWW",
+  "WWWWWWWWWWWWWWWWWWWWWWWWW",
+  ".........................",
+  ".........................",
+  ".........................",
+  ".........................",
+  ".........................",
+  ".........................",
+  ".........................",
+  ".........................",
+  ".........................",
+  ".........................",
+  ".........................",
+  ".........................",
+  ".........................",
+  ".........................",
+  ".........................",
+  "........................."
+ ],
+ "zone": [
+  ".........................",
+  ".........................",
+  ".........................",
+  ".........................",
+  ".........................",
+  ".........................",
+  ".........................",
+  ".........................",
+  ".........................",
+  ".........................",
+  ".........................",
+  ".........................",
+  ".........................",
+  ".........................",
+  ".........................",
+  ".........................",
+  ".........................",
+  "........................."
+ ]
+}           {
  "musik": "dorf",
  "innen": true,
  "texte": [
@@ -16226,30 +18588,6 @@ y": 672
    "wer": "",
    "t": [
     "Spind 12. Deiner. Das Schloss ist neu, der Kratzer im Lack ist noch von dir."
-   ]
-  },
-  {
-   "x": 16,
-   "y": 2,
-   "wer": "",
-   "t": [
-    "Zwei Paar Hausschuhe und fünf Turnsackerl. Eines davon hängt da, seit du in der dritten Klasse warst."
-   ]
-  },
-  {
-   "x": 17,
-   "y": 2,
-   "wer": "",
-   "t": [
-    "Zwei Paar Hausschuhe und fünf Turnsackerl. Eines davon hängt da, seit du in der dritten Klasse warst."
-   ]
-  },
-  {
-   "x": 18,
-   "y": 2,
-   "wer": "",
-   "t": [
-    "Zwei Paar Hausschuhe und fünf Turnsackerl. Eines davon hängt da, seit du in der dritten Klasse warst."
    ]
   },
   {
@@ -16518,6 +18856,11 @@ y": 672
    "y": 8,
    "blick": "l",
    "zeit": "tag",
+   "fort": [
+    "su_ende",
+    "nie",
+    "tag"
+   ],
    "wandert": true,
    "t": [
     "Schüler: Ich such meinen Turnsaal. Ich bin seit September da.",
@@ -16531,6 +18874,11 @@ y": 672
    "y": 5,
    "blick": "b",
    "zeit": "tag",
+   "fort": [
+    "su_ende",
+    "nie",
+    "tag"
+   ],
    "t": [
     "Mädchen: In der 1B spukt es. Das weiß jeder.",
     "Mädchen/ernst: Man darf nach neun nicht hinein. Sonst muss man nachsitzen. Für immer."
@@ -16543,6 +18891,395 @@ y": 672
      ]
     ]
    ]
+  },
+  {
+   "id": "le_moschinger",
+   "bild": "moschinger",
+   "x": 16,
+   "y": 10,
+   "blick": "l",
+   "zeit": "tag",
+   "t": [
+    "Moschinger liest Zeitung. Er blättert um, ohne aufzuschauen.",
+    "Moschinger: Laufen. Werfen. Springen. Mehr Sport gibt es nicht. Alles andere ist Freizeit.",
+    "Moschinger/ernst: Zu meiner Zeit ist man die Kletterstange hinauf, und oben hat man gewartet, bis man heim darf."
+   ],
+   "nach": [
+    [
+     "su1",
+     [
+      "Moschinger: Ich supplier nicht. Ich hab noch nie suppliert. Trotzdem steht mein Name auf dem Zettel.",
+      "Moschinger/ernst: Und die Zeitung ist von morgen. Dabei hab ich sie heute gekauft."
+     ]
+    ],
+    [
+     "su_fertig",
+     [
+      "Moschinger/froh: Neun Stunden geschlafen! Wie ein junger Hund! Komisch. Mir ist, als hätt ich gestern eine Klasse abgegeben.",
+      "Moschinger: Die Zeitung ist übrigens wieder von heute. Fad."
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "le_frau_poetscher",
+   "bild": "frau_poetscher",
+   "x": 6,
+   "y": 9,
+   "blick": "l",
+   "zeit": "tag",
+   "t": [
+    "Frau Pötscher/ernst: Rechts gehen. Rechts. Das ist die linke Seite.",
+    "Frau Pötscher: Paragraf 4 der Hausordnung: Auf dem Gang wird gegangen. Darum heißt er so.",
+    "Frau Pötscher/ernst: Die Bank dort steht zwei Zentimeter schief. Ich hab es gemeldet. Bei mir. Es ist in Bearbeitung."
+   ],
+   "nach": [
+    [
+     "su1",
+     [
+      "Frau Pötscher/ernst: Eine 9Z ist nicht vorgesehen. Wir haben 1A bis 8C. Eine Klasse, die nicht vorgesehen ist, darf auch niemand supplieren.",
+      "Frau Pötscher/schreck: Wer hat das genehmigt? Da steht eine Unterschrift. Das ist meine."
+     ]
+    ],
+    [
+     "su_fertig",
+     [
+      "Frau Pötscher: Ich hab heute die Klassen nachgezählt. Es stimmt alles. Endlich.",
+      "Frau Pötscher/froh: Du bist auf der richtigen Seite gegangen. Ich hab es mir notiert. In der guten Spalte."
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "le_gausterer",
+   "bild": "gausterer",
+   "x": 12,
+   "y": 10,
+   "blick": "f",
+   "zeit": "tag",
+   "rennt": true,
+   "t": [
+    "Gausterer-Wöhrer/froh: Ja, grüß dich! Wie schön, dass du da bist! Gut schaust du aus!",
+    "Sie lächelt. Beim Umdrehen hört das Lächeln auf, als hätte es wer abgedreht. Drei Schritte weiter ist es wieder da, für den Nächsten.",
+    "Gausterer-Wöhrer: Du, ich muss weiter. Aber wir reden! Ganz bestimmt reden wir!"
+   ],
+   "nach": [
+    [
+     "rufer_dollinger",
+     [
+      "Gausterer-Wöhrer/froh: Na, da schau her! So eine Freude!",
+      "Diesmal bleibt das Lächeln, auch wie sie wegschaut.",
+      "Gausterer-Wöhrer: Ehrlich jetzt. Ich sag das zu vielen. Bei dir mein ich es."
+     ]
+    ],
+    [
+     "su_fertig",
+     [
+      "Gausterer-Wöhrer/froh: Ich hab so gut geschlafen! Du auch? Das freut mich. Wirklich.",
+      "Gausterer-Wöhrer: Und das „wirklich“ sag ich nicht zu jedem. Das weißt du aber eh."
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "le_vogt",
+   "bild": "vogt",
+   "x": 11,
+   "y": 9,
+   "blick": "s",
+   "zeit": "tag",
+   "fort": [
+    "su_ende",
+    "su_alle",
+    "tag"
+   ],
+   "t": [
+    "Vogt: Es heißt „wegen des Regens“.",
+    "Du hast noch gar nichts gesagt.",
+    "Vogt/ernst: Du hättest es aber falsch gesagt. Ich kenn das Gesicht."
+   ],
+   "nach": [
+    [
+     "su1",
+     [
+      "Vogt/ernst: „Supplierstunde“ schreibt man mit Doppel-p. Auf dem Plan steht es richtig. Das hat mich am meisten erschreckt.",
+      "Vogt: Normalerweise hab ich dort etwas zum Ausbessern."
+     ]
+    ],
+    [
+     "su_fertig",
+     [
+      "Vogt/froh: Ich hab geträumt, jemand hat mir recht gegeben. Einfach so. Ohne „aber“.",
+      "Vogt: Der beste Traum seit Jahren. Seit SIEBEN Jahren, um genau zu sein."
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "le_schwarz",
+   "bild": "schwarz",
+   "x": 14,
+   "y": 10,
+   "blick": "l",
+   "rufer": {
+    "fragt": "Schwarz: Magst du kämpfen? Ganz ohne Stress.",
+    "nein": [
+     "Schwarz/froh: Passt. Ich lauf dir nicht davon. Ich lauf generell ungern."
+    ],
+    "name": "Schwarz",
+    "bild": "schwarz",
+    "team": [
+     [
+      "muskelkater",
+      11
+     ],
+     [
+      "kikerzack",
+      12
+     ],
+     [
+      "rotorix",
+      13
+     ]
+    ],
+    "geld": 140,
+    "vor": [
+     "Schwarz/froh: Servas! Turnsaal ist zu, Physiksaal ist zu, Sonne scheint. Besser wird der Tag nicht mehr.",
+     "Schwarz: Alles fällt mit neun Komma acht eins. Du auch, ich auch. Da braucht man sich nicht stressen."
+    ],
+    "sieg": [
+     "Schwarz/froh: Na bitte! Sauber! Wer verliert, verliert. Hat trotzdem Spaß gemacht."
+    ],
+    "sicht": 0,
+    "musik": "kampf"
+   },
+   "t": [
+    "Schwarz: Weißt du, was der Trick ist? Nicht verkrampfen. Beim Werfen, beim Kämpfen, bei der Matura.",
+    "Schwarz/froh: Und wenn du doch verkrampfst, ist es auch wurscht. Dann probierst du es halt noch einmal."
+   ],
+   "nach": [
+    [
+     "su_fertig",
+     [
+      "Schwarz: Heut sind alle so ausgeschlafen. Unheimlich, oder? Ich bin immer ausgeschlafen, mir fällt das gar nicht auf."
+     ]
+    ]
+   ],
+   "zeit": "tag",
+   "wenn": "su_alle"
+  },
+  {
+   "id": "le_olf",
+   "bild": "olf",
+   "x": 3,
+   "y": 11,
+   "blick": "f",
+   "zeit": "tag",
+   "wenn": "su_alle",
+   "t": [
+    "Olf: Servus.",
+    "Neben Olf kracht ein Ast vom Baum. Olf schaut nicht hin.",
+    "Olf: Die Schularbeit? Ja, die war. Oder kommt die erst? Egal.",
+    "Olf: Zwei plus zwei ist vier. Wenn du fünf schreibst, ist mir das auch egal."
+   ],
+   "nach": [
+    [
+     "su1",
+     [
+      "Olf: Eine Klasse, die es nicht gibt? Die muss ich nicht verbessern. Passt.",
+      "Olf: Gestern ist in der Nacht jemand ohne Gesicht an meinem Fenster gestanden. Ich hab den Vorhang zugezogen. War mir egal."
+     ]
+    ],
+    [
+     "su_fertig",
+     [
+      "Olf: Alle reden davon, wie gut sie geschlafen haben. Ich schlaf immer gut.",
+      "Olf: Ob du die Welt rettest oder nicht: Montag ist Mathe. Oder auch nicht. Mir egal."
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "le_wiesinger",
+   "bild": "wiesinger",
+   "x": 12,
+   "y": 7,
+   "blick": "l",
+   "zeit": "tag",
+   "wenn": "su_alle",
+   "t": [
+    "Wiesinger/ernst: Wer rennt, steht. Wer redet, schweigt. Wer beides macht, kommt zu mir.",
+    "Wiesinger schaut nach links und nach rechts. Dann wird sie leiser.",
+    "Wiesinger/froh: Du nicht. Du darfst. Aber mach ein ernstes Gesicht, sonst wollen das alle."
+   ],
+   "nach": [
+    [
+     "su_fertig",
+     [
+      "Wiesinger/ernst: Heute Früh war es in der Schule vier Minuten lang vollkommen still. Niemand gibt es zu.",
+      "Wiesinger/froh: Falls du das warst: Danke. Falls dich wer fragt: Ich hab mit dir geschimpft."
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "le_herr_poetscher",
+   "bild": "herr_poetscher",
+   "x": 9,
+   "y": 9,
+   "blick": "f",
+   "zeit": "tag",
+   "wenn": "su_alle",
+   "rennt": true,
+   "lustig": true,
+   "t": [
+    "Herr Pötscher/froh: Hoppla! Hopp! Tschuldigung, ich brems so schlecht!",
+    "Herr Pötscher: Ich geh nicht komisch. Ich geh effizient. Der Rest der Welt geht komisch.",
+    "Herr Pötscher/ernst: Aber gelacht wird erst in der Pause.",
+    "Es ist Pause.",
+    "Herr Pötscher/ernst: Dann aber leise."
+   ],
+   "nach": [
+    [
+     "su_fertig",
+     [
+      "Herr Pötscher/froh: So gut geschlafen! Nur die Schuhe sind in der Früh ganz staubig gewesen. Als wär ich die ganze Nacht gerannt.",
+      "Herr Pötscher: Na ja. Ich renn ja wirklich gern."
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "le_gschwendtner",
+   "bild": "gschwendtner",
+   "x": 9,
+   "y": 6,
+   "blick": "f",
+   "zeit": "tag",
+   "wenn": "su_alle",
+   "t": [
+    "Gschwendtner: Die Kürbisse wissen, dass Herbst ist. Woher weißt du es?",
+    "Gschwendtner: Ich geb jeder Frage einen Tag Zeit. Manche brauchen zwei. Die Frage, was es zu Mittag gibt, liegt seit März bei mir.",
+    "Gschwendtner/froh: Heute trag ich den linken Socken rechts. Bis jetzt hat sich nichts verändert. Aber es ist ja erst Vormittag."
+   ],
+   "nach": [
+    [
+     "su1",
+     [
+      "Gschwendtner/ernst: Manchmal ist Schweigen die Antwort. Leider kann man es nicht benoten."
+     ]
+    ],
+    [
+     "su_fertig",
+     [
+      "Gschwendtner: Wenn eine Klasse frei hat, die es nicht gibt: Wer genießt dann die Ferien?",
+      "Gschwendtner/froh: Ich hab beschlossen, das nicht zu beantworten. Es geht mir ausgezeichnet damit."
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "le_bauer",
+   "bild": "bauer",
+   "x": 5,
+   "y": 5,
+   "blick": "s",
+   "rufer": {
+    "fragt": "Bauer: Hast du Lust auf einen Kampf? In aller Freundschaft.",
+    "nein": [
+     "Bauer/froh: Auch ein Nein ist eine Antwort. Komm wieder, wenn dir danach ist."
+    ],
+    "name": "Bauer",
+    "bild": "bauer",
+    "team": [
+     [
+      "bellstein",
+      13
+     ],
+     [
+      "schwaermut",
+      13
+     ],
+     [
+      "gargolin",
+      14
+     ]
+    ],
+    "geld": 150,
+    "vor": [
+     "Bauer/froh: Salve. Setz dich ruhig, hier drängt dich keiner.",
+     "Bauer: „Festina lente“, haben die Römer gesagt. Eile mit Weile. Dann haben sie in aller Ruhe das größte Reich der Welt gebaut."
+    ],
+    "sieg": [
+     "Bauer/froh: Bene! Sehr schön. Jetzt weiß ich mehr über dich als nach einer ganzen Schularbeit."
+    ],
+    "sicht": 0,
+    "musik": "kampf"
+   },
+   "t": [
+    "Bauer: Du schaust beim Kämpfen zuerst auf dein Sonari und dann auf meines. Behalt das bei. Die meisten machen es umgekehrt.",
+    "Bauer/ernst: Und wenn du einmal nicht weißt, was richtig ist: Frag dich, was du morgen gern getan hättest.",
+    "Bauer/froh: Das ist nicht aus der Bibel. Das ist von meiner Großmutter."
+   ],
+   "nach": [
+    [
+     "su1",
+     [
+      "Bauer: Eine Klasse, die nachts wartet? Dann würd ich mich fragen, worauf.",
+      "Bauer/ernst: Wer immer nur Unterricht bekommt, dem hat vielleicht noch nie jemand gesagt, dass die Stunde aus ist."
+     ]
+    ],
+    [
+     "su_fertig",
+     [
+      "Bauer/froh: „Ite, missa est.“ Geht, es ist aus. Der schönste Satz der ganzen Messe, sagen die Ministranten.",
+      "Bauer: Ich glaub, du weißt inzwischen, was ich mein."
+     ]
+    ]
+   ],
+   "zeit": "tag",
+   "wenn": "su_alle"
+  },
+  {
+   "id": "le_buchner",
+   "bild": "buchner",
+   "x": 3,
+   "y": 5,
+   "blick": "f",
+   "zeit": "tag",
+   "wenn": "su_alle",
+   "t": [
+    "Buchner: ...",
+    "Sie nickt dir zu. Es ist ein sehr altes Nicken.",
+    "Buchner: Früher hat man noch gegrüßt, ohne dabei auf etwas zu drücken. Das war normal. Normal ist etwas Schönes."
+   ],
+   "nach": [
+    [
+     "su1",
+     [
+      "Buchner: Eine Zimmernummer Null. So etwas hat es früher nicht gegeben.",
+      "Buchner/ernst: Doch. Einmal. Da hat man aber nicht darüber geredet."
+     ]
+    ],
+    [
+     "su_fertig",
+     [
+      "Buchner/froh: Heute ist ein ganz normaler Tag. Ich hab es sofort gemerkt.",
+      "Sie legt dir ein Karamellzuckerl in die Hand. Es ist älter als du und schmeckt großartig."
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "su_hoe",
+   "bild": "hoechstaetter",
+   "x": 11,
+   "y": 10,
+   "blick": "l",
+   "skript": "su_hoechstaetter",
+   "wenn": "su1",
+   "bis": "su_fertig",
+   "zeit": "nacht"
   }
  ],
  "trigger": [],
@@ -16568,7 +19305,8 @@ y": 672
    },
    "t": [
     "Theatergruppe: „Wir suchen noch jemand für die Rolle vom Baum. Wichtig: Der Baum hat Text.“"
-   ]
+   ],
+   "skript": "su_plan"
   },
   {
    "x0": 12,
@@ -16600,6 +19338,55 @@ y": 672
    "t": [
     "RESONANZ AG: „Ruhige Klassen. Ruhige Sonari. Gratis für Schulen!“ Jemand hat einen Bart dazugemalt. Und noch jemand einen Bart auf den Bart."
    ]
+  },
+  {
+   "x0": 16,
+   "y0": 2,
+   "x1": 16,
+   "y1": 2,
+   "bis": "nie",
+   "skript": "su_garderobe",
+   "t": [
+    ""
+   ]
+  },
+  {
+   "x0": 17,
+   "y0": 2,
+   "x1": 17,
+   "y1": 2,
+   "bis": "nie",
+   "skript": "su_garderobe",
+   "t": [
+    ""
+   ]
+  },
+  {
+   "x0": 18,
+   "y0": 2,
+   "x1": 18,
+   "y1": 2,
+   "bis": "nie",
+   "skript": "su_garderobe",
+   "t": [
+    ""
+   ]
+  },
+  {
+   "ding": 1,
+   "x0": 12,
+   "y0": 10,
+   "x1": 13,
+   "y1": 10,
+   "skript": "su_gerhard",
+   "t": [
+    ""
+   ],
+   "bis": "su_fertig",
+   "wenn": "su1",
+   "offen": {
+    "zeit": "tag"
+   }
   }
  ],
  "nachts": "#6c7098",
@@ -16611,6 +19398,19 @@ y": 672
    "ding": "tee",
    "n": 1,
    "offen": true
+  }
+ ],
+ "beginn": [
+  {
+   "id": "su_lampen",
+   "wenn": "su1",
+   "bis": "su_nacht",
+   "zeit": "nacht"
+  },
+  {
+   "id": "su_frueh",
+   "wenn": "su_ende",
+   "bis": "su_fertig"
   }
  ],
  "name": "kmh_aula",
@@ -16625,11 +19425,6 @@ y": 672
   {
    "img": "spinde",
    "x": 76,
-   "y": 48
-  },
-  {
-   "img": "garderobe",
-   "x": 253,
    "y": 48
   },
   {
@@ -16655,9 +19450,9 @@ y": 672
   {
    "img": "kmh_foto24",
    "x": 186,
-   "y": 30,
+   "y": 49,
    "wenn": "ho_fertig",
-   "hoch": 2
+   "hoch": 20
   },
   {
    "img": "kmh_tuer2",
@@ -16711,6 +19506,58 @@ y": 672
    "img": "besen",
    "x": 98,
    "y": 112
+  },
+  {
+   "img": "su_plan",
+   "x": 177,
+   "y": 49,
+   "wenn": "rufer_dollinger",
+   "bis": "su_fertig",
+   "hoch": 20
+  },
+  {
+   "img": "garderobe",
+   "x": 253,
+   "y": 48,
+   "bis": "su1"
+  },
+  {
+   "img": "garderobe",
+   "x": 253,
+   "y": 48,
+   "wenn": "su1",
+   "bis": "su_fertig",
+   "zeit": "tag"
+  },
+  {
+   "img": "garderobe",
+   "x": 253,
+   "y": 48,
+   "wenn": "su_fertig"
+  },
+  {
+   "img": "su_tuer0",
+   "x": 266,
+   "y": 32,
+   "wenn": "su1",
+   "bis": "su_fertig",
+   "zeit": "nacht"
+  },
+  {
+   "img": "notenstuhl",
+   "x": 207,
+   "y": 170,
+   "wenn": "su1",
+   "bis": "su_fertig",
+   "zeit": "nacht"
+  },
+  {
+   "img": "su_suppe",
+   "x": 195,
+   "y": 174,
+   "wenn": "su1",
+   "bis": "su_fertig",
+   "zeit": "nacht"
   }
  ],
  "lichter": [
@@ -16740,12 +19587,21 @@ y": 672
    "y": 92,
    "r": 54,
    "c": "ffc870"
+  },
+  {
+   "x": 280,
+   "y": 36,
+   "r": 22,
+   "c": "c8e0ff",
+   "wenn": "su1",
+   "bis": "su_fertig",
+   "zeit": "nacht"
   }
  ],
  "solid": [
   "###################",
   "###################",
-  "#########.......###",
+  "#########..........",
   "...................",
   "...................",
   "...................",
@@ -16787,7 +19643,7 @@ y": 672
   "...................",
   "..................."
  ]
-}           {
+}  {
  "musik": "nachsitzen",
  "innen": true,
  "texte": [
@@ -17809,7 +20665,112 @@ y": 672
    "x": 9,
    "y": 4,
    "blick": "f",
-   "skript": "anselm"
+   "skript": "anselm",
+   "fort": [
+    "su_ende",
+    "nie",
+    "tag"
+   ]
+  },
+  {
+   "id": "le_bauer",
+   "bild": "bauer",
+   "x": 5,
+   "y": 7,
+   "blick": "s",
+   "rufer": {
+    "fragt": "Bauer: Hast du Lust auf einen Kampf? In aller Freundschaft.",
+    "nein": [
+     "Bauer/froh: Auch ein Nein ist eine Antwort. Komm wieder, wenn dir danach ist."
+    ],
+    "name": "Bauer",
+    "bild": "bauer",
+    "team": [
+     [
+      "bellstein",
+      13
+     ],
+     [
+      "schwaermut",
+      13
+     ],
+     [
+      "gargolin",
+      14
+     ]
+    ],
+    "geld": 150,
+    "vor": [
+     "Bauer/froh: Salve. Setz dich ruhig, hier drängt dich keiner.",
+     "Bauer: „Festina lente“, haben die Römer gesagt. Eile mit Weile. Dann haben sie in aller Ruhe das größte Reich der Welt gebaut."
+    ],
+    "sieg": [
+     "Bauer/froh: Bene! Sehr schön. Jetzt weiß ich mehr über dich als nach einer ganzen Schularbeit."
+    ],
+    "sicht": 0,
+    "musik": "kampf"
+   },
+   "t": [
+    "Bauer: Du schaust beim Kämpfen zuerst auf dein Sonari und dann auf meines. Behalt das bei. Die meisten machen es umgekehrt.",
+    "Bauer/ernst: Und wenn du einmal nicht weißt, was richtig ist: Frag dich, was du morgen gern getan hättest.",
+    "Bauer/froh: Das ist nicht aus der Bibel. Das ist von meiner Großmutter."
+   ],
+   "nach": [
+    [
+     "su1",
+     [
+      "Bauer: Eine Klasse, die nachts wartet? Dann würd ich mich fragen, worauf.",
+      "Bauer/ernst: Wer immer nur Unterricht bekommt, dem hat vielleicht noch nie jemand gesagt, dass die Stunde aus ist."
+     ]
+    ],
+    [
+     "su_fertig",
+     [
+      "Bauer/froh: „Ite, missa est.“ Geht, es ist aus. Der schönste Satz der ganzen Messe, sagen die Ministranten.",
+      "Bauer: Ich glaub, du weißt inzwischen, was ich mein."
+     ]
+    ]
+   ],
+   "zeit": "tag",
+   "fort": [
+    "su_alle",
+    "nie",
+    "tag"
+   ]
+  },
+  {
+   "id": "le_buchner",
+   "bild": "buchner",
+   "x": 11,
+   "y": 7,
+   "blick": "b",
+   "zeit": "tag",
+   "fort": [
+    "su_ende",
+    "nie",
+    "tag"
+   ],
+   "t": [
+    "Buchner: ...",
+    "Sie nickt dir zu. Es ist ein sehr altes Nicken.",
+    "Buchner: Früher hat man noch gegrüßt, ohne dabei auf etwas zu drücken. Das war normal. Normal ist etwas Schönes."
+   ],
+   "nach": [
+    [
+     "su1",
+     [
+      "Buchner: Eine Zimmernummer Null. So etwas hat es früher nicht gegeben.",
+      "Buchner/ernst: Doch. Einmal. Da hat man aber nicht darüber geredet."
+     ]
+    ],
+    [
+     "su_fertig",
+     [
+      "Buchner/froh: Heute ist ein ganz normaler Tag. Ich hab es sofort gemerkt.",
+      "Sie legt dir ein Karamellzuckerl in die Hand. Es ist älter als du und schmeckt großartig."
+     ]
+    ]
+   ]
   }
  ],
  "trigger": [],
@@ -17992,7 +20953,7 @@ y": 672
   "...............",
   "..............."
  ]
-}      {
+}              {
  "musik": "dorf",
  "innen": true,
  "texte": [
@@ -18122,6 +21083,39 @@ y": 672
    "y": 4,
    "wer": "",
    "t": [
+    "Am Lehrerpult liegt ein Apfel, der am Tag nicht da ist. Daneben ein Zettel, mit Kreide geschrieben: „Danke für die Stunde.“",
+    "Darunter fünfundzwanzig Unterschriften. Eine davon schaut aus wie deine."
+   ],
+   "wenn": "su_ja",
+   "zeit": "nacht"
+  },
+  {
+   "x": 11,
+   "y": 4,
+   "wer": "",
+   "t": [
+    "Am Lehrerpult liegt ein Apfel, der am Tag nicht da ist. Daneben ein Zettel, mit Kreide geschrieben: „Danke für die Stunde.“",
+    "Darunter fünfundzwanzig Unterschriften. Eine davon schaut aus wie deine."
+   ],
+   "wenn": "su_ja",
+   "zeit": "nacht"
+  },
+  {
+   "x": 12,
+   "y": 4,
+   "wer": "",
+   "t": [
+    "Am Lehrerpult liegt ein Apfel, der am Tag nicht da ist. Daneben ein Zettel, mit Kreide geschrieben: „Danke für die Stunde.“",
+    "Darunter fünfundzwanzig Unterschriften. Eine davon schaut aus wie deine."
+   ],
+   "wenn": "su_ja",
+   "zeit": "nacht"
+  },
+  {
+   "x": 10,
+   "y": 4,
+   "wer": "",
+   "t": [
     "Das Lehrerpult. Ein Apfel, eine Thermoskanne und ein Rotstift, der schon viel gesehen hat.",
     "Auf dem Rotstift klebt ein Schildchen: „Weißenböck. Bleibt hier.“"
    ]
@@ -18164,6 +21158,11 @@ y": 672
    "y": 4,
    "blick": "f",
    "zeit": "tag",
+   "fort": [
+    "su_ende",
+    "nie",
+    "tag"
+   ],
    "skript": "stundenwiederholung"
   },
   {
@@ -18368,6 +21367,11 @@ y": 672
    "y": 6,
    "blick": "b",
    "zeit": "tag",
+   "fort": [
+    "su_ende",
+    "nie",
+    "tag"
+   ],
    "sitz": 3,
    "t": [
     "Bub: Pst. Was ist sehr effektiv gegen Schatten? Schnell!",
@@ -18381,6 +21385,11 @@ y": 672
    "y": 6,
    "blick": "b",
    "zeit": "tag",
+   "fort": [
+    "su_ende",
+    "nie",
+    "tag"
+   ],
    "sitz": 3,
    "t": [
     "Mädchen: Ich sitz ganz vorn. Nicht weil ich brav bin. Hier hinten zieht es so komisch."
@@ -18393,6 +21402,11 @@ y": 672
    "y": 8,
    "blick": "b",
    "zeit": "tag",
+   "fort": [
+    "su_ende",
+    "nie",
+    "tag"
+   ],
    "sitz": 3,
    "t": [
     "Tobias: Ich hab in der Früh eine Kreide gefunden, die war warm."
@@ -18405,6 +21419,11 @@ y": 672
    "y": 8,
    "blick": "b",
    "zeit": "tag",
+   "fort": [
+    "su_ende",
+    "nie",
+    "tag"
+   ],
    "sitz": 3,
    "t": [
     "Schüler: Mein Platz war heute schon wieder besetzt. Von niemand. Aber der Sessel war warm."
@@ -18417,9 +21436,63 @@ y": 672
    "y": 10,
    "blick": "b",
    "zeit": "tag",
+   "fort": [
+    "su_ende",
+    "nie",
+    "tag"
+   ],
    "sitz": 3,
    "t": [
     "Schüler: Letzte Reihe, beste Reihe. Man hört nichts, man sieht nichts, man lernt nichts."
+   ]
+  },
+  {
+   "id": "le_vogt",
+   "bild": "vogt",
+   "x": 9,
+   "y": 4,
+   "blick": "f",
+   "wenn": "su_ende",
+   "zeit": "tag",
+   "fort": [
+    "su_alle",
+    "nie",
+    "tag"
+   ],
+   "t": [
+    "Vogt: Fünfzehn Sessel, kein einziger Beistrichfehler. So eine Klasse hatte ich noch nie.",
+    "Vogt/ernst: Sag jetzt nicht, dass niemand da ist. Olf ist da.",
+    "Vogt: Und Olf zählt nicht. Das sagt er selber."
+   ],
+   "nach": [
+    [
+     "ks_glocke",
+     [
+      "Vogt/froh: „Schöne Ferien!“ Großes F, Rufzeichen, alles richtig. Ich lass es stehen.",
+      "Vogt/ernst: Die Handschrift ist trotzdem eine Zumutung.",
+      "Vogt: Jetzt sag nicht, das ist Geschmackssache. Ist es nicht."
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "le_olf",
+   "bild": "olf",
+   "x": 13,
+   "y": 10,
+   "blick": "b",
+   "wenn": "su_ende",
+   "zeit": "tag",
+   "fort": [
+    "su_alle",
+    "nie",
+    "tag"
+   ],
+   "sitz": 3,
+   "t": [
+    "Olf: Servus.",
+    "Olf: Letzte Reihe. Beste Reihe. Man muss nichts verbessern.",
+    "Olf: Vogt glaubt, ich hör zu. Soll sein. Ist mir egal."
    ]
   }
  ],
@@ -18564,6 +21637,14 @@ y": 672
    "img": "schulbank",
    "x": 203,
    "y": 160
+  },
+  {
+   "img": "su_apfel",
+   "x": 200,
+   "y": 81,
+   "hoch": 20,
+   "wenn": "su_ja",
+   "zeit": "nacht"
   }
  ],
  "lichter": [
@@ -18619,7 +21700,7 @@ y": 672
   "................",
   "................"
  ]
-}           {
+}         {
  "musik": "dorf",
  "innen": true,
  "texte": [
@@ -18790,6 +21871,14 @@ y": 672
    "wandert": true,
    "quer": true,
    "rueckwaerts": true,
+   "launen": [
+    [
+     "Mag. Höchstätter/schreck: Borger, gib das Snus raus!"
+    ],
+    [
+     "Mag. Höchstätter: Einen Moment. Borger, gib das Snus raus! ... So. Jetzt wieder du."
+    ]
+   ],
    "nach": [
     [
      "ho1",
@@ -18803,6 +21892,22 @@ y": 672
       "Mag. Höchstätter: Gestern hab ich es noch einmal vorwärts versucht. Drei Schritte. Dann hab ich die Tür gesehen, bevor ich dagegengelaufen bin. Wo bleibt da die Musik?",
       "Mag. Höchstätter/froh: Robert singt jetzt mit. Zweite Stimme. Man hört ihn nur, wenn man nicht hinschaut."
      ]
+    ],
+    [
+     "su1",
+     [
+      "Mag. Höchstätter: Ja, heute. Nein, nicht am Tag.",
+      "Mag. Höchstätter/froh: So. Jetzt darfst du fragen, wann.",
+      "Mag. Höchstätter: Ich sitz nach neun in der Aula. Gerhard hat Suppe gemacht. Er kann nicht kochen, sag ihm das nicht."
+     ]
+    ],
+    [
+     "su_fertig",
+     [
+      "Mag. Höchstätter: Gerhard gratuliert. Er hat gesagt, das wird nichts. Er meint das nett.",
+      "Mag. Höchstätter/ernst: Die 9Z hat jetzt frei. Weißt du, wie leise es ist, wenn fünfundzwanzig Leute ausschlafen?",
+      "Mag. Höchstätter/froh: Und der linke Schuh war heute zum ersten Mal wieder mit. Er sagt, es war ihm dort eh zu fad."
+     ]
     ]
    ]
   },
@@ -18813,6 +21918,11 @@ y": 672
    "y": 6,
    "blick": "b",
    "zeit": "tag",
+   "fort": [
+    "su_ende",
+    "nie",
+    "tag"
+   ],
    "sitz": 2,
    "t": [
     "Schülerin: Ich sing Alt. Sagt man mir. Ich bin zwölf.",
@@ -18835,9 +21945,33 @@ y": 672
    "y": 8,
    "blick": "b",
    "zeit": "tag",
+   "fort": [
+    "su_ende",
+    "nie",
+    "tag"
+   ],
    "sitz": 2,
    "t": [
     "Bub: Ich bin im Stimmbruch. Bei mir kommen immer zwei Töne auf einmal. Mag. Höchstätter sagt, das ist ein Akkord."
+   ]
+  },
+  {
+   "id": "le_buchner",
+   "bild": "buchner",
+   "x": 8,
+   "y": 3,
+   "blick": "l",
+   "wenn": "su_ende",
+   "zeit": "tag",
+   "fort": [
+    "su_alle",
+    "nie",
+    "tag"
+   ],
+   "t": [
+    "Sie hört dem Grammophon zu. Es läuft nicht.",
+    "Buchner: Früher hat man eine Platte aufgelegt und sich hingesetzt. Beides nacheinander. Das war normal.",
+    "Buchner/froh: Der Herr Kollege geht rückwärts. Das ist wenigstens die richtige Richtung."
    ]
   }
  ],
@@ -19010,7 +22144,7 @@ y": 672
   "...............",
   "..............."
  ]
-}       {
+}          {
  "musik": "nachsitzen",
  "innen": true,
  "texte": [
@@ -20042,6 +23176,598 @@ y": 672
   "......................."
  ]
 }         {
+ "musik": "nachsitzen",
+ "innen": true,
+ "texte": [
+  {
+   "x": 8,
+   "y": 4,
+   "wer": "",
+   "t": [
+    "Ein Pult mit vierzig Heften. In jedem steht derselbe Satz, und in jedem ist etwas anderes rot angestrichen."
+   ],
+   "seite": true
+  },
+  {
+   "x": 9,
+   "y": 4,
+   "wer": "",
+   "t": [
+    "Ein Pult mit vierzig Heften. In jedem steht derselbe Satz, und in jedem ist etwas anderes rot angestrichen."
+   ]
+  },
+  {
+   "x": 10,
+   "y": 4,
+   "wer": "",
+   "t": [
+    "Ein Pult mit vierzig Heften. In jedem steht derselbe Satz, und in jedem ist etwas anderes rot angestrichen."
+   ],
+   "seite": true
+  },
+  {
+   "x": 2,
+   "y": 2,
+   "wer": "",
+   "t": [
+    ""
+   ],
+   "skript": "su_tafel"
+  },
+  {
+   "x": 3,
+   "y": 2,
+   "wer": "",
+   "t": [
+    ""
+   ],
+   "skript": "su_tafel"
+  },
+  {
+   "x": 4,
+   "y": 2,
+   "wer": "",
+   "t": [
+    ""
+   ],
+   "skript": "su_tafel"
+  },
+  {
+   "x": 5,
+   "y": 2,
+   "wer": "",
+   "t": [
+    ""
+   ],
+   "skript": "su_tafel"
+  },
+  {
+   "x": 6,
+   "y": 2,
+   "wer": "",
+   "t": [
+    ""
+   ],
+   "skript": "su_tafel"
+  },
+  {
+   "x": 7,
+   "y": 2,
+   "wer": "",
+   "t": [
+    ""
+   ],
+   "skript": "su_tafel"
+  },
+  {
+   "x": 8,
+   "y": 2,
+   "wer": "",
+   "t": [
+    ""
+   ],
+   "skript": "su_tafel"
+  },
+  {
+   "x": 9,
+   "y": 2,
+   "wer": "",
+   "t": [
+    ""
+   ],
+   "skript": "su_tafel"
+  }
+ ],
+ "warps": [
+  {
+   "x": 6,
+   "y": 9,
+   "ziel": "kmh_9z",
+   "zx": 6,
+   "zy": 3,
+   "blick": "f",
+   "matte": true
+  }
+ ],
+ "npcs": [
+  {
+   "id": "su_vogt",
+   "bild": "vogt",
+   "x": 6,
+   "y": 4,
+   "blick": "f",
+   "skript": "su_vogt_fragt"
+  }
+ ],
+ "trigger": [],
+ "spawns": {},
+ "titel": "KMH Gymnasium, 1. Stunde",
+ "rand": [
+  10,
+  34,
+  10,
+  9
+ ],
+ "dunkel": "#8088b0",
+ "allein": 1,
+ "beginn": [
+  {
+   "id": "su_vogt_da",
+   "bis": "su_vogt_da"
+  }
+ ],
+ "name": "kmh_su1",
+ "w": 13,
+ "h": 10,
+ "objekte": [
+  {
+   "img": "pult_schule",
+   "x": 127,
+   "y": 80
+  },
+  {
+   "img": "schulbank",
+   "x": 11,
+   "y": 112
+  },
+  {
+   "img": "schulbank",
+   "x": 59,
+   "y": 112
+  },
+  {
+   "img": "schulbank",
+   "x": 139,
+   "y": 112
+  }
+ ],
+ "lichter": [
+  {
+   "x": 110,
+   "y": 40,
+   "r": 80,
+   "c": "ffe0a8"
+  }
+ ],
+ "solid": [
+  "#############",
+  "#############",
+  ".............",
+  ".............",
+  "........####.",
+  ".............",
+  ".##.##...##..",
+  ".............",
+  ".............",
+  "............."
+ ],
+ "boden": [
+  "WWWWWWWWWWWWW",
+  "WWWWWWWWWWWWW",
+  ".............",
+  ".............",
+  ".............",
+  ".............",
+  ".............",
+  ".............",
+  ".............",
+  "............."
+ ],
+ "zone": [
+  ".............",
+  ".............",
+  ".............",
+  ".............",
+  ".............",
+  ".............",
+  ".............",
+  ".............",
+  ".............",
+  "............."
+ ]
+}  {
+ "musik": "nachsitzen",
+ "innen": true,
+ "texte": [
+  {
+   "x": 3,
+   "y": 4,
+   "wer": "",
+   "t": [
+    "Ein leerer Sessel. Er ist dir zugewandt. Vorhin war er es noch nicht."
+   ]
+  },
+  {
+   "x": 7,
+   "y": 4,
+   "wer": "",
+   "t": [
+    "Ein leerer Sessel. Er ist dir zugewandt. Vorhin war er es noch nicht."
+   ]
+  },
+  {
+   "x": 2,
+   "y": 6,
+   "wer": "",
+   "t": [
+    "Ein leerer Sessel. Er ist dir zugewandt. Vorhin war er es noch nicht."
+   ]
+  },
+  {
+   "x": 8,
+   "y": 6,
+   "wer": "",
+   "t": [
+    "Ein leerer Sessel. Er ist dir zugewandt. Vorhin war er es noch nicht."
+   ]
+  },
+  {
+   "x": 3,
+   "y": 7,
+   "wer": "",
+   "t": [
+    "Ein leerer Sessel. Er ist dir zugewandt. Vorhin war er es noch nicht."
+   ]
+  },
+  {
+   "x": 7,
+   "y": 7,
+   "wer": "",
+   "t": [
+    "Ein leerer Sessel. Er ist dir zugewandt. Vorhin war er es noch nicht."
+   ]
+  }
+ ],
+ "warps": [
+  {
+   "x": 5,
+   "y": 9,
+   "ziel": "kmh_9z",
+   "zx": 18,
+   "zy": 3,
+   "blick": "f",
+   "matte": true
+  }
+ ],
+ "npcs": [
+  {
+   "id": "su_gschwendtner",
+   "bild": "gschwendtner",
+   "x": 5,
+   "y": 4,
+   "blick": "f",
+   "skript": "su_frage_stellt"
+  }
+ ],
+ "trigger": [],
+ "spawns": {},
+ "titel": "KMH Gymnasium, 2. Stunde",
+ "rand": [
+  10,
+  34,
+  10,
+  9
+ ],
+ "dunkel": "#7078a4",
+ "allein": 1,
+ "beginn": [
+  {
+   "id": "su_frage_da",
+   "bis": "su_frage_da"
+  }
+ ],
+ "name": "kmh_su2",
+ "w": 11,
+ "h": 10,
+ "objekte": [
+  {
+   "img": "notenstuhl",
+   "x": 47,
+   "y": 74
+  },
+  {
+   "img": "notenstuhl",
+   "x": 111,
+   "y": 74
+  },
+  {
+   "img": "notenstuhl",
+   "x": 31,
+   "y": 106
+  },
+  {
+   "img": "notenstuhl",
+   "x": 127,
+   "y": 106
+  },
+  {
+   "img": "notenstuhl",
+   "x": 47,
+   "y": 122
+  },
+  {
+   "img": "notenstuhl",
+   "x": 111,
+   "y": 122
+  },
+  {
+   "img": "kerzen",
+   "x": -4,
+   "y": 64
+  },
+  {
+   "img": "kerzen",
+   "x": 156,
+   "y": 64
+  },
+  {
+   "img": "pflanze",
+   "x": -4,
+   "y": 160
+  }
+ ],
+ "lichter": [
+  {
+   "x": 7,
+   "y": 26,
+   "r": 52,
+   "c": "ffb050"
+  },
+  {
+   "x": 167,
+   "y": 26,
+   "r": 52,
+   "c": "ffb050"
+  },
+  {
+   "x": 96,
+   "y": 84,
+   "r": 80,
+   "c": "ffd8a0"
+  }
+ ],
+ "solid": [
+  "###########",
+  "###########",
+  "...........",
+  "#.........#",
+  "...#...#...",
+  "...........",
+  "..#.....#..",
+  "...#...#...",
+  "...........",
+  "#.........."
+ ],
+ "boden": [
+  "WWWWWWWWWWW",
+  "WWWWWWWWWWW",
+  "...........",
+  "...........",
+  "...ttttt...",
+  "...ttttt...",
+  "...ttttt...",
+  "...ttttt...",
+  "...........",
+  "..........."
+ ],
+ "zone": [
+  "...........",
+  "...........",
+  "...........",
+  "...........",
+  "...........",
+  "...........",
+  "...........",
+  "...........",
+  "...........",
+  "..........."
+ ]
+}          {
+ "musik": "nachsitzen",
+ "innen": true,
+ "texte": [
+  {
+   "x": 1,
+   "y": 2,
+   "wer": "",
+   "t": [
+    "Eine Sprossenwand. Die Sprossen sind warm, als wär gerade jemand hinauf."
+   ]
+  },
+  {
+   "x": 2,
+   "y": 2,
+   "wer": "",
+   "t": [
+    "Eine Sprossenwand. Die Sprossen sind warm, als wär gerade jemand hinauf."
+   ]
+  },
+  {
+   "x": 3,
+   "y": 2,
+   "wer": "",
+   "t": [
+    "Eine Sprossenwand. Die Sprossen sind warm, als wär gerade jemand hinauf."
+   ]
+  },
+  {
+   "x": 14,
+   "y": 2,
+   "wer": "",
+   "t": [
+    "Eine Sprossenwand. Die Sprossen sind warm, als wär gerade jemand hinauf."
+   ]
+  },
+  {
+   "x": 15,
+   "y": 2,
+   "wer": "",
+   "t": [
+    "Eine Sprossenwand. Die Sprossen sind warm, als wär gerade jemand hinauf."
+   ]
+  },
+  {
+   "x": 16,
+   "y": 2,
+   "wer": "",
+   "t": [
+    "Eine Sprossenwand. Die Sprossen sind warm, als wär gerade jemand hinauf."
+   ]
+  }
+ ],
+ "warps": [
+  {
+   "x": 9,
+   "y": 11,
+   "ziel": "kmh_9z",
+   "zx": 21,
+   "zy": 3,
+   "blick": "f",
+   "matte": true
+  }
+ ],
+ "npcs": [
+  {
+   "id": "su_lauf0",
+   "bild": "herr_poetscher",
+   "x": 3,
+   "y": 6,
+   "blick": "f",
+   "skript": "su_lauf0",
+   "rennt": true,
+   "lustig": true
+  },
+  {
+   "id": "su_lauf1",
+   "bild": "herr_poetscher",
+   "x": 9,
+   "y": 5,
+   "blick": "f",
+   "skript": "su_lauf1",
+   "rennt": true,
+   "lustig": true
+  },
+  {
+   "id": "su_lauf2",
+   "bild": "herr_poetscher",
+   "x": 15,
+   "y": 7,
+   "blick": "f",
+   "skript": "su_lauf2",
+   "rennt": true,
+   "lustig": true,
+   "stolpert": true
+  }
+ ],
+ "trigger": [],
+ "spawns": {},
+ "titel": "KMH Gymnasium, 3. Stunde",
+ "rand": [
+  10,
+  34,
+  10,
+  9
+ ],
+ "dunkel": "#2c3050",
+ "allein": 1,
+ "supplier": {
+  "art": "saal"
+ },
+ "beginn": [
+  {
+   "id": "su_saal_da",
+   "bis": "su_saal_da"
+  }
+ ],
+ "name": "kmh_su3",
+ "w": 19,
+ "h": 12,
+ "objekte": [
+  {
+   "img": "sprossenwand",
+   "x": 12,
+   "y": 48
+  },
+  {
+   "img": "sprossenwand",
+   "x": 220,
+   "y": 48
+  },
+  {
+   "img": "springkasten",
+   "x": -5,
+   "y": 176
+  },
+  {
+   "img": "weichmatte",
+   "x": 235,
+   "y": 176
+  }
+ ],
+ "lichter": [],
+ "solid": [
+  "###################",
+  "###################",
+  ".###..........###..",
+  "...................",
+  "...................",
+  "...................",
+  "...................",
+  "...................",
+  "...................",
+  "...............###.",
+  "##.............###.",
+  "..................."
+ ],
+ "boden": [
+  "WWWWWWWWWWWWWWWWWWW",
+  "WWWWWWWWWWWWWWWWWWW",
+  "...................",
+  "...................",
+  "...................",
+  "...................",
+  "...................",
+  "...................",
+  "...................",
+  "...................",
+  "...................",
+  "..................."
+ ],
+ "zone": [
+  "...................",
+  "...................",
+  "...................",
+  "...................",
+  "...................",
+  "...................",
+  "...................",
+  "...................",
+  "...................",
+  "...................",
+  "...................",
+  "..................."
+ ]
+} {
  "musik": "dorf",
  "innen": false,
  "texte": [
@@ -20521,7 +24247,12 @@ y": 672
     "Maxi: Du warst auch da? In der 8A? Dann hast du ja überlebt!",
     "Maxi/froh: Sag, stimmt es, dass man den Stoff nachher nie wieder braucht? Sag bitte ja."
    ],
-   "zeit": "tag"
+   "zeit": "tag",
+   "fort": [
+    "su_ende",
+    "nie",
+    "tag"
+   ]
   },
   {
    "id": "km_bub",
@@ -20530,6 +24261,11 @@ y": 672
    "y": 17,
    "blick": "b",
    "zeit": "tag",
+   "fort": [
+    "su_ende",
+    "nie",
+    "tag"
+   ],
    "t": [
     "Bub: Siebenunddreißig Mal daneben. Ich will den Weltrekord.",
     "Bub/froh: Nicht im Treffen. Im Danebenwerfen. Da ist die Konkurrenz kleiner."
@@ -20542,6 +24278,11 @@ y": 672
    "y": 20,
    "blick": "l",
    "zeit": "tag",
+   "fort": [
+    "su_ende",
+    "nie",
+    "tag"
+   ],
    "t": [
     "Mädchen: Neunzehn beide. Seit Dienstag.",
     "Mädchen/ernst: Keine von uns kann verlieren. Also spielen wir so lang, bis wir die Matura haben."
@@ -20554,6 +24295,11 @@ y": 672
    "y": 20,
    "blick": "s",
    "zeit": "tag",
+   "fort": [
+    "su_ende",
+    "nie",
+    "tag"
+   ],
    "t": [
     "Schülerin: Der Ball ist eigentlich eine Kastanie. Der richtige liegt am Dach. Alle richtigen liegen am Dach."
    ]
@@ -20565,7 +24311,195 @@ y": 672
    "y": 11,
    "blick": "l",
    "zeit": "tag",
+   "fort": [
+    "su_ende",
+    "nie",
+    "tag"
+   ],
    "skript": "pater_garten"
+  },
+  {
+   "id": "le_schwarz",
+   "bild": "schwarz",
+   "x": 38,
+   "y": 17,
+   "blick": "l",
+   "rufer": {
+    "fragt": "Schwarz: Magst du kämpfen? Ganz ohne Stress.",
+    "nein": [
+     "Schwarz/froh: Passt. Ich lauf dir nicht davon. Ich lauf generell ungern."
+    ],
+    "name": "Schwarz",
+    "bild": "schwarz",
+    "team": [
+     [
+      "muskelkater",
+      11
+     ],
+     [
+      "kikerzack",
+      12
+     ],
+     [
+      "rotorix",
+      13
+     ]
+    ],
+    "geld": 140,
+    "vor": [
+     "Schwarz/froh: Servas! Turnsaal ist zu, Physiksaal ist zu, Sonne scheint. Besser wird der Tag nicht mehr.",
+     "Schwarz: Alles fällt mit neun Komma acht eins. Du auch, ich auch. Da braucht man sich nicht stressen."
+    ],
+    "sieg": [
+     "Schwarz/froh: Na bitte! Sauber! Wer verliert, verliert. Hat trotzdem Spaß gemacht."
+    ],
+    "sicht": 0,
+    "musik": "kampf"
+   },
+   "t": [
+    "Schwarz: Weißt du, was der Trick ist? Nicht verkrampfen. Beim Werfen, beim Kämpfen, bei der Matura.",
+    "Schwarz/froh: Und wenn du doch verkrampfst, ist es auch wurscht. Dann probierst du es halt noch einmal."
+   ],
+   "nach": [
+    [
+     "su_fertig",
+     [
+      "Schwarz: Heut sind alle so ausgeschlafen. Unheimlich, oder? Ich bin immer ausgeschlafen, mir fällt das gar nicht auf."
+     ]
+    ]
+   ],
+   "zeit": "tag",
+   "fort": [
+    "su_alle",
+    "nie",
+    "tag"
+   ]
+  },
+  {
+   "id": "le_olf",
+   "bild": "olf",
+   "x": 37,
+   "y": 24,
+   "blick": "f",
+   "zeit": "tag",
+   "fort": [
+    "su_ende",
+    "nie",
+    "tag"
+   ],
+   "t": [
+    "Olf: Servus.",
+    "Neben Olf kracht ein Ast vom Baum. Olf schaut nicht hin.",
+    "Olf: Die Schularbeit? Ja, die war. Oder kommt die erst? Egal.",
+    "Olf: Zwei plus zwei ist vier. Wenn du fünf schreibst, ist mir das auch egal."
+   ],
+   "nach": [
+    [
+     "su1",
+     [
+      "Olf: Eine Klasse, die es nicht gibt? Die muss ich nicht verbessern. Passt.",
+      "Olf: Gestern ist in der Nacht jemand ohne Gesicht an meinem Fenster gestanden. Ich hab den Vorhang zugezogen. War mir egal."
+     ]
+    ],
+    [
+     "su_fertig",
+     [
+      "Olf: Alle reden davon, wie gut sie geschlafen haben. Ich schlaf immer gut.",
+      "Olf: Ob du die Welt rettest oder nicht: Montag ist Mathe. Oder auch nicht. Mir egal."
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "le_wiesinger",
+   "bild": "wiesinger",
+   "x": 30,
+   "y": 17,
+   "blick": "s",
+   "zeit": "tag",
+   "fort": [
+    "su_alle",
+    "nie",
+    "tag"
+   ],
+   "t": [
+    "Wiesinger/ernst: Wer rennt, steht. Wer redet, schweigt. Wer beides macht, kommt zu mir.",
+    "Wiesinger schaut nach links und nach rechts. Dann wird sie leiser.",
+    "Wiesinger/froh: Du nicht. Du darfst. Aber mach ein ernstes Gesicht, sonst wollen das alle."
+   ],
+   "nach": [
+    [
+     "su_fertig",
+     [
+      "Wiesinger/ernst: Heute Früh war es in der Schule vier Minuten lang vollkommen still. Niemand gibt es zu.",
+      "Wiesinger/froh: Falls du das warst: Danke. Falls dich wer fragt: Ich hab mit dir geschimpft."
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "le_herr_poetscher",
+   "bild": "herr_poetscher",
+   "x": 24,
+   "y": 17,
+   "blick": "f",
+   "zeit": "tag",
+   "fort": [
+    "su_alle",
+    "nie",
+    "tag"
+   ],
+   "rennt": true,
+   "lustig": true,
+   "t": [
+    "Herr Pötscher/froh: Hoppla! Hopp! Tschuldigung, ich brems so schlecht!",
+    "Herr Pötscher: Ich geh nicht komisch. Ich geh effizient. Der Rest der Welt geht komisch.",
+    "Herr Pötscher/ernst: Aber gelacht wird erst in der Pause.",
+    "Es ist Pause.",
+    "Herr Pötscher/ernst: Dann aber leise."
+   ],
+   "nach": [
+    [
+     "su_fertig",
+     [
+      "Herr Pötscher/froh: So gut geschlafen! Nur die Schuhe sind in der Früh ganz staubig gewesen. Als wär ich die ganze Nacht gerannt.",
+      "Herr Pötscher: Na ja. Ich renn ja wirklich gern."
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "le_gschwendtner",
+   "bild": "gschwendtner",
+   "x": 7,
+   "y": 9,
+   "blick": "s",
+   "zeit": "tag",
+   "fort": [
+    "su_alle",
+    "nie",
+    "tag"
+   ],
+   "t": [
+    "Gschwendtner: Die Kürbisse wissen, dass Herbst ist. Woher weißt du es?",
+    "Gschwendtner: Ich geb jeder Frage einen Tag Zeit. Manche brauchen zwei. Die Frage, was es zu Mittag gibt, liegt seit März bei mir.",
+    "Gschwendtner/froh: Heute trag ich den linken Socken rechts. Bis jetzt hat sich nichts verändert. Aber es ist ja erst Vormittag."
+   ],
+   "nach": [
+    [
+     "su1",
+     [
+      "Gschwendtner/ernst: Manchmal ist Schweigen die Antwort. Leider kann man es nicht benoten."
+     ]
+    ],
+    [
+     "su_fertig",
+     [
+      "Gschwendtner: Wenn eine Klasse frei hat, die es nicht gibt: Wer genießt dann die Ferien?",
+      "Gschwendtner/froh: Ich hab beschlossen, das nicht zu beantworten. Es geht mir ausgezeichnet damit."
+     ]
+    ]
+   ]
   },
   {
    "id": "burli",
@@ -22446,7 +26380,7 @@ y": 672
   "............................................",
   "............................................"
  ]
-}   {
+}          {
  "musik": "salzburg",
  "innen": true,
  "texte": [
@@ -29948,7 +33882,7 @@ y": 672
    "y": 6,
    "wer": "",
    "t": [
-    "Käsnudeln für zwei. Eine ist angebissen. Der Abdruck hat sehr viele Zähne."
+    "Kasnudeln für zwei. Eine ist angebissen. Der Abdruck hat sehr viele Zähne."
    ]
   },
   {
@@ -29956,7 +33890,7 @@ y": 672
    "y": 6,
    "wer": "",
    "t": [
-    "Käsnudeln für zwei. Eine ist angebissen. Der Abdruck hat sehr viele Zähne."
+    "Kasnudeln für zwei. Eine ist angebissen. Der Abdruck hat sehr viele Zähne."
    ]
   },
   {
@@ -29964,7 +33898,7 @@ y": 672
    "y": 6,
    "wer": "",
    "t": [
-    "Käsnudeln für zwei. Eine ist angebissen. Der Abdruck hat sehr viele Zähne."
+    "Kasnudeln für zwei. Eine ist angebissen. Der Abdruck hat sehr viele Zähne."
    ]
   },
   {
@@ -30085,7 +34019,7 @@ y": 672
    "blick": "f",
    "skript": "ausruhen",
    "t": [
-    "Wirt: Früher hat man ihm Ochsen hingestellt. Heute kriegt er Käsnudeln. Er ist ruhiger geworden.",
+    "Wirt: Früher hat man ihm Ochsen hingestellt. Heute kriegt er Kasnudeln. Er ist ruhiger geworden.",
     "Wirt/ernst: Wenn der Nebel steht, stell ich einen Teller hinters Haus. In der Früh ist er leer. Und abgewaschen.",
     "Wirt: Setz dich. Du schaust aus, als wärst du ihm schon nachgegangen."
    ],
@@ -30235,7 +34169,7 @@ y": 672
   "...............",
   "..............."
  ]
-}    {
+}        {
  "musik": "linz",
  "innen": false,
  "texte": [
@@ -31522,7 +35456,7 @@ y": 672
    "y": 39,
    "blick": "b",
    "t": [
-    "Standlerin: Tulpen. Vier Euro. Danke. Nächster.",
+    "Standlerin: Tulpen. Vier Klinger. Danke. Nächster.",
     "Standlerin: Das Sonari dort? Heißt Sonari. Sonari, Sitz. Sehen Sie, es sitzt. Mmmm.",
     "Sie summt, ohne es zu merken."
    ],
@@ -34842,7 +38776,7 @@ y": 672
   "..........................................................................",
   ".........................................................................."
  ]
-}       {
+}    {
  "musik": "linz",
  "innen": true,
  "texte": [
