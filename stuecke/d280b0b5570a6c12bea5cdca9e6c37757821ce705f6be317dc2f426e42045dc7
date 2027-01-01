@@ -1,4 +1,4 @@
-SONARI: ECHO DER STILLE (Version 0.47.2)
+SONARI: ECHO DER STILLE (Version 0.57.2)
 
 Starten:   EchoDerStille.exe doppelklicken. Keine Installation nötig.
            Die Datei EchoDerStille.pck muss im selben Ordner bleiben.
@@ -9,6 +9,7 @@ Steuerung (alles umstellbar: Menü, Optionen, Steuerung)
   Pfeiltasten oder WASD   gehen, auswählen
   Umschalt                rennen
   R oder F                aufs Radl steigen und wieder absteigen (sobald du eines hast)
+  P                       Fotomodus (am Controller die rechte Schultertaste). Fotos liegen im Ordner Bilder\Sonari
   Enter oder Leertaste    ansprechen, bestätigen
   Esc oder Rücktaste      zurück
   Esc oder M              Menü
