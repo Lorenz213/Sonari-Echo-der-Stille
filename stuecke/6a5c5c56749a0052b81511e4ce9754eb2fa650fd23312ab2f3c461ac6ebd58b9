@@ -1,4 +1,4 @@
-SONARI: ECHO DER STILLE (Version 0.45.0)
+SONARI: ECHO DER STILLE (Version 0.55.0)
 
 Starten:   EchoDerStille.exe doppelklicken. Keine Installation nötig.
            Die Datei EchoDerStille.pck muss im selben Ordner bleiben.
@@ -9,6 +9,7 @@ Steuerung (alles umstellbar: Menü, Optionen, Steuerung)
   Pfeiltasten oder WASD   gehen, auswählen
   Umschalt                rennen
   R oder F                aufs Radl steigen und wieder absteigen (sobald du eines hast)
+  P                       Fotomodus (am Controller die rechte Schultertaste). Fotos liegen im Ordner Bilder\Sonari
   Enter oder Leertaste    ansprechen, bestätigen
   Esc oder Rücktaste      zurück
   Esc oder M              Menü
@@ -23,8 +24,9 @@ Challenges: Nuzlocke und andere Regeln beim neuen Spiel oder im Menü einschalte
 Online:    am Titelbild "Online": mit einem Freund kämpfen oder Sonari tauschen. Einer startet die Lobby und schickt
            den Code, der andere fügt ihn ein. Beide brauchen dieselbe Version. Fragt die Windows-Firewall, erlauben.
            Im Code steht deine IP-Adresse, schick ihn nur Leuten, die du kennst.
-Soul Link: am Titelbild "Online", dann "Soul Link": ein eigener Lauf zu zweit. Eure Sonari sind paarweise verbunden, fällt eines, fällt
-           auch das andere. Einer legt den Lauf an und stellt die Regeln ein, der andere tritt mit dem Code bei.
+Soul Link: am Titelbild "Online", dann "Soul Link": ein eigener Lauf zu zweit, zu dritt oder zu viert. Was ihr im selben Gebiet fangt, ist
+           verbunden, fällt eines, fallen alle. Einer legt den Lauf an und stellt Spieler und Regeln ein, die anderen
+           treten mit dem Code bei.
            Spielen könnt ihr ihn nur gemeinsam, eure normalen Spielstände bleiben, wie sie sind.
 Spielstand: %APPDATA%\Godot\app_userdata\Echo der Stille   (heißt noch wie früher, damit alte Spielstände weitergehen)
 Ein Update ändert den Spielstand nicht.
