@@ -16,6 +16,26 @@ y": 672
    "y": 672
   },
   {
+   "img": "rand_trog_2_w",
+   "x": 496,
+   "y": 192
+  },
+  {
+   "img": "rand_trog_0_w",
+   "x": 480,
+   "y": 208
+  },
+  {
+   "img": "rand_trogro_0_w",
+   "x": 480,
+   "y": 224
+  },
+  {
+   "img": "rand_trogl_2_w",
+   "x": 496,
+   "y": 224
+  },
+  {
    "img": "rand_trogr_1_w",
    "x": 752,
    "y": 240
@@ -198,10 +218,10 @@ y": 672
   "################################################",
   "################################################",
   "################################################",
-  "################################################",
-  "#############################...################",
-  "#############################...################",
-  "##.########.############.####...##############.#",
+  "#####################################.###.######",
+  "################################...............#",
+  "###############################..............###",
+  "##.########.############.#######.............#.#",
   ".....#####...#.#####.........#..#############..#",
   "...#............................######.######..#",
   "...................###...#.....................#",
@@ -209,7 +229,7 @@ y": 672
   "...............................................#",
   "................................#...........#..#",
   "#.........###...........###........#######.....#",
-  "##................................#########....#",
+  "#.................................#########....#",
   "#................#.........######.#########....#",
   "#..#................#.............#########....#",
   "#..................................#######.....#",
@@ -223,11 +243,11 @@ y": 672
   "##.........................................#...#",
   "#.........#................#....#..............#",
   "#....#................#...............#........#",
-  "#..............................#..............##",
+  "#.........................###..#..............##",
   "#........#.....................................#",
   "#......#.....#........................#######..#",
   "#.....................................#######..#",
-  "#...#.......................###..#.............#",
+  "#...#............................#.............#",
   "#........#......#....#.........................#",
   "################################################"
  ],
@@ -305,13 +325,13 @@ y": 672
   ".g.ggggggg......................................",
   ".ggggggggg......................................",
   "..ggggg..g......................................",
-  ".gggg.gg.g.............................ggggg.gg.",
+  ".gggg.gg.g.............................ggggggg..",
   ".gg.ggg.gg.............................gg.ggg.g.",
-  ".......................................ggggg.gg.",
-  "..g.g..gggggggg.......g.ggggggggggg....g..g..gg.",
+  ".......................................ggggggg..",
+  "..g.g..gggggggg.......g.ggggggggggg....ggg...g..",
   "..gggggggg.ggg........ggggg.gggg.g.....gggggggg.",
-  "..g...g.ggg.g.g........gggggggggggg....g.gggggg.",
-  "...gggggggggg.g.......ggggggg.g.ggg.............",
+  "..g...g.ggg.g.g........gggggggggggg....ggg.gggg.",
+  "...gggggggggg.g.......gggg..ggg..gg.............",
   "..ggggggg.ggg.g.................................",
   "..ggggg.ggg.g.g.................................",
   "..g.ggggg.ggggg.................................",
@@ -319,7 +339,247 @@ y": 672
   "................................................",
   "................................................"
  ]
-}          {
+}         {
+ "musik": "wien",
+ "innen": true,
+ "texte": [
+  {
+   "x": 12,
+   "y": 2,
+   "wer": "",
+   "t": [
+    "Am Kühlschrank hängt ein Foto von einer Mauer. Darunter steht „Sommer“. Daneben hängt noch eines. „Winter“."
+   ]
+  },
+  {
+   "x": 4,
+   "y": 5,
+   "wer": "",
+   "t": [
+    "Du schaust durch. Ziegel. Sehr scharf."
+   ]
+  },
+  {
+   "x": 8,
+   "y": 6,
+   "wer": "",
+   "t": [
+    "Das Sofa steht mit der Lehne zum Zimmer und mit dem Gesicht zur Mauer."
+   ]
+  },
+  {
+   "x": 9,
+   "y": 6,
+   "wer": "",
+   "t": [
+    "Das Sofa steht mit der Lehne zum Zimmer und mit dem Gesicht zur Mauer."
+   ]
+  },
+  {
+   "x": 10,
+   "y": 6,
+   "wer": "",
+   "t": [
+    "Das Sofa steht mit der Lehne zum Zimmer und mit dem Gesicht zur Mauer."
+   ]
+  },
+  {
+   "x": 0,
+   "y": 2,
+   "wer": "",
+   "t": [
+    "Ein Heft für jedes Jahr. In jedem steht, welche Ziegel heuer locker geworden sind."
+   ],
+   "seite": true
+  },
+  {
+   "x": 1,
+   "y": 2,
+   "wer": "",
+   "t": [
+    "Ein Heft für jedes Jahr. In jedem steht, welche Ziegel heuer locker geworden sind."
+   ]
+  },
+  {
+   "x": 2,
+   "y": 2,
+   "wer": "",
+   "t": [
+    "Ein Heft für jedes Jahr. In jedem steht, welche Ziegel heuer locker geworden sind."
+   ],
+   "seite": true
+  }
+ ],
+ "warps": [
+  {
+   "x": 6,
+   "y": 9,
+   "ziel": "karlsplatz",
+   "zx": 41,
+   "zy": 11,
+   "blick": "f",
+   "matte": true
+  }
+ ],
+ "npcs": [
+  {
+   "id": "kar_aussicht_0",
+   "bild": "nb_oma",
+   "x": 6,
+   "y": 6,
+   "blick": "f",
+   "t": [
+    "Frau Zwettler: Im Inserat ist gestanden: „Unverbaubarer Blick auf die Karlskirche.“ Das stimmt. Von hinten. Aus zwei Metern.",
+    "Frau Zwettler: Vierhundertzwölf Ziegel hab ich im Blick. Einer schaut ein bisschen heraus. Das ist meiner."
+   ],
+   "nach": [
+    [
+     "kap10_ende",
+     [
+      "Frau Zwettler/froh: Wie der Ton zurück war, hat die ganze Mauer gesummt. Ich hab die Hand aus dem Fenster gehalten und mitgespürt. Den Blick hat sonst keiner."
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "kar_aussicht_1",
+   "bild": "echo_kranolf",
+   "x": 10,
+   "y": 8,
+   "blick": "s",
+   "t": [
+    "Ein Kranikrall sitzt am Fensterbrett und bewacht den Ziegel, der herausschaut."
+   ],
+   "huepft": true
+  }
+ ],
+ "trigger": [],
+ "spawns": {},
+ "titel": "Zimmer mit Kirchenblick",
+ "rand": [
+  10,
+  34,
+  10,
+  9
+ ],
+ "fenster": [
+  {
+   "x": 35,
+   "y": -21,
+   "stil": "n_blau",
+   "platz": 24
+  },
+  {
+   "x": 131,
+   "y": -21,
+   "stil": "n_blau",
+   "platz": 24
+  }
+ ],
+ "funde": [
+  {
+   "id": "kar_aussicht_12_8",
+   "x": 12,
+   "y": 8,
+   "ding": "melisse",
+   "n": 1,
+   "offen": true
+  }
+ ],
+ "name": "kar_aussicht",
+ "w": 13,
+ "h": 10,
+ "objekte": [
+  {
+   "img": "regal",
+   "x": 7,
+   "y": 48
+  },
+  {
+   "img": "kuehlschrank",
+   "x": 190,
+   "y": 48
+  },
+  {
+   "img": "fernrohr",
+   "x": 62,
+   "y": 96
+  },
+  {
+   "img": "sofa",
+   "x": 126,
+   "y": 112
+  },
+  {
+   "img": "nachttisch",
+   "x": -2,
+   "y": 160
+  },
+  {
+   "img": "pflanze2",
+   "x": -4,
+   "y": 96
+  }
+ ],
+ "lichter": [
+  {
+   "x": 56,
+   "y": 40,
+   "r": 44,
+   "c": "fff0c8",
+   "fenster": true
+  },
+  {
+   "x": 152,
+   "y": 40,
+   "r": 44,
+   "c": "fff0c8",
+   "fenster": true
+  },
+  {
+   "x": 6,
+   "y": 134,
+   "r": 40,
+   "c": "ffc878"
+  }
+ ],
+ "solid": [
+  "#############",
+  "#############",
+  "###.........#",
+  ".............",
+  ".............",
+  "#...#........",
+  "........###..",
+  ".............",
+  ".............",
+  "#............"
+ ],
+ "boden": [
+  "WWWWWWWWWWWWW",
+  "WWWWWWWWWWWWW",
+  ".............",
+  ".............",
+  ".............",
+  "....ttttt....",
+  "....ttttt....",
+  "....ttttt....",
+  ".............",
+  "............."
+ ],
+ "zone": [
+  ".............",
+  ".............",
+  ".............",
+  ".............",
+  ".............",
+  ".............",
+  ".............",
+  ".............",
+  ".............",
+  "............."
+ ]
+}   {
  "musik": "wien",
  "innen": true,
  "texte": [
@@ -588,6 +848,220 @@ y": 672
   "..............."
  ]
 }               {
+ "musik": "wien",
+ "innen": true,
+ "texte": [
+  {
+   "x": 0,
+   "y": 2,
+   "wer": "",
+   "t": [
+    "Zwei Fräcke und ein schwarzer Pullover. Im schwarzen Pullover hat er vierzig Jahre gearbeitet."
+   ]
+  },
+  {
+   "x": 1,
+   "y": 2,
+   "wer": "",
+   "t": [
+    "Zwei Fräcke und ein schwarzer Pullover. Im schwarzen Pullover hat er vierzig Jahre gearbeitet."
+   ]
+  },
+  {
+   "x": 2,
+   "y": 2,
+   "wer": "",
+   "t": [
+    "Zwei Fräcke und ein schwarzer Pullover. Im schwarzen Pullover hat er vierzig Jahre gearbeitet."
+   ]
+  },
+  {
+   "x": 10,
+   "y": 2,
+   "wer": "",
+   "t": [
+    "Textbücher. In jedem ist genau eine Stelle angestrichen. Daneben steht: „Hier vergisst er es.“"
+   ]
+  },
+  {
+   "x": 11,
+   "y": 2,
+   "wer": "",
+   "t": [
+    "Textbücher. In jedem ist genau eine Stelle angestrichen. Daneben steht: „Hier vergisst er es.“"
+   ]
+  },
+  {
+   "x": 12,
+   "y": 2,
+   "wer": "",
+   "t": [
+    "Textbücher. In jedem ist genau eine Stelle angestrichen. Daneben steht: „Hier vergisst er es.“"
+   ]
+  },
+  {
+   "x": 3,
+   "y": 6,
+   "wer": "",
+   "t": [
+    "Ein niedriger Hocker. Er ist genau so hoch wie der Kasten unter der Bühne."
+   ]
+  },
+  {
+   "x": 9,
+   "y": 6,
+   "wer": "",
+   "t": [
+    "Ein Textbuch, offen auf der letzten Seite. Der letzte Satz fehlt. Jemand hat ihn herausgerissen und gut aufgehoben."
+   ]
+  }
+ ],
+ "warps": [
+  {
+   "x": 6,
+   "y": 9,
+   "ziel": "karlsplatz",
+   "zx": 37,
+   "zy": 11,
+   "blick": "f",
+   "matte": true
+  }
+ ],
+ "npcs": [
+  {
+   "id": "kar_souffleur_0",
+   "bild": "pensionist",
+   "x": 6,
+   "y": 5,
+   "blick": "f",
+   "t": [
+    "Blasius: Vierzig Jahre Burgtheater. Kein Mensch hat mich je gesehen. Gehört haben sie mich alle, sie haben nur geglaubt, das war der Hamlet.",
+    "Blasius/ernst: Seit die Stadt so leise ist, sag ich der Kirche vor dem Fenster ein. Sie nimmt es nicht an."
+   ],
+   "nach": [
+    [
+     "kap10_ende",
+     [
+      "Blasius/froh: Gestern hat im Goldenen Saal wer den Faden verloren, und ich war da. Ein Wort hab ich geflüstert. Eines! Ich hab geschlafen wie ein Kind."
+     ]
+    ]
+   ]
+  }
+ ],
+ "trigger": [],
+ "spawns": {},
+ "titel": "Souffleur Blasius",
+ "rand": [
+  10,
+  34,
+  10,
+  9
+ ],
+ "fenster": [
+  {
+   "x": 67,
+   "y": -21,
+   "stil": "n_wein",
+   "platz": 24
+  }
+ ],
+ "name": "kar_souffleur",
+ "w": 13,
+ "h": 10,
+ "objekte": [
+  {
+   "img": "kostuemstange",
+   "x": -1,
+   "y": 48
+  },
+  {
+   "img": "regal_gross",
+   "x": 159,
+   "y": 48
+  },
+  {
+   "img": "hocker",
+   "x": 47,
+   "y": 112
+  },
+  {
+   "img": "notenpult",
+   "x": 141,
+   "y": 112
+  },
+  {
+   "img": "kartons",
+   "x": -1,
+   "y": 160
+  },
+  {
+   "img": "truhe",
+   "x": 175,
+   "y": 160
+  },
+  {
+   "img": "pflanze",
+   "x": -4,
+   "y": 96
+  },
+  {
+   "img": "stehlampe",
+   "x": 190,
+   "y": 96
+  }
+ ],
+ "lichter": [
+  {
+   "x": 88,
+   "y": 40,
+   "r": 44,
+   "c": "fff0c8",
+   "fenster": true
+  },
+  {
+   "x": 199,
+   "y": 56,
+   "r": 62,
+   "c": "ffc878"
+  }
+ ],
+ "solid": [
+  "#############",
+  "#############",
+  "###.......###",
+  ".............",
+  ".............",
+  "#...........#",
+  "...#.....#...",
+  ".............",
+  ".............",
+  "##.........##"
+ ],
+ "boden": [
+  "WWWWWWWWWWWWW",
+  "WWWWWWWWWWWWW",
+  ".............",
+  ".............",
+  ".............",
+  "....ttttt....",
+  "....ttttt....",
+  "....ttttt....",
+  ".............",
+  "............."
+ ],
+ "zone": [
+  ".............",
+  ".............",
+  ".............",
+  ".............",
+  ".............",
+  ".............",
+  ".............",
+  ".............",
+  ".............",
+  "............."
+ ]
+}      {
  "musik": "dorf",
  "innen": false,
  "texte": [
@@ -733,6 +1207,15 @@ y": 672
    "t": [
     "Eine Übungspuppe mit Umhang. Auf der Brust steht: „WEISSENBÖCK, Endgegner“.",
     "Sie hat gewonnen. Das sieht man an den Fußspuren rundherum."
+   ],
+   "nach": [
+    [
+     "ers_fertig",
+     [
+      "Die Übungspuppe trägt jetzt eine weiße Jacke mit türkisen Streifen. Zugeknöpft bis oben.",
+      "Das Firmenzeichen ist mit Filzstift übermalt. Es ist jetzt ein Schwert."
+     ]
+    ]
    ]
   },
   {
@@ -1077,6 +1560,14 @@ y": 672
    "wer": "",
    "t": [
     "Der Briefkasten ist seit Wochen nicht geleert worden."
+   ],
+   "nach": [
+    [
+     "kap10_ende",
+     [
+      "Der Briefkasten ist leer. Opa hat die Post von einem Vierteljahr auf einmal gelesen."
+     ]
+    ]
    ]
   },
   {
@@ -1634,11 +2125,11 @@ y": 672
    "sperr": "Schloss Katzelsdorf. „Betreten verboten. Sanierung durch die Resonanz AG.“ Du legst die Hand ans Tor. Es vibriert ganz leicht, wie eine Saite, die jemand gerade gezupft hat.",
    "blatt": {
     "bild": "schloss",
-    "qx": 60,
-    "qy": 119,
-    "x": 359,
-    "y": 122,
-    "w": 34,
+    "qx": 61,
+    "qy": 118,
+    "x": 360,
+    "y": 121,
+    "w": 32,
     "h": 38,
     "linie": 160,
     "offen": true
@@ -1834,6 +2325,28 @@ y": 672
    "skript": "kw_schwester"
   },
   {
+   "id": "mh_murat",
+   "bild": "murat",
+   "x": 7,
+   "y": 42,
+   "blick": "b",
+   "portrait": "murat",
+   "skript": "mh_murat",
+   "wenn": "mh_da",
+   "bis": "mh_fertig"
+  },
+  {
+   "id": "mh_can",
+   "bild": "can",
+   "x": 10,
+   "y": 42,
+   "blick": "b",
+   "portrait": "can",
+   "skript": "mh_can",
+   "wenn": "mh_da",
+   "bis": "mh_fertig"
+  },
+  {
    "id": "resi",
    "bild": "resi",
    "x": 26,
@@ -1964,6 +2477,10 @@ y": 672
    "bis": "kap10_ende",
    "weg": [
     [
+     "miku_auen",
+     "eric_sieg"
+    ],
+    [
      "graz1",
      "linz_da"
     ],
@@ -2055,7 +2572,23 @@ y": 672
    ]
   }
  ],
- "trigger": [],
+ "trigger": [
+  {
+   "id": "miku_fragt",
+   "x0": 1,
+   "y0": 20,
+   "x1": 6,
+   "y1": 25,
+   "wenn": "glocken",
+   "bis": "eric_sieg",
+   "weg": [
+    [
+     "miku_fang",
+     "eric_sieg"
+    ]
+   ]
+  }
+ ],
  "spawns": {},
  "titel": "Katzelsdorf an der Leitha",
  "sperren": [
@@ -2066,6 +2599,26 @@ y": 672
    "y1": 31,
    "bis": "radl",
    "skript": "waffenrad"
+  },
+  {
+   "ding": 1,
+   "x0": 40,
+   "y0": 43,
+   "x1": 40,
+   "y1": 43,
+   "wenn": "mh_tag1",
+   "bis": "mh_baum",
+   "skript": "mh_baum"
+  },
+  {
+   "ding": 1,
+   "x0": 14,
+   "y0": 45,
+   "x1": 14,
+   "y1": 45,
+   "wenn": "mh_statik",
+   "bis": "mh_tag1",
+   "skript": "mh_ziegel"
   }
  ],
  "funde": [
@@ -2846,6 +3399,20 @@ y": 672
    "y": 304
   },
   {
+   "img": "mh_baum",
+   "x": 634,
+   "y": 702,
+   "wenn": "mh_tag1",
+   "bis": "mh_baum"
+  },
+  {
+   "img": "mh_ziegel",
+   "x": 218,
+   "y": 734,
+   "wenn": "mh_statik",
+   "bis": "mh_tag1"
+  },
+  {
    "img": "haus_eric",
    "x": 248,
    "y": 672
@@ -3022,18 +3589,18 @@ y": 672
   },
   {
    "img": "foehre2",
-   "x": 95,
-   "y": 669
+   "x": 15,
+   "y": 733
   },
   {
    "img": "ahorn3",
-   "x": 142,
-   "y": 718
+   "x": -2,
+   "y": 686
   },
   {
    "img": "linde3",
-   "x": 60,
-   "y": 621
+   "x": 12,
+   "y": 637
   },
   {
    "img": "ahorn",
@@ -3052,7 +3619,7 @@ y": 672
   },
   {
    "img": "busch2",
-   "x": 171,
+   "x": 43,
    "y": 656
   },
   {
@@ -3546,36 +4113,6 @@ y": 672
    "y": 751
   },
   {
-   "img": "ahorn",
-   "x": 46,
-   "y": 751
-  },
-  {
-   "img": "ahorn",
-   "x": 76,
-   "y": 751
-  },
-  {
-   "img": "foehre",
-   "x": 96,
-   "y": 749
-  },
-  {
-   "img": "foehre3",
-   "x": 125,
-   "y": 750
-  },
-  {
-   "img": "foehre3",
-   "x": 141,
-   "y": 752
-  },
-  {
-   "img": "ahorn2",
-   "x": 191,
-   "y": 750
-  },
-  {
    "img": "foehre",
    "x": 241,
    "y": 750
@@ -3646,31 +4183,6 @@ y": 672
    "y": 768
   },
   {
-   "img": "foehre",
-   "x": 63,
-   "y": 765
-  },
-  {
-   "img": "birke",
-   "x": 107,
-   "y": 769
-  },
-  {
-   "img": "linde",
-   "x": 158,
-   "y": 769
-  },
-  {
-   "img": "foehre",
-   "x": 205,
-   "y": 765
-  },
-  {
-   "img": "foehre",
-   "x": 224,
-   "y": 765
-  },
-  {
    "img": "foehre2",
    "x": 256,
    "y": 769
@@ -3739,6 +4251,71 @@ y": 672
    "img": "linde2",
    "x": 699,
    "y": 768
+  },
+  {
+   "img": "hecke_r_0",
+   "x": 48,
+   "y": 752
+  },
+  {
+   "img": "hecke_lr_2",
+   "x": 64,
+   "y": 752
+  },
+  {
+   "img": "hecke_lr_1",
+   "x": 80,
+   "y": 752
+  },
+  {
+   "img": "hecke_lr_0",
+   "x": 96,
+   "y": 752
+  },
+  {
+   "img": "hecke_lr_2",
+   "x": 112,
+   "y": 752
+  },
+  {
+   "img": "hecke_lr_1",
+   "x": 128,
+   "y": 752
+  },
+  {
+   "img": "hecke_lr_0",
+   "x": 144,
+   "y": 752
+  },
+  {
+   "img": "hecke_lr_2",
+   "x": 160,
+   "y": 752
+  },
+  {
+   "img": "hecke_lr_1",
+   "x": 176,
+   "y": 752
+  },
+  {
+   "img": "hecke_lr_0",
+   "x": 192,
+   "y": 752
+  },
+  {
+   "img": "hecke_lr_2",
+   "x": 208,
+   "y": 752
+  },
+  {
+   "img": "hecke_lr_1",
+   "x": 224,
+   "y": 752
+  },
+  {
+   "img": "hecke_l_0",
+   "x": 240,
+   "y": 752
   },
   {
    "img": "abdruck",
@@ -4612,47 +5189,37 @@ y": 672
   },
   {
    "img": "gras2",
-   "x": 258,
+   "x": 242,
    "y": 620
   },
   {
-   "img": "blume_weiss",
-   "x": 288,
-   "y": 621
-  },
-  {
    "img": "gras2",
-   "x": 418,
+   "x": 402,
    "y": 622
   },
   {
-   "img": "gras3",
-   "x": 530,
-   "y": 619
+   "img": "gras1",
+   "x": 480,
+   "y": 620
   },
   {
    "img": "gras2",
-   "x": 608,
+   "x": 513,
+   "y": 623
+  },
+  {
+   "img": "gras2",
+   "x": 576,
+   "y": 618
+  },
+  {
+   "img": "gras3",
+   "x": 672,
    "y": 621
   },
   {
-   "img": "gras3",
-   "x": 32,
-   "y": 634
-  },
-  {
-   "img": "gras3",
-   "x": 65,
-   "y": 635
-  },
-  {
-   "img": "blume_gelb",
-   "x": 80,
-   "y": 633
-  },
-  {
    "img": "gras1",
-   "x": 98,
+   "x": 80,
    "y": 638
   },
   {
@@ -4692,7 +5259,7 @@ y": 672
   },
   {
    "img": "blume_rot",
-   "x": 146,
+   "x": 162,
    "y": 652
   },
   {
@@ -4711,149 +5278,139 @@ y": 672
    "y": 650
   },
   {
-   "img": "gras3",
-   "x": 144,
+   "img": "pilz",
+   "x": 289,
    "y": 665
   },
   {
+   "img": "blume_rot",
+   "x": 386,
+   "y": 666
+  },
+  {
    "img": "gras3",
-   "x": 290,
-   "y": 665
-  },
-  {
-   "img": "gras2",
-   "x": 528,
-   "y": 670
-  },
-  {
-   "img": "blume_weiss",
-   "x": 594,
+   "x": 576,
    "y": 671
   },
   {
-   "img": "gras2",
-   "x": 82,
+   "img": "blume_lila",
+   "x": 32,
    "y": 687
-  },
-  {
-   "img": "gras3",
-   "x": 592,
-   "y": 686
-  },
-  {
-   "img": "blume_weiss",
-   "x": 609,
-   "y": 683
-  },
-  {
-   "img": "blume_weiss",
-   "x": 656,
-   "y": 684
-  },
-  {
-   "img": "blume_weiss",
-   "x": 690,
-   "y": 683
-  },
-  {
-   "img": "gras1",
-   "x": 64,
-   "y": 700
   },
   {
    "img": "blume_weiss",
    "x": 674,
-   "y": 697
+   "y": 687
   },
   {
-   "img": "gras2",
-   "x": 34,
-   "y": 717
+   "img": "blume_weiss",
+   "x": 689,
+   "y": 682
   },
   {
    "img": "gras3",
-   "x": 114,
+   "x": 33,
+   "y": 703
+  },
+  {
+   "img": "gras3",
+   "x": 624,
+   "y": 702
+  },
+  {
+   "img": "blume_weiss",
+   "x": 641,
+   "y": 699
+  },
+  {
+   "img": "blume_weiss",
+   "x": 688,
+   "y": 700
+  },
+  {
+   "img": "gras1",
+   "x": 50,
+   "y": 715
+  },
+  {
+   "img": "gras3",
+   "x": 81,
    "y": 714
   },
   {
    "img": "blume_weiss",
-   "x": 562,
-   "y": 714
-  },
-  {
-   "img": "blume_rot",
-   "x": 625,
-   "y": 713
-  },
-  {
-   "img": "gras2",
-   "x": 112,
-   "y": 731
-  },
-  {
-   "img": "blume_rot",
-   "x": 194,
-   "y": 729
+   "x": 560,
+   "y": 719
   },
   {
    "img": "gras3",
-   "x": 209,
-   "y": 731
+   "x": 640,
+   "y": 717
+  },
+  {
+   "img": "blume_weiss",
+   "x": 688,
+   "y": 718
   },
   {
    "img": "blume_rot",
-   "x": 258,
-   "y": 734
+   "x": 242,
+   "y": 730
   },
   {
-   "img": "gras2",
-   "x": 288,
+   "img": "gras3",
+   "x": 258,
+   "y": 735
+  },
+  {
+   "img": "blume_rot",
+   "x": 273,
    "y": 731
   },
   {
    "img": "blume_gelb",
    "x": 322,
+   "y": 734
+  },
+  {
+   "img": "blume_lila",
+   "x": 353,
+   "y": 732
+  },
+  {
+   "img": "blume_gelb",
+   "x": 448,
+   "y": 729
+  },
+  {
+   "img": "blume_weiss",
+   "x": 546,
    "y": 729
   },
   {
    "img": "gras3",
-   "x": 368,
-   "y": 734
-  },
-  {
-   "img": "blume_gelb",
-   "x": 434,
-   "y": 732
-  },
-  {
-   "img": "blume_weiss",
-   "x": 545,
-   "y": 729
-  },
-  {
-   "img": "blume_weiss",
-   "x": 577,
-   "y": 733
+   "x": 561,
+   "y": 731
   },
   {
    "img": "blume_rot",
-   "x": 642,
-   "y": 732
-  },
-  {
-   "img": "blume_weiss",
-   "x": 658,
-   "y": 735
-  },
-  {
-   "img": "gras2",
-   "x": 674,
+   "x": 610,
    "y": 734
   },
   {
-   "img": "gras1",
-   "x": 690,
+   "img": "gras2",
+   "x": 640,
+   "y": 731
+  },
+  {
+   "img": "gras3",
+   "x": 674,
    "y": 729
+  },
+  {
+   "img": "gras3",
+   "x": 690,
+   "y": 735
   },
   {
    "img": "busch3",
@@ -5211,14 +5768,14 @@ y": 672
   "##.#..#..#..#..#..#.......########..#..#..#.##",
   "##..........................................##",
   "##..#..#..#..#...........#.###.......#..#...##",
-  "##...#..................#...............#...##",
-  "##............................#.............##",
-  "##.........#....#####...........##..#.......##",
-  "##.....#.....##.##.###....###.....#....#....##",
+  "##......................#...............#...##",
+  "###...........................#.............##",
+  "##.#............#####...........##..#.......##",
+  "##...........##.##.###....###.....#....#....##",
   "##..........................................##",
   "##..........................................##",
-  "##........#..#.......................#......##",
-  "##..........................................##",
+  "##...........#.......................#......##",
+  "###.........................................##",
   "##############################################",
   "##############################################"
  ],
@@ -5265,8 +5822,8 @@ y": 672
   "......................,,......................",
   "......................,,......................",
   "......................,,......................",
-  "............,,,,,,,,,,,,,,,,,,,,,,,...........",
-  "............,,,,,,,,,,,,,,,,,,,,,,,...........",
+  "......,,,,,,,,,,,,,,,,,,,,,,,,,,,,,...........",
+  "......,,,,,,,,,,,,,,,,,,,,,,,,,,,,,...........",
   "..............................................",
   "..............................................",
   "..............................................",
@@ -5322,7 +5879,7 @@ y": 672
   "..............................................",
   ".............................................."
  ]
-}   {
+}       {
  "musik": "dorf",
  "innen": false,
  "texte": [
@@ -5468,6 +6025,15 @@ y": 672
    "t": [
     "Eine Übungspuppe mit Umhang. Auf der Brust steht: „WEISSENBÖCK, Endgegner“.",
     "Sie hat gewonnen. Das sieht man an den Fußspuren rundherum."
+   ],
+   "nach": [
+    [
+     "ers_fertig",
+     [
+      "Die Übungspuppe trägt jetzt eine weiße Jacke mit türkisen Streifen. Zugeknöpft bis oben.",
+      "Das Firmenzeichen ist mit Filzstift übermalt. Es ist jetzt ein Schwert."
+     ]
+    ]
    ]
   },
   {
@@ -5812,6 +6378,14 @@ y": 672
    "wer": "",
    "t": [
     "Der Briefkasten ist seit Wochen nicht geleert worden."
+   ],
+   "nach": [
+    [
+     "kap10_ende",
+     [
+      "Der Briefkasten ist leer. Opa hat die Post von einem Vierteljahr auf einmal gelesen."
+     ]
+    ]
    ]
   },
   {
@@ -6369,11 +6943,11 @@ y": 672
    "sperr": "Schloss Katzelsdorf. „Betreten verboten. Sanierung durch die Resonanz AG.“ Du legst die Hand ans Tor. Es vibriert ganz leicht, wie eine Saite, die jemand gerade gezupft hat.",
    "blatt": {
     "bild": "schloss_w",
-    "qx": 60,
-    "qy": 119,
-    "x": 359,
-    "y": 122,
-    "w": 34,
+    "qx": 61,
+    "qy": 118,
+    "x": 360,
+    "y": 121,
+    "w": 32,
     "h": 38,
     "linie": 160,
     "offen": true
@@ -6569,6 +7143,28 @@ y": 672
    "skript": "kw_schwester"
   },
   {
+   "id": "mh_murat",
+   "bild": "murat",
+   "x": 7,
+   "y": 42,
+   "blick": "b",
+   "portrait": "murat",
+   "skript": "mh_murat",
+   "wenn": "mh_da",
+   "bis": "mh_fertig"
+  },
+  {
+   "id": "mh_can",
+   "bild": "can",
+   "x": 10,
+   "y": 42,
+   "blick": "b",
+   "portrait": "can",
+   "skript": "mh_can",
+   "wenn": "mh_da",
+   "bis": "mh_fertig"
+  },
+  {
    "id": "resi",
    "bild": "resi",
    "x": 26,
@@ -6699,6 +7295,10 @@ y": 672
    "bis": "kap10_ende",
    "weg": [
     [
+     "miku_auen",
+     "eric_sieg"
+    ],
+    [
      "graz1",
      "linz_da"
     ],
@@ -6790,7 +7390,23 @@ y": 672
    ]
   }
  ],
- "trigger": [],
+ "trigger": [
+  {
+   "id": "miku_fragt",
+   "x0": 1,
+   "y0": 20,
+   "x1": 6,
+   "y1": 25,
+   "wenn": "glocken",
+   "bis": "eric_sieg",
+   "weg": [
+    [
+     "miku_fang",
+     "eric_sieg"
+    ]
+   ]
+  }
+ ],
  "spawns": {},
  "schnee": 1,
  "titel": "Katzelsdorf an der Leitha",
@@ -6802,6 +7418,26 @@ y": 672
    "y1": 31,
    "bis": "radl",
    "skript": "waffenrad"
+  },
+  {
+   "ding": 1,
+   "x0": 40,
+   "y0": 43,
+   "x1": 40,
+   "y1": 43,
+   "wenn": "mh_tag1",
+   "bis": "mh_baum",
+   "skript": "mh_baum"
+  },
+  {
+   "ding": 1,
+   "x0": 14,
+   "y0": 45,
+   "x1": 14,
+   "y1": 45,
+   "wenn": "mh_statik",
+   "bis": "mh_tag1",
+   "skript": "mh_ziegel"
   }
  ],
  "funde": [
@@ -7552,6 +8188,20 @@ y": 672
    "y": 304
   },
   {
+   "img": "mh_baum_w",
+   "x": 634,
+   "y": 702,
+   "wenn": "mh_tag1",
+   "bis": "mh_baum"
+  },
+  {
+   "img": "mh_ziegel_w",
+   "x": 218,
+   "y": 734,
+   "wenn": "mh_statik",
+   "bis": "mh_tag1"
+  },
+  {
    "img": "haus_eric_w",
    "x": 248,
    "y": 672
@@ -7728,18 +8378,18 @@ y": 672
   },
   {
    "img": "foehre2_w",
-   "x": 95,
-   "y": 669
+   "x": 15,
+   "y": 733
   },
   {
    "img": "ahorn3_w",
-   "x": 142,
-   "y": 718
+   "x": -2,
+   "y": 686
   },
   {
    "img": "linde3_w",
-   "x": 60,
-   "y": 621
+   "x": 12,
+   "y": 637
   },
   {
    "img": "ahorn_w",
@@ -7758,7 +8408,7 @@ y": 672
   },
   {
    "img": "busch2_w",
-   "x": 171,
+   "x": 43,
    "y": 656
   },
   {
@@ -8252,36 +8902,6 @@ y": 672
    "y": 751
   },
   {
-   "img": "ahorn_w",
-   "x": 46,
-   "y": 751
-  },
-  {
-   "img": "ahorn_w",
-   "x": 76,
-   "y": 751
-  },
-  {
-   "img": "foehre_w",
-   "x": 96,
-   "y": 749
-  },
-  {
-   "img": "foehre3_w",
-   "x": 125,
-   "y": 750
-  },
-  {
-   "img": "foehre3_w",
-   "x": 141,
-   "y": 752
-  },
-  {
-   "img": "ahorn2_w",
-   "x": 191,
-   "y": 750
-  },
-  {
    "img": "foehre_w",
    "x": 241,
    "y": 750
@@ -8350,31 +8970,6 @@ y": 672
    "img": "linde2_w",
    "x": 11,
    "y": 768
-  },
-  {
-   "img": "foehre_w",
-   "x": 63,
-   "y": 765
-  },
-  {
-   "img": "birke_w",
-   "x": 107,
-   "y": 769
-  },
-  {
-   "img": "linde_w",
-   "x": 158,
-   "y": 769
-  },
-  {
-   "img": "foehre_w",
-   "x": 205,
-   "y": 765
-  },
-  {
-   "img": "foehre_w",
-   "x": 224,
-   "y": 765
   },
   {
    "img": "foehre2_w",
@@ -8447,6 +9042,71 @@ y": 672
    "y": 768
   },
   {
+   "img": "hecke_r_0_w",
+   "x": 48,
+   "y": 752
+  },
+  {
+   "img": "hecke_lr_2_w",
+   "x": 64,
+   "y": 752
+  },
+  {
+   "img": "hecke_lr_1_w",
+   "x": 80,
+   "y": 752
+  },
+  {
+   "img": "hecke_lr_0_w",
+   "x": 96,
+   "y": 752
+  },
+  {
+   "img": "hecke_lr_2_w",
+   "x": 112,
+   "y": 752
+  },
+  {
+   "img": "hecke_lr_1_w",
+   "x": 128,
+   "y": 752
+  },
+  {
+   "img": "hecke_lr_0_w",
+   "x": 144,
+   "y": 752
+  },
+  {
+   "img": "hecke_lr_2_w",
+   "x": 160,
+   "y": 752
+  },
+  {
+   "img": "hecke_lr_1_w",
+   "x": 176,
+   "y": 752
+  },
+  {
+   "img": "hecke_lr_0_w",
+   "x": 192,
+   "y": 752
+  },
+  {
+   "img": "hecke_lr_2_w",
+   "x": 208,
+   "y": 752
+  },
+  {
+   "img": "hecke_lr_1_w",
+   "x": 224,
+   "y": 752
+  },
+  {
+   "img": "hecke_l_0_w",
+   "x": 240,
+   "y": 752
+  },
+  {
    "img": "abdruck_w",
    "x": 514,
    "y": 221,
@@ -8507,29 +9167,9 @@ y": 672
    "y": 63
   },
   {
-   "img": "blume_gelb",
-   "x": 208,
-   "y": 57
-  },
-  {
-   "img": "blume_weiss",
-   "x": 352,
-   "y": 63
-  },
-  {
    "img": "gras3",
    "x": 368,
    "y": 62
-  },
-  {
-   "img": "blume_rot",
-   "x": 450,
-   "y": 62
-  },
-  {
-   "img": "blume_lila",
-   "x": 512,
-   "y": 57
   },
   {
    "img": "gras2",
@@ -8542,19 +9182,9 @@ y": 672
    "y": 63
   },
   {
-   "img": "blume_gelb",
-   "x": 96,
-   "y": 74
-  },
-  {
    "img": "gras2",
    "x": 304,
    "y": 75
-  },
-  {
-   "img": "blume_weiss",
-   "x": 416,
-   "y": 78
   },
   {
    "img": "gras3",
@@ -8587,16 +9217,6 @@ y": 672
    "y": 89
   },
   {
-   "img": "blume_rot",
-   "x": 272,
-   "y": 92
-  },
-  {
-   "img": "blume_weiss",
-   "x": 354,
-   "y": 91
-  },
-  {
    "img": "gras2",
    "x": 688,
    "y": 92
@@ -8622,16 +9242,6 @@ y": 672
    "y": 121
   },
   {
-   "img": "pilz",
-   "x": 98,
-   "y": 124
-  },
-  {
-   "img": "blume_lila",
-   "x": 128,
-   "y": 124
-  },
-  {
    "img": "gras3",
    "x": 161,
    "y": 123
@@ -8645,11 +9255,6 @@ y": 672
    "img": "gras2",
    "x": 34,
    "y": 137
-  },
-  {
-   "img": "blume_lila",
-   "x": 274,
-   "y": 138
   },
   {
    "img": "gras2",
@@ -8707,11 +9312,6 @@ y": 672
    "y": 158
   },
   {
-   "img": "blume_lila",
-   "x": 530,
-   "y": 154
-  },
-  {
    "img": "gras1",
    "x": 656,
    "y": 153
@@ -8720,11 +9320,6 @@ y": 672
    "img": "gras1",
    "x": 34,
    "y": 174
-  },
-  {
-   "img": "blume_gelb",
-   "x": 688,
-   "y": 169
   },
   {
    "img": "gras2",
@@ -8772,49 +9367,14 @@ y": 672
    "y": 186
   },
   {
-   "img": "blume_rot",
-   "x": 32,
-   "y": 202
-  },
-  {
-   "img": "blume_rot",
-   "x": 48,
-   "y": 205
-  },
-  {
-   "img": "blume_gelb",
-   "x": 496,
-   "y": 203
-  },
-  {
-   "img": "blume_lila",
-   "x": 560,
-   "y": 204
-  },
-  {
-   "img": "blume_lila",
-   "x": 576,
-   "y": 205
-  },
-  {
    "img": "gras3",
    "x": 641,
    "y": 201
   },
   {
-   "img": "blume_rot",
-   "x": 48,
-   "y": 218
-  },
-  {
    "img": "gras2",
    "x": 145,
    "y": 217
-  },
-  {
-   "img": "blume_lila",
-   "x": 192,
-   "y": 218
   },
   {
    "img": "gras2",
@@ -8832,29 +9392,14 @@ y": 672
    "y": 223
   },
   {
-   "img": "blume_lila",
-   "x": 528,
-   "y": 223
-  },
-  {
    "img": "gras2",
    "x": 66,
    "y": 235
   },
   {
-   "img": "blume_lila",
-   "x": 192,
-   "y": 236
-  },
-  {
    "img": "gras3",
    "x": 224,
    "y": 233
-  },
-  {
-   "img": "blume_lila",
-   "x": 289,
-   "y": 239
   },
   {
    "img": "gras2",
@@ -8882,11 +9427,6 @@ y": 672
    "y": 238
   },
   {
-   "img": "blume_weiss",
-   "x": 81,
-   "y": 252
-  },
-  {
    "img": "gras2",
    "x": 146,
    "y": 252
@@ -8902,16 +9442,6 @@ y": 672
    "y": 250
   },
   {
-   "img": "blume_lila",
-   "x": 288,
-   "y": 254
-  },
-  {
-   "img": "blume_rot",
-   "x": 338,
-   "y": 254
-  },
-  {
    "img": "gras3",
    "x": 384,
    "y": 255
@@ -8920,11 +9450,6 @@ y": 672
    "img": "gras2",
    "x": 497,
    "y": 251
-  },
-  {
-   "img": "blume_gelb",
-   "x": 514,
-   "y": 253
   },
   {
    "img": "gras1",
@@ -8940,11 +9465,6 @@ y": 672
    "img": "gras2",
    "x": 256,
    "y": 271
-  },
-  {
-   "img": "blume_rot",
-   "x": 321,
-   "y": 269
   },
   {
    "img": "gras3",
@@ -9022,16 +9542,6 @@ y": 672
    "y": 318
   },
   {
-   "img": "blume_lila",
-   "x": 674,
-   "y": 318
-  },
-  {
-   "img": "blume_gelb",
-   "x": 496,
-   "y": 335
-  },
-  {
    "img": "gras3",
    "x": 657,
    "y": 335
@@ -9087,24 +9597,9 @@ y": 672
    "y": 427
   },
   {
-   "img": "blume_weiss",
-   "x": 144,
-   "y": 447
-  },
-  {
    "img": "gras3",
    "x": 226,
    "y": 444
-  },
-  {
-   "img": "blume_weiss",
-   "x": 322,
-   "y": 443
-  },
-  {
-   "img": "blume_gelb",
-   "x": 81,
-   "y": 462
   },
   {
    "img": "gras1",
@@ -9115,16 +9610,6 @@ y": 672
    "img": "gras1",
    "x": 690,
    "y": 459
-  },
-  {
-   "img": "blume_weiss",
-   "x": 322,
-   "y": 478
-  },
-  {
-   "img": "blume_gelb",
-   "x": 688,
-   "y": 476
   },
   {
    "img": "gras2",
@@ -9187,11 +9672,6 @@ y": 672
    "y": 557
   },
   {
-   "img": "blume_lila",
-   "x": 65,
-   "y": 559
-  },
-  {
    "img": "gras2",
    "x": 128,
    "y": 553
@@ -9217,11 +9697,6 @@ y": 672
    "y": 570
   },
   {
-   "img": "blume_rot",
-   "x": 129,
-   "y": 570
-  },
-  {
    "img": "gras2",
    "x": 64,
    "y": 590
@@ -9232,16 +9707,6 @@ y": 672
    "y": 587
   },
   {
-   "img": "blume_rot",
-   "x": 114,
-   "y": 589
-  },
-  {
-   "img": "blume_rot",
-   "x": 193,
-   "y": 591
-  },
-  {
    "img": "gras1",
    "x": 242,
    "y": 586
@@ -9250,11 +9715,6 @@ y": 672
    "img": "gras2",
    "x": 274,
    "y": 586
-  },
-  {
-   "img": "blume_rot",
-   "x": 304,
-   "y": 590
   },
   {
    "img": "gras1",
@@ -9277,24 +9737,9 @@ y": 672
    "y": 589
   },
   {
-   "img": "blume_rot",
-   "x": 146,
-   "y": 604
-  },
-  {
    "img": "gras2",
    "x": 240,
    "y": 604
-  },
-  {
-   "img": "blume_rot",
-   "x": 258,
-   "y": 601
-  },
-  {
-   "img": "blume_rot",
-   "x": 304,
-   "y": 602
   },
   {
    "img": "gras1",
@@ -9318,47 +9763,37 @@ y": 672
   },
   {
    "img": "gras2",
-   "x": 258,
+   "x": 242,
    "y": 620
   },
   {
-   "img": "blume_weiss",
-   "x": 288,
-   "y": 621
-  },
-  {
    "img": "gras2",
-   "x": 418,
+   "x": 402,
    "y": 622
   },
   {
-   "img": "gras3",
-   "x": 530,
-   "y": 619
+   "img": "gras1",
+   "x": 480,
+   "y": 620
   },
   {
    "img": "gras2",
-   "x": 608,
+   "x": 513,
+   "y": 623
+  },
+  {
+   "img": "gras2",
+   "x": 576,
+   "y": 618
+  },
+  {
+   "img": "gras3",
+   "x": 672,
    "y": 621
   },
   {
-   "img": "gras3",
-   "x": 32,
-   "y": 634
-  },
-  {
-   "img": "gras3",
-   "x": 65,
-   "y": 635
-  },
-  {
-   "img": "blume_gelb",
-   "x": 80,
-   "y": 633
-  },
-  {
    "img": "gras1",
-   "x": 98,
+   "x": 80,
    "y": 638
   },
   {
@@ -9397,11 +9832,6 @@ y": 672
    "y": 653
   },
   {
-   "img": "blume_rot",
-   "x": 146,
-   "y": 652
-  },
-  {
    "img": "gras3",
    "x": 466,
    "y": 650
@@ -9418,148 +9848,58 @@ y": 672
   },
   {
    "img": "gras3",
-   "x": 144,
-   "y": 665
-  },
-  {
-   "img": "gras3",
-   "x": 290,
-   "y": 665
-  },
-  {
-   "img": "gras2",
-   "x": 528,
-   "y": 670
-  },
-  {
-   "img": "blume_weiss",
-   "x": 594,
+   "x": 576,
    "y": 671
   },
   {
-   "img": "gras2",
-   "x": 82,
-   "y": 687
+   "img": "gras3",
+   "x": 33,
+   "y": 703
   },
   {
    "img": "gras3",
-   "x": 592,
-   "y": 686
-  },
-  {
-   "img": "blume_weiss",
-   "x": 609,
-   "y": 683
-  },
-  {
-   "img": "blume_weiss",
-   "x": 656,
-   "y": 684
-  },
-  {
-   "img": "blume_weiss",
-   "x": 690,
-   "y": 683
+   "x": 624,
+   "y": 702
   },
   {
    "img": "gras1",
-   "x": 64,
-   "y": 700
+   "x": 50,
+   "y": 715
   },
   {
-   "img": "blume_weiss",
-   "x": 674,
-   "y": 697
+   "img": "gras3",
+   "x": 81,
+   "y": 714
   },
   {
-   "img": "gras2",
-   "x": 34,
+   "img": "gras3",
+   "x": 640,
    "y": 717
   },
   {
    "img": "gras3",
-   "x": 114,
-   "y": 714
-  },
-  {
-   "img": "blume_weiss",
-   "x": 562,
-   "y": 714
-  },
-  {
-   "img": "blume_rot",
-   "x": 625,
-   "y": 713
-  },
-  {
-   "img": "gras2",
-   "x": 112,
-   "y": 731
-  },
-  {
-   "img": "blume_rot",
-   "x": 194,
-   "y": 729
-  },
-  {
-   "img": "gras3",
-   "x": 209,
-   "y": 731
-  },
-  {
-   "img": "blume_rot",
    "x": 258,
-   "y": 734
-  },
-  {
-   "img": "gras2",
-   "x": 288,
-   "y": 731
-  },
-  {
-   "img": "blume_gelb",
-   "x": 322,
-   "y": 729
-  },
-  {
-   "img": "gras3",
-   "x": 368,
-   "y": 734
-  },
-  {
-   "img": "blume_gelb",
-   "x": 434,
-   "y": 732
-  },
-  {
-   "img": "blume_weiss",
-   "x": 545,
-   "y": 729
-  },
-  {
-   "img": "blume_weiss",
-   "x": 577,
-   "y": 733
-  },
-  {
-   "img": "blume_rot",
-   "x": 642,
-   "y": 732
-  },
-  {
-   "img": "blume_weiss",
-   "x": 658,
    "y": 735
   },
   {
-   "img": "gras2",
-   "x": 674,
-   "y": 734
+   "img": "gras3",
+   "x": 561,
+   "y": 731
   },
   {
-   "img": "gras1",
-   "x": 690,
+   "img": "gras2",
+   "x": 640,
+   "y": 731
+  },
+  {
+   "img": "gras3",
+   "x": 674,
    "y": 729
+  },
+  {
+   "img": "gras3",
+   "x": 690,
+   "y": 735
   },
   {
    "img": "busch3_w",
@@ -9917,14 +10257,14 @@ y": 672
   "##.#..#..#..#..#..#.......########..#..#..#.##",
   "##..........................................##",
   "##..#..#..#..#...........#.###.......#..#...##",
-  "##...#..................#...............#...##",
-  "##............................#.............##",
-  "##.........#....#####...........##..#.......##",
-  "##.....#.....##.##.###....###.....#....#....##",
+  "##......................#...............#...##",
+  "###...........................#.............##",
+  "##.#............#####...........##..#.......##",
+  "##...........##.##.###....###.....#....#....##",
   "##..........................................##",
   "##..........................................##",
-  "##........#..#.......................#......##",
-  "##..........................................##",
+  "##...........#.......................#......##",
+  "###.........................................##",
   "##############################################",
   "##############################################"
  ],
@@ -9971,8 +10311,8 @@ y": 672
   "......................,,......................",
   "......................,,......................",
   "......................,,......................",
-  "............,,,,,,,,,,,,,,,,,,,,,,,...........",
-  "............,,,,,,,,,,,,,,,,,,,,,,,...........",
+  "......,,,,,,,,,,,,,,,,,,,,,,,,,,,,,...........",
+  "......,,,,,,,,,,,,,,,,,,,,,,,,,,,,,...........",
   "..............................................",
   "..............................................",
   "..............................................",
@@ -10028,7 +10368,7 @@ y": 672
   "..............................................",
   ".............................................."
  ]
-}   {
+}     {
  "musik": "dom",
  "innen": true,
  "texte": [
@@ -10104,7 +10444,7 @@ y": 672
    "y": 2,
    "ziel": "kat_gang",
    "zx": 4,
-   "zy": 4,
+   "zy": 3,
    "blick": "f",
    "tuer": true,
    "blatt": {
@@ -10911,29 +11251,23 @@ y": 672
    "x": 16,
    "y": 2,
    "wer": "",
-   "t": [
-    "„KÄFER AUS DEM ALL“. Höchste Punktzahl: LUC. Zweite: LUC. Dritte: LUC. Ganz unten: JOZ, und FEL, im Liegen.",
-    "Neben dem Münzschlitz klebt ein Zettel: „Wer ist LUC? Bitte melden. J.“"
-   ],
+   "t": [],
+   "skript": "rillenduell",
    "seite": true
   },
   {
    "x": 17,
    "y": 2,
    "wer": "",
-   "t": [
-    "„KÄFER AUS DEM ALL“. Höchste Punktzahl: LUC. Zweite: LUC. Dritte: LUC. Ganz unten: JOZ, und FEL, im Liegen.",
-    "Neben dem Münzschlitz klebt ein Zettel: „Wer ist LUC? Bitte melden. J.“"
-   ]
+   "t": [],
+   "skript": "rillenduell"
   },
   {
    "x": 18,
    "y": 2,
    "wer": "",
-   "t": [
-    "„KÄFER AUS DEM ALL“. Höchste Punktzahl: LUC. Zweite: LUC. Dritte: LUC. Ganz unten: JOZ, und FEL, im Liegen.",
-    "Neben dem Münzschlitz klebt ein Zettel: „Wer ist LUC? Bitte melden. J.“"
-   ],
+   "t": [],
+   "skript": "rillenduell",
    "seite": true
   },
   {
@@ -10990,26 +11324,23 @@ y": 672
    "x": 0,
    "y": 10,
    "wer": "",
-   "t": [
-    "Eine Jukebox. Es gibt nur ein Lied, und das heißt „Noch nicht“."
-   ],
+   "t": [],
+   "skript": "kellerbox",
    "seite": true
   },
   {
    "x": 1,
    "y": 10,
    "wer": "",
-   "t": [
-    "Eine Jukebox. Es gibt nur ein Lied, und das heißt „Noch nicht“."
-   ]
+   "t": [],
+   "skript": "kellerbox"
   },
   {
    "x": 2,
    "y": 10,
    "wer": "",
-   "t": [
-    "Eine Jukebox. Es gibt nur ein Lied, und das heißt „Noch nicht“."
-   ],
+   "t": [],
+   "skript": "kellerbox",
    "seite": true
   },
   {
@@ -11198,6 +11529,17 @@ y": 672
      "kap9_ende"
     ]
    ]
+  },
+  {
+   "id": "jozsef12",
+   "bild": "jozsef",
+   "x": 9,
+   "y": 3,
+   "blick": "f",
+   "portrait": "jozsef",
+   "skript": "bp_jozsef",
+   "wenn": "bp1",
+   "bis": "bp_los"
   }
  ],
  "trigger": [],
@@ -11211,6 +11553,11 @@ y": 672
  ],
  "kampfort": "halle",
  "beginn": [
+  {
+   "id": "bp_keller",
+   "wenn": "bp_klang",
+   "bis": "bp1"
+  },
   {
    "id": "keller_neun",
    "wenn": "ton8",
@@ -11366,7 +11713,235 @@ y": 672
   ".....................",
   "....................."
  ]
-}    {
+}       {
+ "musik": "vorabend76",
+ "innen": true,
+ "texte": [
+  {
+   "x": 12,
+   "y": 4,
+   "wer": "",
+   "t": [
+    "Ein Lied, drei Strophen. Bei der letzten Zeile steht mit Bleistift: „Sonntag!“"
+   ]
+  },
+  {
+   "x": 7,
+   "y": 3,
+   "wer": "",
+   "t": [
+    "Auf dem Altar steht ein Strauß aus dem Garten. Dahinter summt etwas im Gemäuer, ganz tief. Es summt den Ton, den die Orgel gerade nicht spielt."
+   ]
+  },
+  {
+   "x": 8,
+   "y": 3,
+   "wer": "",
+   "t": [
+    "Auf dem Altar steht ein Strauß aus dem Garten. Dahinter summt etwas im Gemäuer, ganz tief. Es summt den Ton, den die Orgel gerade nicht spielt."
+   ]
+  },
+  {
+   "x": 9,
+   "y": 3,
+   "wer": "",
+   "t": [
+    "Auf dem Altar steht ein Strauß aus dem Garten. Dahinter summt etwas im Gemäuer, ganz tief. Es summt den Ton, den die Orgel gerade nicht spielt."
+   ]
+  }
+ ],
+ "warps": [
+  {
+   "x": 7,
+   "y": 12,
+   "ziel": "dorf76",
+   "zx": 30,
+   "zy": 20,
+   "blick": "f",
+   "matte": true
+  }
+ ],
+ "npcs": [
+  {
+   "id": "kirche_innen76_0",
+   "bild": "nb_brille",
+   "x": 11,
+   "y": 5,
+   "blick": "b",
+   "t": [
+    "Organistin: Ich weiß, ich hör immer an derselben Stelle auf.",
+    "Organistin/froh: Die letzte Zeile ist die schönste. Die heb ich mir für Sonntag auf."
+   ]
+  }
+ ],
+ "trigger": [],
+ "spawns": {},
+ "titel": "Dorfkirche, am Abend",
+ "rand": [
+  10,
+  34,
+  10,
+  9
+ ],
+ "buntglas": [
+  [
+   8,
+   -22
+  ],
+  [
+   40,
+   -22
+  ],
+  [
+   168,
+   -22
+  ],
+  [
+   200,
+   -22
+  ]
+ ],
+ "drin76": "dorf76",
+ "erinnerung": true,
+ "allein": true,
+ "name": "kirche_innen76",
+ "w": 15,
+ "h": 13,
+ "objekte": [
+  {
+   "img": "altar",
+   "x": 93,
+   "y": 64
+  },
+  {
+   "img": "notenpult",
+   "x": 189,
+   "y": 80
+  },
+  {
+   "img": "blumentopf",
+   "x": 30,
+   "y": 64
+  },
+  {
+   "img": "kirchenbank",
+   "x": 15,
+   "y": 112
+  },
+  {
+   "img": "kirchenbank",
+   "x": 159,
+   "y": 112
+  },
+  {
+   "img": "kirchenbank",
+   "x": 15,
+   "y": 144
+  },
+  {
+   "img": "kirchenbank",
+   "x": 159,
+   "y": 144
+  },
+  {
+   "img": "kirchenbank",
+   "x": 15,
+   "y": 176
+  },
+  {
+   "img": "kirchenbank",
+   "x": 159,
+   "y": 176
+  }
+ ],
+ "lichter": [
+  {
+   "x": 21,
+   "y": 44,
+   "r": 34,
+   "c": "c8b0ff",
+   "fenster": true
+  },
+  {
+   "x": 53,
+   "y": 44,
+   "r": 34,
+   "c": "c8b0ff",
+   "fenster": true
+  },
+  {
+   "x": 181,
+   "y": 44,
+   "r": 34,
+   "c": "c8b0ff",
+   "fenster": true
+  },
+  {
+   "x": 213,
+   "y": 44,
+   "r": 34,
+   "c": "c8b0ff",
+   "fenster": true
+  },
+  {
+   "x": 100,
+   "y": 21,
+   "r": 40,
+   "c": "ffb858"
+  },
+  {
+   "x": 136,
+   "y": 21,
+   "r": 40,
+   "c": "ffb858"
+  }
+ ],
+ "solid": [
+  "###############",
+  "###############",
+  "...............",
+  "..#...####.....",
+  "............#..",
+  "...............",
+  ".####.....####.",
+  "...............",
+  ".####.....####.",
+  "...............",
+  ".####.....####.",
+  "...............",
+  "..............."
+ ],
+ "boden": [
+  "WWWWWWWWWWWWWWW",
+  "WWWWWWWWWWWWWWW",
+  "...............",
+  "...............",
+  "......ttt......",
+  "......ttt......",
+  "......ttt......",
+  "......ttt......",
+  "......ttt......",
+  "......ttt......",
+  "......ttt......",
+  "...............",
+  "..............."
+ ],
+ "zone": [
+  "...............",
+  "...............",
+  "...............",
+  "...............",
+  "...............",
+  "...............",
+  "...............",
+  "...............",
+  "...............",
+  "...............",
+  "...............",
+  "...............",
+  "..............."
+ ]
+}     {
  "musik": "dom",
  "innen": true,
  "texte": [
@@ -12353,7 +12928,7 @@ y": 672
     "bild": "studentin",
     "team": [
      [
-      "bellstein",
+      "torfalon",
       57
      ],
      [
@@ -12361,7 +12936,7 @@ y": 672
       57
      ],
      [
-      "gargolin",
+      "gargodom",
       58
      ]
     ],
@@ -13455,7 +14030,7 @@ y": 672
   "................................................",
   "................................................"
  ]
-}      {
+}       {
  "musik": "graz",
  "innen": true,
  "texte": [
@@ -15695,7 +16270,7 @@ y": 672
    "y": 112
   },
   {
-   "img": "hecke_l_0",
+   "img": "hecke_lr_0",
    "x": 192,
    "y": 112
   },
@@ -15926,8 +16501,8 @@ y": 672
   },
   {
    "img": "busch3",
-   "x": 459,
-   "y": 352
+   "x": 443,
+   "y": 384
   },
   {
    "img": "busch",
@@ -16430,6 +17005,96 @@ y": 672
    "y": 513
   },
   {
+   "img": "hecke_r_2",
+   "x": 208,
+   "y": 64
+  },
+  {
+   "img": "hecke_lr_1",
+   "x": 224,
+   "y": 64
+  },
+  {
+   "img": "hecke_lr_0",
+   "x": 240,
+   "y": 64
+  },
+  {
+   "img": "hecke_lr_2",
+   "x": 256,
+   "y": 64
+  },
+  {
+   "img": "hecke_lr_1",
+   "x": 272,
+   "y": 64
+  },
+  {
+   "img": "hecke_lr_0",
+   "x": 288,
+   "y": 64
+  },
+  {
+   "img": "hecke_lr_2",
+   "x": 304,
+   "y": 64
+  },
+  {
+   "img": "hecke_lr_1",
+   "x": 320,
+   "y": 64
+  },
+  {
+   "img": "hecke_lr_0",
+   "x": 336,
+   "y": 64
+  },
+  {
+   "img": "hecke_lr_2",
+   "x": 352,
+   "y": 64
+  },
+  {
+   "img": "hecke_lr_1",
+   "x": 368,
+   "y": 64
+  },
+  {
+   "img": "hecke_lr_0",
+   "x": 384,
+   "y": 64
+  },
+  {
+   "img": "hecke_lr_2",
+   "x": 400,
+   "y": 64
+  },
+  {
+   "img": "hecke_lr_1",
+   "x": 416,
+   "y": 64
+  },
+  {
+   "img": "hecke_lr_0",
+   "x": 432,
+   "y": 64
+  },
+  {
+   "img": "hecke_lr_2",
+   "x": 448,
+   "y": 64
+  },
+  {
+   "img": "hecke_lr_1",
+   "x": 464,
+   "y": 64
+  },
+  {
+   "img": "hecke_l_0",
+   "x": 480,
+   "y": 64
+  },
+  {
    "img": "gras2",
    "x": 497,
    "y": 25
@@ -16670,68 +17335,43 @@ y": 672
    "y": 332
   },
   {
-   "img": "gras3",
-   "x": 449,
-   "y": 335
-  },
-  {
    "img": "blume_rot",
    "x": 208,
    "y": 346
   },
   {
-   "img": "gras1",
-   "x": 258,
-   "y": 348
-  },
-  {
    "img": "gras2",
-   "x": 272,
-   "y": 347
-  },
-  {
-   "img": "blume_gelb",
-   "x": 370,
-   "y": 348
-  },
-  {
-   "img": "gras1",
-   "x": 416,
+   "x": 256,
    "y": 351
   },
   {
    "img": "gras1",
-   "x": 498,
-   "y": 351
+   "x": 433,
+   "y": 345
   },
   {
-   "img": "gras2",
-   "x": 32,
-   "y": 364
+   "img": "gras1",
+   "x": 482,
+   "y": 351
   },
   {
    "img": "gras3",
-   "x": 49,
-   "y": 361
+   "x": 50,
+   "y": 362
   },
   {
    "img": "blume_rot",
-   "x": 145,
-   "y": 363
+   "x": 128,
+   "y": 365
   },
   {
    "img": "gras2",
-   "x": 384,
-   "y": 364
-  },
-  {
-   "img": "gras1",
-   "x": 34,
-   "y": 379
+   "x": 368,
+   "y": 361
   },
   {
    "img": "blume_gelb",
-   "x": 192,
+   "x": 176,
    "y": 378
   },
   {
@@ -16791,73 +17431,73 @@ y": 672
   },
   {
    "img": "gras2",
+   "x": 433,
+   "y": 394
+  },
+  {
+   "img": "gras3",
    "x": 480,
-   "y": 393
+   "y": 397
   },
   {
-   "img": "blume_lila",
-   "x": 577,
-   "y": 396
+   "img": "gras1",
+   "x": 658,
+   "y": 394
   },
   {
-   "img": "blume_lila",
-   "x": 657,
-   "y": 395
+   "img": "gras3",
+   "x": 32,
+   "y": 414
+  },
+  {
+   "img": "gras3",
+   "x": 432,
+   "y": 414
+  },
+  {
+   "img": "gras3",
+   "x": 498,
+   "y": 414
   },
   {
    "img": "gras2",
-   "x": 32,
-   "y": 411
+   "x": 544,
+   "y": 412
   },
   {
-   "img": "gras3",
-   "x": 448,
-   "y": 414
-  },
-  {
-   "img": "gras3",
-   "x": 514,
-   "y": 414
-  },
-  {
-   "img": "gras1",
-   "x": 626,
-   "y": 410
-  },
-  {
-   "img": "gras3",
-   "x": 641,
+   "img": "gras2",
+   "x": 608,
    "y": 410
   },
   {
    "img": "gras1",
-   "x": 97,
+   "x": 624,
+   "y": 409
+  },
+  {
+   "img": "gras2",
+   "x": 82,
+   "y": 425
+  },
+  {
+   "img": "gras1",
+   "x": 96,
    "y": 431
   },
   {
    "img": "gras2",
-   "x": 113,
-   "y": 427
-  },
-  {
-   "img": "gras1",
-   "x": 146,
-   "y": 427
+   "x": 128,
+   "y": 426
   },
   {
    "img": "blume_gelb",
-   "x": 416,
-   "y": 429
+   "x": 402,
+   "y": 425
   },
   {
    "img": "gras2",
-   "x": 130,
-   "y": 443
-  },
-  {
-   "img": "gras1",
-   "x": 145,
-   "y": 447
+   "x": 113,
+   "y": 446
   },
   {
    "img": "gras3",
@@ -16990,43 +17630,33 @@ y": 672
    "y": 16
   },
   {
-   "img": "hecke_ou_0",
+   "img": "hecke_o_0",
    "x": 480,
    "y": 32
   },
   {
-   "img": "hecke_ou_0",
-   "x": 480,
+   "img": "busch2",
+   "x": 475,
    "y": 48
   },
   {
-   "img": "hecke_ou_0",
-   "x": 480,
-   "y": 64
-  },
-  {
-   "img": "hecke_ou_0",
-   "x": 480,
+   "img": "busch2",
+   "x": 219,
    "y": 80
-  },
-  {
-   "img": "hecke_ou_0",
-   "x": 480,
-   "y": 96
-  },
-  {
-   "img": "hecke_ou_0",
-   "x": 480,
-   "y": 112
   },
   {
    "img": "hecke_u_2",
    "x": 208,
-   "y": 128
+   "y": 96
   },
   {
-   "img": "hecke_ou_0",
-   "x": 480,
+   "img": "hecke_lou_2",
+   "x": 208,
+   "y": 112
+  },
+  {
+   "img": "hecke_ou_2",
+   "x": 208,
    "y": 128
   },
   {
@@ -17035,28 +17665,13 @@ y": 672
    "y": 144
   },
   {
-   "img": "hecke_ou_0",
-   "x": 480,
-   "y": 144
-  },
-  {
    "img": "hecke_ou_2",
    "x": 208,
-   "y": 160
-  },
-  {
-   "img": "hecke_ou_0",
-   "x": 480,
    "y": 160
   },
   {
    "img": "hecke_o_2",
    "x": 208,
-   "y": 176
-  },
-  {
-   "img": "hecke_o_0",
-   "x": 480,
    "y": 176
   },
   {
@@ -17166,13 +17781,13 @@ y": 672
   "###############################.############",
   "###############################.#..#..#..###",
   "##...#.......##################...........##",
-  "##........#..##################...........##",
-  "##...........##################...........##",
-  "###############################...........##",
-  "###....###...##################...........##",
-  "###.##....##.##################...........##",
-  "###..........##################...........##",
-  "###.##....##.##################...........##",
+  "##........#..##...........................##",
+  "##...........#............................##",
+  "##############............................##",
+  "###....###...#............................##",
+  "###.##....##.#............................##",
+  "###..........#............................##",
+  "###.##....##.#............................##",
   "###...........################...#........##",
   "###.##....##..##.#######.#####...........###",
   "###...................#..#######..........##",
@@ -17183,9 +17798,9 @@ y": 672
   "..........................................##",
   "...........#......#....#...#..............##",
   "#..................................###....##",
-  "#.......#......#.............#............##",
+  "#.......#......#..........................##",
   "##........#...............................##",
-  "##.......................#................##",
+  "##.......................#..#.............##",
   "##............#.......#........#..###.###.##",
   "##....#..#................................##",
   "##..............................############",
@@ -17263,7 +17878,7 @@ y": 672
   "............................................",
   "............................................"
  ]
-} {
+}               {
  "musik": "nachsitzen",
  "innen": true,
  "texte": [
@@ -19477,11 +20092,6 @@ y": 672
    "y": 144
   },
   {
-   "img": "kuchen",
-   "x": 223,
-   "y": 123
-  },
-  {
    "img": "kuehlregal",
    "x": 254,
    "y": 112
@@ -19627,7 +20237,7 @@ y": 672
   "...................",
   "..................."
  ]
-}  {
+}        {
  "musik": "nachsitzen",
  "innen": true,
  "texte": [
@@ -21976,7 +22586,7 @@ y": 672
    "platz": 24
   },
   {
-   "x": 170,
+   "x": 98,
    "y": -21,
    "stil": "klasse",
    "platz": 24
@@ -22082,7 +22692,7 @@ y": 672
    "fenster": true
   },
   {
-   "x": 191,
+   "x": 119,
    "y": 40,
    "r": 44,
    "c": "fff0c8",
@@ -22128,7 +22738,7 @@ y": 672
   "...............",
   "..............."
  ]
-}          {
+}           {
  "musik": "nachsitzen",
  "innen": true,
  "texte": [
@@ -22965,7 +23575,8 @@ y": 672
   {
    "img": "cola",
    "x": 228,
-   "y": 67
+   "y": 81,
+   "hoch": 20
   },
   {
    "img": "schulbank",
@@ -23112,7 +23723,7 @@ y": 672
   "#######################",
   "#######################",
   "#..................####",
-  "..............#........",
+  ".......................",
   "..............####.....",
   ".#########....#########",
   ".......................",
@@ -23159,7 +23770,7 @@ y": 672
   ".......................",
   "......................."
  ]
-}         {
+}          {
  "musik": "nachsitzen",
  "innen": true,
  "texte": [
@@ -24796,7 +25407,7 @@ y": 672
    "y": 112
   },
   {
-   "img": "hecke_l_0_w",
+   "img": "hecke_lr_0_w",
    "x": 192,
    "y": 112
   },
@@ -25027,8 +25638,8 @@ y": 672
   },
   {
    "img": "busch3_w",
-   "x": 459,
-   "y": 352
+   "x": 443,
+   "y": 384
   },
   {
    "img": "busch_w",
@@ -25531,14 +26142,99 @@ y": 672
    "y": 513
   },
   {
+   "img": "hecke_r_2_w",
+   "x": 208,
+   "y": 64
+  },
+  {
+   "img": "hecke_lr_1_w",
+   "x": 224,
+   "y": 64
+  },
+  {
+   "img": "hecke_lr_0_w",
+   "x": 240,
+   "y": 64
+  },
+  {
+   "img": "hecke_lr_2_w",
+   "x": 256,
+   "y": 64
+  },
+  {
+   "img": "hecke_lr_1_w",
+   "x": 272,
+   "y": 64
+  },
+  {
+   "img": "hecke_lr_0_w",
+   "x": 288,
+   "y": 64
+  },
+  {
+   "img": "hecke_lr_2_w",
+   "x": 304,
+   "y": 64
+  },
+  {
+   "img": "hecke_lr_1_w",
+   "x": 320,
+   "y": 64
+  },
+  {
+   "img": "hecke_lr_0_w",
+   "x": 336,
+   "y": 64
+  },
+  {
+   "img": "hecke_lr_2_w",
+   "x": 352,
+   "y": 64
+  },
+  {
+   "img": "hecke_lr_1_w",
+   "x": 368,
+   "y": 64
+  },
+  {
+   "img": "hecke_lr_0_w",
+   "x": 384,
+   "y": 64
+  },
+  {
+   "img": "hecke_lr_2_w",
+   "x": 400,
+   "y": 64
+  },
+  {
+   "img": "hecke_lr_1_w",
+   "x": 416,
+   "y": 64
+  },
+  {
+   "img": "hecke_lr_0_w",
+   "x": 432,
+   "y": 64
+  },
+  {
+   "img": "hecke_lr_2_w",
+   "x": 448,
+   "y": 64
+  },
+  {
+   "img": "hecke_lr_1_w",
+   "x": 464,
+   "y": 64
+  },
+  {
+   "img": "hecke_l_0_w",
+   "x": 480,
+   "y": 64
+  },
+  {
    "img": "gras2",
    "x": 497,
    "y": 25
-  },
-  {
-   "img": "blume_weiss",
-   "x": 34,
-   "y": 61
   },
   {
    "img": "gras2",
@@ -25581,11 +26277,6 @@ y": 672
    "y": 75
   },
   {
-   "img": "blume_weiss",
-   "x": 49,
-   "y": 89
-  },
-  {
    "img": "gras1",
    "x": 80,
    "y": 94
@@ -25611,16 +26302,6 @@ y": 672
    "y": 93
   },
   {
-   "img": "blume_rot",
-   "x": 530,
-   "y": 91
-  },
-  {
-   "img": "blume_weiss",
-   "x": 626,
-   "y": 111
-  },
-  {
    "img": "gras2",
    "x": 96,
    "y": 127
@@ -25631,21 +26312,6 @@ y": 672
    "y": 124
   },
   {
-   "img": "blume_weiss",
-   "x": 576,
-   "y": 123
-  },
-  {
-   "img": "blume_rot",
-   "x": 561,
-   "y": 138
-  },
-  {
-   "img": "blume_weiss",
-   "x": 576,
-   "y": 138
-  },
-  {
    "img": "gras2",
    "x": 594,
    "y": 139
@@ -25654,11 +26320,6 @@ y": 672
    "img": "gras2",
    "x": 626,
    "y": 137
-  },
-  {
-   "img": "blume_gelb",
-   "x": 97,
-   "y": 157
   },
   {
    "img": "gras1",
@@ -25686,26 +26347,6 @@ y": 672
    "y": 169
   },
   {
-   "img": "blume_rot",
-   "x": 48,
-   "y": 186
-  },
-  {
-   "img": "blume_lila",
-   "x": 208,
-   "y": 186
-  },
-  {
-   "img": "blume_lila",
-   "x": 384,
-   "y": 203
-  },
-  {
-   "img": "blume_lila",
-   "x": 145,
-   "y": 219
-  },
-  {
    "img": "gras3",
    "x": 561,
    "y": 222
@@ -25721,18 +26362,8 @@ y": 672
    "y": 255
   },
   {
-   "img": "blume_gelb",
-   "x": 176,
-   "y": 250
-  },
-  {
    "img": "gras1",
    "x": 98,
-   "y": 316
-  },
-  {
-   "img": "blume_gelb",
-   "x": 401,
    "y": 316
   },
   {
@@ -25741,24 +26372,9 @@ y": 672
    "y": 332
   },
   {
-   "img": "blume_rot",
-   "x": 178,
-   "y": 331
-  },
-  {
    "img": "gras3",
    "x": 192,
    "y": 332
-  },
-  {
-   "img": "blume_rot",
-   "x": 225,
-   "y": 332
-  },
-  {
-   "img": "blume_weiss",
-   "x": 241,
-   "y": 335
   },
   {
    "img": "gras3",
@@ -25771,69 +26387,29 @@ y": 672
    "y": 332
   },
   {
-   "img": "gras3",
-   "x": 449,
-   "y": 335
-  },
-  {
-   "img": "blume_rot",
-   "x": 208,
-   "y": 346
-  },
-  {
-   "img": "gras1",
-   "x": 258,
-   "y": 348
-  },
-  {
    "img": "gras2",
-   "x": 272,
-   "y": 347
-  },
-  {
-   "img": "blume_gelb",
-   "x": 370,
-   "y": 348
-  },
-  {
-   "img": "gras1",
-   "x": 416,
+   "x": 256,
    "y": 351
   },
   {
    "img": "gras1",
-   "x": 498,
+   "x": 433,
+   "y": 345
+  },
+  {
+   "img": "gras1",
+   "x": 482,
    "y": 351
   },
   {
-   "img": "gras2",
-   "x": 32,
-   "y": 364
+   "img": "gras3",
+   "x": 50,
+   "y": 362
   },
   {
-   "img": "gras3",
-   "x": 49,
+   "img": "gras2",
+   "x": 368,
    "y": 361
-  },
-  {
-   "img": "blume_rot",
-   "x": 145,
-   "y": 363
-  },
-  {
-   "img": "gras2",
-   "x": 384,
-   "y": 364
-  },
-  {
-   "img": "gras1",
-   "x": 34,
-   "y": 379
-  },
-  {
-   "img": "blume_gelb",
-   "x": 192,
-   "y": 378
   },
   {
    "img": "gras2",
@@ -25851,11 +26427,6 @@ y": 672
    "y": 379
   },
   {
-   "img": "blume_lila",
-   "x": 658,
-   "y": 383
-  },
-  {
    "img": "gras1",
    "x": 65,
    "y": 395
@@ -25866,24 +26437,9 @@ y": 672
    "y": 395
   },
   {
-   "img": "blume_gelb",
-   "x": 146,
-   "y": 395
-  },
-  {
-   "img": "blume_gelb",
-   "x": 161,
-   "y": 399
-  },
-  {
    "img": "gras3",
    "x": 256,
    "y": 393
-  },
-  {
-   "img": "blume_rot",
-   "x": 304,
-   "y": 395
   },
   {
    "img": "gras1",
@@ -25892,73 +26448,68 @@ y": 672
   },
   {
    "img": "gras2",
+   "x": 433,
+   "y": 394
+  },
+  {
+   "img": "gras3",
    "x": 480,
-   "y": 393
+   "y": 397
   },
   {
-   "img": "blume_lila",
-   "x": 577,
-   "y": 396
+   "img": "gras1",
+   "x": 658,
+   "y": 394
   },
   {
-   "img": "blume_lila",
-   "x": 657,
-   "y": 395
+   "img": "gras3",
+   "x": 32,
+   "y": 414
+  },
+  {
+   "img": "gras3",
+   "x": 432,
+   "y": 414
+  },
+  {
+   "img": "gras3",
+   "x": 498,
+   "y": 414
   },
   {
    "img": "gras2",
-   "x": 32,
-   "y": 411
+   "x": 544,
+   "y": 412
   },
   {
-   "img": "gras3",
-   "x": 448,
-   "y": 414
-  },
-  {
-   "img": "gras3",
-   "x": 514,
-   "y": 414
-  },
-  {
-   "img": "gras1",
-   "x": 626,
-   "y": 410
-  },
-  {
-   "img": "gras3",
-   "x": 641,
+   "img": "gras2",
+   "x": 608,
    "y": 410
   },
   {
    "img": "gras1",
-   "x": 97,
+   "x": 624,
+   "y": 409
+  },
+  {
+   "img": "gras2",
+   "x": 82,
+   "y": 425
+  },
+  {
+   "img": "gras1",
+   "x": 96,
    "y": 431
   },
   {
    "img": "gras2",
-   "x": 113,
-   "y": 427
-  },
-  {
-   "img": "gras1",
-   "x": 146,
-   "y": 427
-  },
-  {
-   "img": "blume_gelb",
-   "x": 416,
-   "y": 429
+   "x": 128,
+   "y": 426
   },
   {
    "img": "gras2",
-   "x": 130,
-   "y": 443
-  },
-  {
-   "img": "gras1",
-   "x": 145,
-   "y": 447
+   "x": 113,
+   "y": 446
   },
   {
    "img": "gras3",
@@ -25988,16 +26539,6 @@ y": 672
   {
    "img": "gras2",
    "x": 465,
-   "y": 443
-  },
-  {
-   "img": "blume_lila",
-   "x": 514,
-   "y": 446
-  },
-  {
-   "img": "blume_lila",
-   "x": 529,
    "y": 443
   },
   {
@@ -26039,11 +26580,6 @@ y": 672
    "img": "gras3",
    "x": 225,
    "y": 474
-  },
-  {
-   "img": "blume_gelb",
-   "x": 273,
-   "y": 473
   },
   {
    "img": "gras1",
@@ -26091,43 +26627,33 @@ y": 672
    "y": 16
   },
   {
-   "img": "hecke_u_0_w",
+   "img": "hecke_allein_0_w",
    "x": 480,
    "y": 32
   },
   {
-   "img": "hecke_ou_0_w",
-   "x": 480,
+   "img": "busch2_w",
+   "x": 475,
    "y": 48
   },
   {
-   "img": "hecke_ou_0_w",
-   "x": 480,
-   "y": 64
-  },
-  {
-   "img": "hecke_ou_0_w",
-   "x": 480,
+   "img": "busch2_w",
+   "x": 219,
    "y": 80
-  },
-  {
-   "img": "hecke_ou_0_w",
-   "x": 480,
-   "y": 96
-  },
-  {
-   "img": "hecke_ou_0_w",
-   "x": 480,
-   "y": 112
   },
   {
    "img": "hecke_u_2_w",
    "x": 208,
-   "y": 128
+   "y": 96
   },
   {
-   "img": "hecke_ou_0_w",
-   "x": 480,
+   "img": "hecke_lou_2_w",
+   "x": 208,
+   "y": 112
+  },
+  {
+   "img": "hecke_ou_2_w",
+   "x": 208,
    "y": 128
   },
   {
@@ -26136,28 +26662,13 @@ y": 672
    "y": 144
   },
   {
-   "img": "hecke_ou_0_w",
-   "x": 480,
-   "y": 144
-  },
-  {
    "img": "hecke_ou_2_w",
    "x": 208,
-   "y": 160
-  },
-  {
-   "img": "hecke_ou_0_w",
-   "x": 480,
    "y": 160
   },
   {
    "img": "hecke_o_2_w",
    "x": 208,
-   "y": 176
-  },
-  {
-   "img": "hecke_o_0_w",
-   "x": 480,
    "y": 176
   },
   {
@@ -26267,13 +26778,13 @@ y": 672
   "###############################.############",
   "###############################.#..#..#..###",
   "##...#.......##################...........##",
-  "##........#..##################...........##",
-  "##...........##################...........##",
-  "###############################...........##",
-  "###....###...##################...........##",
-  "###.##....##.##################...........##",
-  "###..........##################...........##",
-  "###.##....##.##################...........##",
+  "##........#..##...........................##",
+  "##...........#............................##",
+  "##############............................##",
+  "###....###...#............................##",
+  "###.##....##.#............................##",
+  "###..........#............................##",
+  "###.##....##.#............................##",
   "###...........################...#........##",
   "###.##....##..##.#######.#####...........###",
   "###...................#..#######..........##",
@@ -26284,9 +26795,9 @@ y": 672
   "..........................................##",
   "...........#......#....#...#..............##",
   "#..................................###....##",
-  "#.......#......#.............#............##",
+  "#.......#......#..........................##",
   "##........#...............................##",
-  "##.......................#................##",
+  "##.......................#..#.............##",
   "##............#.......#........#..###.###.##",
   "##....#..#................................##",
   "##..............................############",
@@ -26364,7 +26875,7 @@ y": 672
   "............................................",
   "............................................"
  ]
-}          {
+}       {
  "musik": "salzburg",
  "innen": true,
  "texte": [
@@ -26605,16 +27116,6 @@ y": 672
    "y": 96
   },
   {
-   "img": "kuchen",
-   "x": 15,
-   "y": 75
-  },
-  {
-   "img": "kuchen",
-   "x": 35,
-   "y": 75
-  },
-  {
    "img": "mozartkugeln",
    "x": 85,
    "y": 48
@@ -26654,7 +27155,7 @@ y": 672
   "#################",
   "####.###.....###.",
   ".................",
-  ".#...............",
+  ".................",
   "####.............",
   "...........###...",
   ".................",
@@ -26688,7 +27189,7 @@ y": 672
   ".................",
   "................."
  ]
-}            {
+}    {
  "musik": "kraftwerk",
  "innen": true,
  "texte": [
@@ -27064,7 +27565,7 @@ y": 672
       46
      ],
      [
-      "muhdem",
+      "flimmerad",
       46
      ],
      [
@@ -27387,7 +27888,7 @@ y": 672
   ".....................",
   "....................."
  ]
-}{
+}             {
  "musik": "kraftwerk",
  "innen": true,
  "texte": [
@@ -28383,7 +28884,7 @@ y": 672
   {
    "id": "agent_k1",
    "bild": "resonanz",
-   "x": 5,
+   "x": 7,
    "y": 9,
    "blick": "l",
    "rufer": {
@@ -28428,7 +28929,7 @@ y": 672
       26
      ],
      [
-      "gargolin",
+      "quallaun",
       26
      ],
      [
@@ -28573,6 +29074,283 @@ y": 672
   "...................."
  ]
 }       {
+ "musik": "vorabend76",
+ "innen": true,
+ "texte": [
+  {
+   "x": 3,
+   "y": 6,
+   "wer": "",
+   "t": [
+    "Panholzers Rechnung für morgen, elf Seiten. Auf jeder steht unten: „Stimmt.“ Auf der letzten steht: „Stimmt?“"
+   ]
+  },
+  {
+   "x": 4,
+   "y": 6,
+   "wer": "",
+   "t": [
+    "Panholzers Rechnung für morgen, elf Seiten. Auf jeder steht unten: „Stimmt.“ Auf der letzten steht: „Stimmt?“"
+   ]
+  },
+  {
+   "x": 5,
+   "y": 6,
+   "wer": "",
+   "t": [
+    "Panholzers Rechnung für morgen, elf Seiten. Auf jeder steht unten: „Stimmt.“ Auf der letzten steht: „Stimmt?“"
+   ]
+  },
+  {
+   "x": 13,
+   "y": 6,
+   "wer": "",
+   "t": [
+    "Vier Wetterberichte für morgen, aus vier Zeitungen. Auf allen vieren scheint die Sonne."
+   ]
+  },
+  {
+   "x": 14,
+   "y": 6,
+   "wer": "",
+   "t": [
+    "Vier Wetterberichte für morgen, aus vier Zeitungen. Auf allen vieren scheint die Sonne."
+   ]
+  },
+  {
+   "x": 15,
+   "y": 6,
+   "wer": "",
+   "t": [
+    "Vier Wetterberichte für morgen, aus vier Zeitungen. Auf allen vieren scheint die Sonne."
+   ]
+  },
+  {
+   "x": 0,
+   "y": 2,
+   "wer": "",
+   "t": [
+    "Ein Messgerät. Auf einem Zettel steht: „Morgen, 16 Uhr 11. Bis dahin NICHT abdrehen. P.“"
+   ]
+  },
+  {
+   "x": 1,
+   "y": 2,
+   "wer": "",
+   "t": [
+    "Ein Messgerät. Auf einem Zettel steht: „Morgen, 16 Uhr 11. Bis dahin NICHT abdrehen. P.“"
+   ]
+  },
+  {
+   "x": 2,
+   "y": 2,
+   "wer": "",
+   "t": [
+    "Ein Messgerät. Auf einem Zettel steht: „Morgen, 16 Uhr 11. Bis dahin NICHT abdrehen. P.“"
+   ]
+  },
+  {
+   "x": 14,
+   "y": 2,
+   "wer": "",
+   "t": [
+    "Die Bücher sind noch nach Größe geordnet, nicht nach Inhalt. Nur eines liegt griffbereit: „Vom Horchen“. Vorne steht: „Für Pani, damit du es nachschlagen kannst. Edda.“"
+   ]
+  },
+  {
+   "x": 15,
+   "y": 2,
+   "wer": "",
+   "t": [
+    "Die Bücher sind noch nach Größe geordnet, nicht nach Inhalt. Nur eines liegt griffbereit: „Vom Horchen“. Vorne steht: „Für Pani, damit du es nachschlagen kannst. Edda.“"
+   ]
+  },
+  {
+   "x": 16,
+   "y": 2,
+   "wer": "",
+   "t": [
+    "Die Bücher sind noch nach Größe geordnet, nicht nach Inhalt. Nur eines liegt griffbereit: „Vom Horchen“. Vorne steht: „Für Pani, damit du es nachschlagen kannst. Edda.“"
+   ]
+  }
+ ],
+ "warps": [
+  {
+   "x": 10,
+   "y": 11,
+   "ziel": "dorf76",
+   "zx": 37,
+   "zy": 20,
+   "blick": "f",
+   "matte": true,
+   "braucht": "starter",
+   "sperr": "Panholzer: Warte! Ohne Sonari lass ich dich da nicht mehr raus."
+  }
+ ],
+ "npcs": [
+  {
+   "id": "labor76_0",
+   "bild": "student",
+   "x": 9,
+   "y": 6,
+   "blick": "f",
+   "t": [
+    "Student: Doktor Panholzer hat gesagt, ich darf alles angreifen außer dem, was blinkt.",
+    "Student/schreck: Es blinkt alles."
+   ]
+  }
+ ],
+ "trigger": [],
+ "spawns": {},
+ "titel": "Institut für Sonarikunde, ganz neu",
+ "rand": [
+  10,
+  34,
+  10,
+  9
+ ],
+ "fenster": [
+  {
+   "x": 147,
+   "y": -21,
+   "stil": "labor",
+   "platz": 24
+  }
+ ],
+ "drin76": "dorf76",
+ "erinnerung": true,
+ "allein": true,
+ "name": "labor76",
+ "w": 21,
+ "h": 12,
+ "objekte": [
+  {
+   "img": "geraet",
+   "x": -1,
+   "y": 48
+  },
+  {
+   "img": "laborbank",
+   "x": 63,
+   "y": 48
+  },
+  {
+   "img": "klangrohr",
+   "x": 123,
+   "y": 48
+  },
+  {
+   "img": "klangrohr",
+   "x": 191,
+   "y": 48
+  },
+  {
+   "img": "regal_gross",
+   "x": 231,
+   "y": 48
+  },
+  {
+   "img": "pflanze2",
+   "x": 316,
+   "y": 48
+  },
+  {
+   "img": "pflanze",
+   "x": 316,
+   "y": 192
+  },
+  {
+   "img": "pflanze2",
+   "x": -4,
+   "y": 192
+  },
+  {
+   "img": "schreibtisch",
+   "x": 47,
+   "y": 112
+  },
+  {
+   "img": "pinnwand",
+   "x": 207,
+   "y": 112
+  }
+ ],
+ "lichter": [
+  {
+   "x": 168,
+   "y": 40,
+   "r": 44,
+   "c": "fff0c8",
+   "fenster": true
+  },
+  {
+   "x": 15,
+   "y": 6,
+   "r": 44,
+   "c": "58e0b0"
+  },
+  {
+   "x": 132,
+   "y": 14,
+   "r": 46,
+   "c": "6af0e4"
+  },
+  {
+   "x": 200,
+   "y": 14,
+   "r": 46,
+   "c": "6af0e4"
+  },
+  {
+   "x": 55,
+   "y": 82,
+   "r": 46,
+   "c": "ffc878"
+  }
+ ],
+ "solid": [
+  "#####################",
+  "#####################",
+  "###.###.#...#.####..#",
+  ".....................",
+  ".....................",
+  ".....................",
+  "...###.......###.....",
+  ".....................",
+  ".....................",
+  ".....................",
+  ".....................",
+  "#...................#"
+ ],
+ "boden": [
+  "WWWWWWWWWWWWWWWWWWWWW",
+  "WWWWWWWWWWWWWWWWWWWWW",
+  "kkkkkkkkkkkkkkkkkkkkk",
+  "kkkkkkkkkkkkkkkkkkkkk",
+  "kkkkkkkkkkkkkkkkkkkkk",
+  "kkkkkkkkkkkkkkkkkkkkk",
+  "kkkkkkkkkkkkkkkkkkkkk",
+  "kkkkkkkkkkkkkkkkkkkkk",
+  "kkkkkkkkkkkkkkkkkkkkk",
+  "kkkkkkkkkkkkkkkkkkkkk",
+  "kkkkkkkkkkkkkkkkkkkkk",
+  "kkkkkkkkkkkkkkkkkkkkk"
+ ],
+ "zone": [
+  ".....................",
+  ".....................",
+  ".....................",
+  ".....................",
+  ".....................",
+  ".....................",
+  ".....................",
+  ".....................",
+  ".....................",
+  ".....................",
+  ".....................",
+  "....................."
+ ]
+}      {
  "musik": "labor",
  "innen": true,
  "texte": [
@@ -29717,6 +30495,17 @@ y": 672
    "skript": "eric_auen",
    "wenn": "starter",
    "bis": "morgen1"
+  },
+  {
+   "id": "miku_a",
+   "bild": "miku",
+   "x": 54,
+   "y": 11,
+   "blick": "f",
+   "portrait": "miku",
+   "skript": "miku_feld",
+   "wenn": "miku_auen",
+   "bis": "eric_sieg"
   },
   {
    "id": "zwerg2",
@@ -31686,7 +32475,7 @@ y": 672
   "............................................................",
   "............................................................"
  ]
-}            {
+}     {
  "musik": "auen",
  "innen": false,
  "texte": [
@@ -31907,6 +32696,17 @@ y": 672
    "skript": "eric_auen",
    "wenn": "starter",
    "bis": "morgen1"
+  },
+  {
+   "id": "miku_a",
+   "bild": "miku",
+   "x": 54,
+   "y": 11,
+   "blick": "f",
+   "portrait": "miku",
+   "skript": "miku_feld",
+   "wenn": "miku_auen",
+   "bis": "eric_sieg"
   },
   {
    "id": "zwerg2",
@@ -33038,21 +33838,6 @@ y": 672
    "y": 176
   },
   {
-   "img": "blume_weiss",
-   "x": 112,
-   "y": 158
-  },
-  {
-   "img": "blume_weiss",
-   "x": 128,
-   "y": 174
-  },
-  {
-   "img": "blume_weiss",
-   "x": 96,
-   "y": 190
-  },
-  {
    "img": "gras3",
    "x": 416,
    "y": 43
@@ -33068,19 +33853,9 @@ y": 672
    "y": 60
   },
   {
-   "img": "blume_weiss",
-   "x": 50,
-   "y": 57
-  },
-  {
    "img": "gras3",
    "x": 96,
    "y": 61
-  },
-  {
-   "img": "blume_weiss",
-   "x": 226,
-   "y": 57
   },
   {
    "img": "gras3",
@@ -33113,11 +33888,6 @@ y": 672
    "y": 60
   },
   {
-   "img": "blume_gelb",
-   "x": 640,
-   "y": 57
-  },
-  {
    "img": "gras2",
    "x": 688,
    "y": 63
@@ -33136,11 +33906,6 @@ y": 672
    "img": "gras1",
    "x": 640,
    "y": 77
-  },
-  {
-   "img": "blume_weiss",
-   "x": 33,
-   "y": 93
   },
   {
    "img": "gras3",
@@ -33176,11 +33941,6 @@ y": 672
    "img": "gras2",
    "x": 82,
    "y": 105
-  },
-  {
-   "img": "blume_weiss",
-   "x": 145,
-   "y": 108
   },
   {
    "img": "gras1",
@@ -33248,34 +34008,9 @@ y": 672
    "y": 188
   },
   {
-   "img": "blume_lila",
-   "x": 210,
-   "y": 185
-  },
-  {
-   "img": "blume_gelb",
-   "x": 722,
-   "y": 191
-  },
-  {
-   "img": "blume_gelb",
-   "x": 706,
-   "y": 203
-  },
-  {
    "img": "gras3",
    "x": 738,
    "y": 204
-  },
-  {
-   "img": "blume_rot",
-   "x": 785,
-   "y": 201
-  },
-  {
-   "img": "blume_gelb",
-   "x": 176,
-   "y": 218
   },
   {
    "img": "gras3",
@@ -33288,11 +34023,6 @@ y": 672
    "y": 237
   },
   {
-   "img": "blume_lila",
-   "x": 304,
-   "y": 252
-  },
-  {
    "img": "gras3",
    "x": 849,
    "y": 253
@@ -33301,16 +34031,6 @@ y": 672
    "img": "gras1",
    "x": 176,
    "y": 267
-  },
-  {
-   "img": "blume_lila",
-   "x": 194,
-   "y": 266
-  },
-  {
-   "img": "blume_gelb",
-   "x": 641,
-   "y": 268
   },
   {
    "img": "gras2",
@@ -33326,16 +34046,6 @@ y": 672
    "img": "gras2",
    "x": 706,
    "y": 284
-  },
-  {
-   "img": "blume_lila",
-   "x": 785,
-   "y": 286
-  },
-  {
-   "img": "blume_lila",
-   "x": 897,
-   "y": 285
   },
   {
    "img": "gras1",
@@ -33373,11 +34083,6 @@ y": 672
    "y": 297
   },
   {
-   "img": "blume_lila",
-   "x": 786,
-   "y": 303
-  },
-  {
    "img": "gras1",
    "x": 882,
    "y": 297
@@ -33413,24 +34118,9 @@ y": 672
    "y": 315
   },
   {
-   "img": "blume_gelb",
-   "x": 113,
-   "y": 331
-  },
-  {
-   "img": "blume_gelb",
-   "x": 129,
-   "y": 335
-  },
-  {
    "img": "gras3",
    "x": 290,
    "y": 329
-  },
-  {
-   "img": "blume_lila",
-   "x": 625,
-   "y": 332
   },
   {
    "img": "gras3",
@@ -33451,11 +34141,6 @@ y": 672
    "img": "gras3",
    "x": 848,
    "y": 333
-  },
-  {
-   "img": "blume_lila",
-   "x": 896,
-   "y": 330
   },
   {
    "img": "gras1",
@@ -33486,16 +34171,6 @@ y": 672
    "img": "gras1",
    "x": 320,
    "y": 348
-  },
-  {
-   "img": "blume_lila",
-   "x": 626,
-   "y": 345
-  },
-  {
-   "img": "blume_lila",
-   "x": 640,
-   "y": 349
   },
   {
    "img": "gras3",
@@ -33558,43 +34233,13 @@ y": 672
    "y": 381
   },
   {
-   "img": "blume_rot",
-   "x": 562,
-   "y": 383
-  },
-  {
    "img": "gras3",
    "x": 608,
    "y": 377
   },
   {
-   "img": "blume_lila",
-   "x": 625,
-   "y": 380
-  },
-  {
    "img": "gras3",
    "x": 706,
-   "y": 378
-  },
-  {
-   "img": "blume_rot",
-   "x": 720,
-   "y": 377
-  },
-  {
-   "img": "blume_weiss",
-   "x": 754,
-   "y": 377
-  },
-  {
-   "img": "blume_weiss",
-   "x": 769,
-   "y": 382
-  },
-  {
-   "img": "blume_weiss",
-   "x": 832,
    "y": 378
   },
   {
@@ -33857,7 +34502,2006 @@ y": 672
   "............................................................",
   "............................................................"
  ]
-}{
+}               {
+ "musik": "budapest_bad",
+ "innen": false,
+ "texte": [
+  {
+   "x": 3,
+   "y": 30,
+   "wer": "",
+   "t": [],
+   "skript": "parkbank",
+   "seite": true
+  },
+  {
+   "x": 4,
+   "y": 30,
+   "wer": "",
+   "t": [],
+   "skript": "parkbank"
+  },
+  {
+   "x": 5,
+   "y": 30,
+   "wer": "",
+   "t": [],
+   "skript": "parkbank",
+   "seite": true
+  },
+  {
+   "x": 15,
+   "y": 17,
+   "wer": "",
+   "t": [
+    "SZÉCHENYI. Das Wasser ist 38 Grad warm, die Luft hat minus vier. „Bitte zwischen den beiden nicht stehen bleiben.“"
+   ]
+  },
+  {
+   "x": 29,
+   "y": 42,
+   "wer": "",
+   "t": [
+    "Stadtwäldchen, „Liget“. Oben das Bad, in der Mitte der Eislaufplatz. Sonari ohne Kufen bitte vorsichtig."
+   ]
+  },
+  {
+   "x": 24,
+   "y": 42,
+   "wer": "",
+   "t": [
+    ""
+   ],
+   "skript": "bp_ubahn",
+   "seite": true
+  },
+  {
+   "x": 25,
+   "y": 42,
+   "wer": "",
+   "t": [
+    ""
+   ],
+   "skript": "bp_ubahn"
+  },
+  {
+   "x": 26,
+   "y": 42,
+   "wer": "",
+   "t": [
+    ""
+   ],
+   "skript": "bp_ubahn"
+  },
+  {
+   "x": 27,
+   "y": 42,
+   "wer": "",
+   "t": [
+    ""
+   ],
+   "skript": "bp_ubahn"
+  },
+  {
+   "x": 28,
+   "y": 42,
+   "wer": "",
+   "t": [
+    ""
+   ],
+   "skript": "bp_ubahn",
+   "seite": true
+  },
+  {
+   "x": 43,
+   "y": 35,
+   "wer": "",
+   "t": [
+    ""
+   ],
+   "skript": "bp_langos"
+  },
+  {
+   "x": 44,
+   "y": 35,
+   "wer": "",
+   "t": [
+    ""
+   ],
+   "skript": "bp_langos"
+  },
+  {
+   "x": 45,
+   "y": 35,
+   "wer": "",
+   "t": [
+    ""
+   ],
+   "skript": "bp_langos"
+  },
+  {
+   "x": 9,
+   "y": 30,
+   "wer": "",
+   "t": [
+    "Ein Schachtisch aus Stein, tief verschneit. Unter dem Schnee steht noch eine Partie. Schwarz ist am Zug, seit Oktober."
+   ]
+  },
+  {
+   "x": 9,
+   "y": 26,
+   "wer": "",
+   "t": [
+    "Ein Schachtisch aus Stein, tief verschneit. Unter dem Schnee steht noch eine Partie. Schwarz ist am Zug, seit Oktober."
+   ]
+  },
+  {
+   "x": 14,
+   "y": 36,
+   "wer": "",
+   "t": [],
+   "skript": "parkbank",
+   "seite": true
+  },
+  {
+   "x": 15,
+   "y": 36,
+   "wer": "",
+   "t": [],
+   "skript": "parkbank"
+  },
+  {
+   "x": 16,
+   "y": 36,
+   "wer": "",
+   "t": [],
+   "skript": "parkbank",
+   "seite": true
+  },
+  {
+   "x": 22,
+   "y": 36,
+   "wer": "",
+   "t": [],
+   "skript": "parkbank",
+   "seite": true
+  },
+  {
+   "x": 23,
+   "y": 36,
+   "wer": "",
+   "t": [],
+   "skript": "parkbank"
+  },
+  {
+   "x": 24,
+   "y": 36,
+   "wer": "",
+   "t": [],
+   "skript": "parkbank",
+   "seite": true
+  },
+  {
+   "x": 34,
+   "y": 36,
+   "wer": "",
+   "t": [],
+   "skript": "parkbank",
+   "seite": true
+  },
+  {
+   "x": 35,
+   "y": 36,
+   "wer": "",
+   "t": [],
+   "skript": "parkbank"
+  },
+  {
+   "x": 36,
+   "y": 36,
+   "wer": "",
+   "t": [],
+   "skript": "parkbank",
+   "seite": true
+  },
+  {
+   "x": 8,
+   "y": 42,
+   "wer": "",
+   "t": [
+    "Ein Reiter aus Bronze. Er schaut sehr entschlossen in eine Richtung, in der ein Kiosk steht."
+   ],
+   "seite": true
+  },
+  {
+   "x": 9,
+   "y": 42,
+   "wer": "",
+   "t": [
+    "Ein Reiter aus Bronze. Er schaut sehr entschlossen in eine Richtung, in der ein Kiosk steht."
+   ]
+  },
+  {
+   "x": 10,
+   "y": 42,
+   "wer": "",
+   "t": [
+    "Ein Reiter aus Bronze. Er schaut sehr entschlossen in eine Richtung, in der ein Kiosk steht."
+   ]
+  },
+  {
+   "x": 11,
+   "y": 42,
+   "wer": "",
+   "t": [
+    "Ein Reiter aus Bronze. Er schaut sehr entschlossen in eine Richtung, in der ein Kiosk steht."
+   ]
+  },
+  {
+   "x": 12,
+   "y": 42,
+   "wer": "",
+   "t": [
+    "Ein Reiter aus Bronze. Er schaut sehr entschlossen in eine Richtung, in der ein Kiosk steht."
+   ],
+   "seite": true
+  },
+  {
+   "x": 42,
+   "y": 42,
+   "wer": "",
+   "t": [
+    "Eine Figur mit Kapuze, die das Gesicht versteckt. Wer die Feder in ihrer Hand berührt, schreibt angeblich besser. Die Feder ist ganz blank."
+   ],
+   "seite": true
+  },
+  {
+   "x": 43,
+   "y": 42,
+   "wer": "",
+   "t": [
+    "Eine Figur mit Kapuze, die das Gesicht versteckt. Wer die Feder in ihrer Hand berührt, schreibt angeblich besser. Die Feder ist ganz blank."
+   ]
+  },
+  {
+   "x": 44,
+   "y": 42,
+   "wer": "",
+   "t": [
+    "Eine Figur mit Kapuze, die das Gesicht versteckt. Wer die Feder in ihrer Hand berührt, schreibt angeblich besser. Die Feder ist ganz blank."
+   ]
+  },
+  {
+   "x": 45,
+   "y": 42,
+   "wer": "",
+   "t": [
+    "Eine Figur mit Kapuze, die das Gesicht versteckt. Wer die Feder in ihrer Hand berührt, schreibt angeblich besser. Die Feder ist ganz blank."
+   ]
+  },
+  {
+   "x": 46,
+   "y": 42,
+   "wer": "",
+   "t": [
+    "Eine Figur mit Kapuze, die das Gesicht versteckt. Wer die Feder in ihrer Hand berührt, schreibt angeblich besser. Die Feder ist ganz blank."
+   ],
+   "seite": true
+  }
+ ],
+ "warps": [
+  {
+   "x": 25,
+   "y": 13,
+   "ziel": "bp_bad",
+   "zx": 19,
+   "zy": 10,
+   "blick": "f",
+   "tuer": true,
+   "blatt": {
+    "bild": "bad_palast_tm6p0p6_w",
+    "qx": 113,
+    "qy": 91,
+    "x": 400,
+    "y": 197,
+    "w": 15,
+    "h": 26,
+    "linie": 224
+   }
+  }
+ ],
+ "npcs": [
+  {
+   "id": "lg_kind",
+   "bild": "nb_maedchen2",
+   "x": 14,
+   "y": 23,
+   "blick": "f",
+   "t": [
+    "Mädchen: Am Eis bremst man nicht. Man wird gebremst.",
+    "Mädchen/froh: Von der Bande. Oder von einem Onkel."
+   ]
+  },
+  {
+   "id": "lg_vater",
+   "bild": "nb_bart",
+   "x": 27,
+   "y": 23,
+   "blick": "f",
+   "wandert": true,
+   "t": [
+    "Vater: Hinfallen ist beim Eislaufen wie beim Csárdás. Gehört dazu, man muss es nur im Takt machen."
+   ]
+  },
+  {
+   "id": "lg_schach",
+   "bild": "besucher",
+   "x": 9,
+   "y": 28,
+   "blick": "b",
+   "t": [
+    "Alter Schachspieler: Die Guten sitzen drinnen im Wasser. Hier heraußen spielen nur die, denen der Eintritt zu teuer ist.",
+    "Alter Schachspieler/froh: Oder die gern gewinnen. Bei minus vier gibt jeder früher auf."
+   ]
+  },
+  {
+   "id": "lg_oma",
+   "bild": "nb_oma",
+   "x": 23,
+   "y": 19,
+   "blick": "f",
+   "wandert": true,
+   "t": [
+    "Dame mit Badehaube: Jeden Tag um sechs. Auch bei Schnee. GERADE bei Schnee.",
+    "Dame mit Badehaube/ernst: In der Dampfkammer ist seit Wochen was. Sechsmal dasselbe, und fünfmal ist es nicht da."
+   ],
+   "nach": [
+    [
+     "bp_t2",
+     [
+      "Dame mit Badehaube/froh: Es sind nur mehr drei im Dampf. Und die grüßen."
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "lg_student",
+   "bild": "nb_brille",
+   "x": 36,
+   "y": 21,
+   "blick": "s",
+   "t": [
+    "Student: 1896 haben sie hier die erste U-Bahn am Kontinent gebaut. Damit man zum Fest hinausfahren kann, ohne dass die Allee schiach wird.",
+    "Student: Gegraben haben sie zwanzig Monate. Für MEIN Studium brauch ich schon länger."
+   ]
+  },
+  {
+   "id": "lg_r1",
+   "bild": "radler",
+   "x": 30,
+   "y": 20,
+   "blick": "f",
+   "rufer": {
+    "name": "Eisläufer Bence",
+    "bild": "radler",
+    "team": [
+     [
+      "schneckerl",
+      60
+     ],
+     [
+      "lawino",
+      61
+     ],
+     [
+      "saltimander",
+      61
+     ]
+    ],
+    "geld": 530,
+    "vor": [
+     "Bence: Platz da! Ich kann alles außer stehen bleiben!"
+    ],
+    "sieg": [
+     "Bence/schreck: Und außer gewinnen."
+    ],
+    "sicht": 4,
+    "musik": "kampf"
+   },
+   "t": [
+    "Bence: Ich üb die Pirouette. Mein Sonari übt, mich aufzufangen. Es wird schneller besser als ich."
+   ]
+  },
+  {
+   "id": "lg_r2",
+   "bild": "wanderin",
+   "x": 44,
+   "y": 26,
+   "blick": "s",
+   "rufer": {
+    "name": "Malerin Dóra",
+    "bild": "wanderin",
+    "team": [
+     [
+      "klapperon",
+      60
+     ],
+     [
+      "modelster",
+      60
+     ],
+     [
+      "spitzarin",
+      61
+     ]
+    ],
+    "geld": 530,
+    "vor": [
+     "Dóra: Nicht bewegen. Ich mal gerade den Schnee, und du bist der einzige Fleck.",
+     "Dóra/froh: Na gut. Dann eben Action."
+    ],
+    "sieg": [
+     "Dóra: Ein Rahmen drum, und es heißt „Niederlage in Weiß“."
+    ],
+    "sicht": 4,
+    "musik": "kampf"
+   },
+   "t": [
+    "Dóra: Schnee ist nie weiß. Schau einmal hin. Heute ist er violett und beleidigt."
+   ]
+  }
+ ],
+ "trigger": [],
+ "spawns": {
+  "h": [
+   [
+    "schneckerl",
+    26,
+    58,
+    61
+   ],
+   [
+    "marmorol",
+    22,
+    58,
+    61
+   ],
+   [
+    "habergeist",
+    18,
+    59,
+    62
+   ],
+   [
+    "modelster",
+    20,
+    58,
+    61
+   ],
+   [
+    "flattragor",
+    14,
+    60,
+    62
+   ]
+  ]
+ },
+ "titel": "Stadtwäldchen",
+ "schnee": 1,
+ "kampfort": "budapest",
+ "tanz": 1,
+ "beginn": [
+  {
+   "id": "bp_liget_da",
+   "bis": "bp_liget_da"
+  }
+ ],
+ "funde": [
+  {
+   "id": "liget_2_13",
+   "x": 2,
+   "y": 13,
+   "ding": "geist",
+   "n": 1,
+   "offen": true
+  },
+  {
+   "id": "liget_48_13",
+   "x": 48,
+   "y": 13,
+   "ding": "nachtball",
+   "n": 3,
+   "offen": true
+  },
+  {
+   "id": "liget_38_26",
+   "x": 38,
+   "y": 26,
+   "ding": "melisse",
+   "n": 3,
+   "offen": true
+  },
+  {
+   "id": "liget_47_40",
+   "x": 47,
+   "y": 40,
+   "ding": "hallball",
+   "n": 3,
+   "offen": false
+  },
+  {
+   "id": "liget_9_38",
+   "x": 9,
+   "y": 38,
+   "ding": "kernoel",
+   "n": 2,
+   "offen": false
+  }
+ ],
+ "tiere": [
+  {
+   "art": "spatz",
+   "x": 20,
+   "y": 17
+  },
+  {
+   "art": "spatz",
+   "x": 31,
+   "y": 16
+  },
+  {
+   "art": "spatz",
+   "x": 13,
+   "y": 39
+  },
+  {
+   "art": "spatz",
+   "x": 40,
+   "y": 39
+  },
+  {
+   "art": "spatz",
+   "x": 28,
+   "y": 41
+  },
+  {
+   "art": "spatz",
+   "x": 7,
+   "y": 24
+  }
+ ],
+ "name": "liget",
+ "w": 52,
+ "h": 46,
+ "objekte": [
+  {
+   "img": "bad_palast_tm6p0p6_w",
+   "x": 287,
+   "y": 224
+  },
+  {
+   "img": "schneehaufen",
+   "x": 286,
+   "y": 464
+  },
+  {
+   "img": "schneehaufen",
+   "x": 398,
+   "y": 432
+  },
+  {
+   "img": "schneehaufen",
+   "x": 510,
+   "y": 496
+  },
+  {
+   "img": "schneehaufen",
+   "x": 446,
+   "y": 528
+  },
+  {
+   "img": "schneehaufen",
+   "x": 334,
+   "y": 512
+  },
+  {
+   "img": "laterne_w",
+   "x": 176,
+   "y": 400
+  },
+  {
+   "img": "laterne_w",
+   "x": 176,
+   "y": 544
+  },
+  {
+   "img": "laterne_w",
+   "x": 640,
+   "y": 400
+  },
+  {
+   "img": "laterne_w",
+   "x": 640,
+   "y": 544
+  },
+  {
+   "img": "laterne_w",
+   "x": 272,
+   "y": 304
+  },
+  {
+   "img": "laterne_w",
+   "x": 544,
+   "y": 304
+  },
+  {
+   "img": "laterne_w",
+   "x": 64,
+   "y": 400
+  },
+  {
+   "img": "laterne_w",
+   "x": 64,
+   "y": 560
+  },
+  {
+   "img": "laterne_w",
+   "x": 768,
+   "y": 400
+  },
+  {
+   "img": "laterne_w",
+   "x": 768,
+   "y": 560
+  },
+  {
+   "img": "laterne_w",
+   "x": 256,
+   "y": 656
+  },
+  {
+   "img": "laterne_w",
+   "x": 416,
+   "y": 656
+  },
+  {
+   "img": "laterne_w",
+   "x": 576,
+   "y": 656
+  },
+  {
+   "img": "m1_abgang_w",
+   "x": 391,
+   "y": 688
+  },
+  {
+   "img": "schild_w",
+   "x": 462,
+   "y": 688
+  },
+  {
+   "img": "schild_w",
+   "x": 238,
+   "y": 288
+  },
+  {
+   "img": "langosstand_w",
+   "x": 681,
+   "y": 576
+  },
+  {
+   "img": "kosttisch_w",
+   "x": 135,
+   "y": 496
+  },
+  {
+   "img": "kosttisch_w",
+   "x": 135,
+   "y": 432
+  },
+  {
+   "img": "bank_w",
+   "x": 224,
+   "y": 592
+  },
+  {
+   "img": "bank_w",
+   "x": 352,
+   "y": 592
+  },
+  {
+   "img": "bank_w",
+   "x": 544,
+   "y": 592
+  },
+  {
+   "img": "bank_w",
+   "x": 48,
+   "y": 496
+  },
+  {
+   "img": "denkmal_w",
+   "x": 133,
+   "y": 688
+  },
+  {
+   "img": "denkmal_w",
+   "x": 677,
+   "y": 688
+  },
+  {
+   "img": "christbaum_w",
+   "x": 663,
+   "y": 368
+  },
+  {
+   "img": "foehre_w",
+   "x": 30,
+   "y": 141
+  },
+  {
+   "img": "foehre3_w",
+   "x": 96,
+   "y": 174
+  },
+  {
+   "img": "ahorn3_w",
+   "x": 159,
+   "y": 129
+  },
+  {
+   "img": "foehre_w",
+   "x": 193,
+   "y": 206
+  },
+  {
+   "img": "birke_w",
+   "x": 590,
+   "y": 192
+  },
+  {
+   "img": "ahorn2_w",
+   "x": 654,
+   "y": 145
+  },
+  {
+   "img": "birke_w",
+   "x": 719,
+   "y": 192
+  },
+  {
+   "img": "birke_w",
+   "x": 767,
+   "y": 127
+  },
+  {
+   "img": "ahorn_w",
+   "x": 62,
+   "y": 239
+  },
+  {
+   "img": "foehre2_w",
+   "x": 143,
+   "y": 237
+  },
+  {
+   "img": "birke_w",
+   "x": 687,
+   "y": 238
+  },
+  {
+   "img": "ahorn3_w",
+   "x": 747,
+   "y": 255
+  },
+  {
+   "img": "linde2_w",
+   "x": 11,
+   "y": 383
+  },
+  {
+   "img": "ahorn3_w",
+   "x": 11,
+   "y": 589
+  },
+  {
+   "img": "ahorn2_w",
+   "x": 766,
+   "y": 462
+  },
+  {
+   "img": "foehre2_w",
+   "x": 769,
+   "y": 607
+  },
+  {
+   "img": "linde_w",
+   "x": 125,
+   "y": 561
+  },
+  {
+   "img": "foehre_w",
+   "x": 673,
+   "y": 464
+  },
+  {
+   "img": "foehre3_w",
+   "x": 670,
+   "y": 512
+  },
+  {
+   "img": "linde3_w",
+   "x": 174,
+   "y": 672
+  },
+  {
+   "img": "linde2_w",
+   "x": 271,
+   "y": 686
+  },
+  {
+   "img": "birke_w",
+   "x": 525,
+   "y": 688
+  },
+  {
+   "img": "linde_w",
+   "x": 622,
+   "y": 673
+  },
+  {
+   "img": "ahorn3_w",
+   "x": 27,
+   "y": 673
+  },
+  {
+   "img": "linde_w",
+   "x": 748,
+   "y": 689
+  },
+  {
+   "img": "linde3_w",
+   "x": 78,
+   "y": 65
+  },
+  {
+   "img": "ahorn3_w",
+   "x": 219,
+   "y": 78
+  },
+  {
+   "img": "foehre2_w",
+   "x": 560,
+   "y": 94
+  },
+  {
+   "img": "ahorn2_w",
+   "x": 734,
+   "y": 64
+  },
+  {
+   "img": "ahorn2_w",
+   "x": -1,
+   "y": 33
+  },
+  {
+   "img": "linde2_w",
+   "x": 45,
+   "y": 33
+  },
+  {
+   "img": "linde_w",
+   "x": 91,
+   "y": 33
+  },
+  {
+   "img": "foehre2_w",
+   "x": 144,
+   "y": 32
+  },
+  {
+   "img": "foehre3_w",
+   "x": 193,
+   "y": 29
+  },
+  {
+   "img": "ahorn_w",
+   "x": 239,
+   "y": 30
+  },
+  {
+   "img": "foehre2_w",
+   "x": 285,
+   "y": 29
+  },
+  {
+   "img": "foehre_w",
+   "x": 333,
+   "y": 33
+  },
+  {
+   "img": "foehre_w",
+   "x": 384,
+   "y": 31
+  },
+  {
+   "img": "ahorn2_w",
+   "x": 428,
+   "y": 31
+  },
+  {
+   "img": "foehre3_w",
+   "x": 481,
+   "y": 33
+  },
+  {
+   "img": "foehre3_w",
+   "x": 528,
+   "y": 32
+  },
+  {
+   "img": "ahorn_w",
+   "x": 571,
+   "y": 29
+  },
+  {
+   "img": "linde3_w",
+   "x": 623,
+   "y": 32
+  },
+  {
+   "img": "foehre2_w",
+   "x": 673,
+   "y": 29
+  },
+  {
+   "img": "foehre_w",
+   "x": 721,
+   "y": 33
+  },
+  {
+   "img": "foehre3_w",
+   "x": 769,
+   "y": 32
+  },
+  {
+   "img": "foehre3_w",
+   "x": 17,
+   "y": 49
+  },
+  {
+   "img": "foehre2_w",
+   "x": 64,
+   "y": 49
+  },
+  {
+   "img": "foehre3_w",
+   "x": 95,
+   "y": 45
+  },
+  {
+   "img": "linde_w",
+   "x": 108,
+   "y": 48
+  },
+  {
+   "img": "linde2_w",
+   "x": 158,
+   "y": 45
+  },
+  {
+   "img": "foehre_w",
+   "x": 207,
+   "y": 49
+  },
+  {
+   "img": "foehre_w",
+   "x": 256,
+   "y": 49
+  },
+  {
+   "img": "ahorn3_w",
+   "x": 268,
+   "y": 49
+  },
+  {
+   "img": "linde3_w",
+   "x": 302,
+   "y": 49
+  },
+  {
+   "img": "foehre_w",
+   "x": 353,
+   "y": 45
+  },
+  {
+   "img": "foehre_w",
+   "x": 397,
+   "y": 48
+  },
+  {
+   "img": "foehre_w",
+   "x": 449,
+   "y": 45
+  },
+  {
+   "img": "foehre_w",
+   "x": 478,
+   "y": 45
+  },
+  {
+   "img": "linde_w",
+   "x": 495,
+   "y": 47
+  },
+  {
+   "img": "ahorn3_w",
+   "x": 541,
+   "y": 45
+  },
+  {
+   "img": "foehre3_w",
+   "x": 592,
+   "y": 48
+  },
+  {
+   "img": "linde3_w",
+   "x": 639,
+   "y": 45
+  },
+  {
+   "img": "foehre3_w",
+   "x": 653,
+   "y": 49
+  },
+  {
+   "img": "foehre3_w",
+   "x": 686,
+   "y": 45
+  },
+  {
+   "img": "linde3_w",
+   "x": 733,
+   "y": 45
+  },
+  {
+   "img": "ahorn_w",
+   "x": 781,
+   "y": 49
+  },
+  {
+   "img": "ahorn2_w",
+   "x": -20,
+   "y": 61
+  },
+  {
+   "img": "linde_w",
+   "x": -5,
+   "y": 65
+  },
+  {
+   "img": "ahorn_w",
+   "x": 780,
+   "y": 65
+  },
+  {
+   "img": "linde3_w",
+   "x": 796,
+   "y": 64
+  },
+  {
+   "img": "foehre3_w",
+   "x": -3,
+   "y": 78
+  },
+  {
+   "img": "ahorn2_w",
+   "x": 781,
+   "y": 97
+  },
+  {
+   "img": "foehre_w",
+   "x": 800,
+   "y": 94
+  },
+  {
+   "img": "ahorn2_w",
+   "x": -19,
+   "y": 111
+  },
+  {
+   "img": "linde_w",
+   "x": 795,
+   "y": 110
+  },
+  {
+   "img": "linde3_w",
+   "x": -3,
+   "y": 125
+  },
+  {
+   "img": "linde2_w",
+   "x": 779,
+   "y": 143
+  },
+  {
+   "img": "linde_w",
+   "x": -21,
+   "y": 161
+  },
+  {
+   "img": "foehre2_w",
+   "x": 0,
+   "y": 157
+  },
+  {
+   "img": "foehre_w",
+   "x": 799,
+   "y": 158
+  },
+  {
+   "img": "foehre_w",
+   "x": 1,
+   "y": 173
+  },
+  {
+   "img": "foehre3_w",
+   "x": 781,
+   "y": 192
+  },
+  {
+   "img": "foehre_w",
+   "x": -18,
+   "y": 207
+  },
+  {
+   "img": "foehre3_w",
+   "x": 800,
+   "y": 205
+  },
+  {
+   "img": "linde3_w",
+   "x": -5,
+   "y": 224
+  },
+  {
+   "img": "linde3_w",
+   "x": -4,
+   "y": 239
+  },
+  {
+   "img": "ahorn2_w",
+   "x": 779,
+   "y": 241
+  },
+  {
+   "img": "foehre_w",
+   "x": -18,
+   "y": 257
+  },
+  {
+   "img": "linde_w",
+   "x": 799,
+   "y": 254
+  },
+  {
+   "img": "linde_w",
+   "x": -1,
+   "y": 368
+  },
+  {
+   "img": "ahorn_w",
+   "x": 781,
+   "y": 381
+  },
+  {
+   "img": "foehre_w",
+   "x": -15,
+   "y": 399
+  },
+  {
+   "img": "foehre_w",
+   "x": 800,
+   "y": 401
+  },
+  {
+   "img": "foehre3_w",
+   "x": 1,
+   "y": 414
+  },
+  {
+   "img": "foehre2_w",
+   "x": 782,
+   "y": 433
+  },
+  {
+   "img": "foehre2_w",
+   "x": 797,
+   "y": 433
+  },
+  {
+   "img": "foehre2_w",
+   "x": -16,
+   "y": 449
+  },
+  {
+   "img": "ahorn3_w",
+   "x": 796,
+   "y": 445
+  },
+  {
+   "img": "linde2_w",
+   "x": -2,
+   "y": 463
+  },
+  {
+   "img": "ahorn_w",
+   "x": 779,
+   "y": 477
+  },
+  {
+   "img": "linde3_w",
+   "x": -18,
+   "y": 493
+  },
+  {
+   "img": "foehre_w",
+   "x": -3,
+   "y": 496
+  },
+  {
+   "img": "ahorn_w",
+   "x": 797,
+   "y": 494
+  },
+  {
+   "img": "foehre3_w",
+   "x": -2,
+   "y": 511
+  },
+  {
+   "img": "foehre3_w",
+   "x": 781,
+   "y": 525
+  },
+  {
+   "img": "linde3_w",
+   "x": -17,
+   "y": 542
+  },
+  {
+   "img": "linde3_w",
+   "x": 795,
+   "y": 541
+  },
+  {
+   "img": "foehre_w",
+   "x": 1,
+   "y": 558
+  },
+  {
+   "img": "linde2_w",
+   "x": 783,
+   "y": 573
+  },
+  {
+   "img": "foehre2_w",
+   "x": -15,
+   "y": 590
+  },
+  {
+   "img": "ahorn3_w",
+   "x": 799,
+   "y": 589
+  },
+  {
+   "img": "foehre2_w",
+   "x": 1,
+   "y": 606
+  },
+  {
+   "img": "foehre_w",
+   "x": 797,
+   "y": 607
+  },
+  {
+   "img": "foehre2_w",
+   "x": -16,
+   "y": 622
+  },
+  {
+   "img": "linde3_w",
+   "x": 780,
+   "y": 621
+  },
+  {
+   "img": "linde3_w",
+   "x": -19,
+   "y": 641
+  },
+  {
+   "img": "foehre_w",
+   "x": 801,
+   "y": 641
+  },
+  {
+   "img": "ahorn3_w",
+   "x": -21,
+   "y": 653
+  },
+  {
+   "img": "linde3_w",
+   "x": -1,
+   "y": 656
+  },
+  {
+   "img": "linde_w",
+   "x": 783,
+   "y": 672
+  },
+  {
+   "img": "linde2_w",
+   "x": -19,
+   "y": 687
+  },
+  {
+   "img": "linde3_w",
+   "x": 796,
+   "y": 685
+  },
+  {
+   "img": "linde_w",
+   "x": -20,
+   "y": 702
+  },
+  {
+   "img": "foehre2_w",
+   "x": 1,
+   "y": 704
+  },
+  {
+   "img": "foehre3_w",
+   "x": 16,
+   "y": 721
+  },
+  {
+   "img": "linde2_w",
+   "x": 60,
+   "y": 719
+  },
+  {
+   "img": "foehre_w",
+   "x": 93,
+   "y": 720
+  },
+  {
+   "img": "foehre2_w",
+   "x": 112,
+   "y": 721
+  },
+  {
+   "img": "foehre2_w",
+   "x": 160,
+   "y": 718
+  },
+  {
+   "img": "ahorn3_w",
+   "x": 172,
+   "y": 717
+  },
+  {
+   "img": "linde_w",
+   "x": 203,
+   "y": 721
+  },
+  {
+   "img": "foehre_w",
+   "x": 240,
+   "y": 721
+  },
+  {
+   "img": "linde3_w",
+   "x": 252,
+   "y": 719
+  },
+  {
+   "img": "foehre_w",
+   "x": 527,
+   "y": 717
+  },
+  {
+   "img": "ahorn3_w",
+   "x": 541,
+   "y": 718
+  },
+  {
+   "img": "foehre_w",
+   "x": 590,
+   "y": 721
+  },
+  {
+   "img": "foehre_w",
+   "x": 637,
+   "y": 717
+  },
+  {
+   "img": "linde3_w",
+   "x": 686,
+   "y": 718
+  },
+  {
+   "img": "linde2_w",
+   "x": 732,
+   "y": 717
+  },
+  {
+   "img": "foehre_w",
+   "x": 753,
+   "y": 717
+  },
+  {
+   "img": "foehre_w",
+   "x": 765,
+   "y": 719
+  },
+  {
+   "img": "foehre2_w",
+   "x": 784,
+   "y": 719
+  },
+  {
+   "img": "ahorn2_w",
+   "x": 797,
+   "y": 719
+  },
+  {
+   "img": "foehre_w",
+   "x": -19,
+   "y": 737
+  },
+  {
+   "img": "linde2_w",
+   "x": 29,
+   "y": 736
+  },
+  {
+   "img": "ahorn3_w",
+   "x": 79,
+   "y": 736
+  },
+  {
+   "img": "linde_w",
+   "x": 123,
+   "y": 737
+  },
+  {
+   "img": "linde3_w",
+   "x": 159,
+   "y": 734
+  },
+  {
+   "img": "foehre2_w",
+   "x": 175,
+   "y": 737
+  },
+  {
+   "img": "foehre_w",
+   "x": 189,
+   "y": 734
+  },
+  {
+   "img": "foehre3_w",
+   "x": 222,
+   "y": 735
+  },
+  {
+   "img": "linde2_w",
+   "x": 271,
+   "y": 737
+  },
+  {
+   "img": "linde2_w",
+   "x": 510,
+   "y": 737
+  },
+  {
+   "img": "foehre3_w",
+   "x": 528,
+   "y": 735
+  },
+  {
+   "img": "ahorn2_w",
+   "x": 555,
+   "y": 733
+  },
+  {
+   "img": "foehre_w",
+   "x": 607,
+   "y": 735
+  },
+  {
+   "img": "linde3_w",
+   "x": 652,
+   "y": 736
+  },
+  {
+   "img": "ahorn3_w",
+   "x": 699,
+   "y": 736
+  },
+  {
+   "img": "ahorn2_w",
+   "x": 749,
+   "y": 735
+  },
+  {
+   "img": "ahorn3_w",
+   "x": 798,
+   "y": 734
+  },
+  {
+   "img": "busch3_w",
+   "x": 139,
+   "y": 32
+  },
+  {
+   "img": "busch3_w",
+   "x": 187,
+   "y": 32
+  },
+  {
+   "img": "busch3_w",
+   "x": 427,
+   "y": 32
+  },
+  {
+   "img": "busch3_w",
+   "x": 523,
+   "y": 32
+  },
+  {
+   "img": "busch2_w",
+   "x": 43,
+   "y": 48
+  },
+  {
+   "img": "busch3_w",
+   "x": 203,
+   "y": 48
+  },
+  {
+   "img": "busch3_w",
+   "x": 395,
+   "y": 48
+  },
+  {
+   "img": "busch3_w",
+   "x": 587,
+   "y": 48
+  },
+  {
+   "img": "busch2_w",
+   "x": 619,
+   "y": 48
+  },
+  {
+   "img": "busch3_w",
+   "x": 683,
+   "y": 48
+  },
+  {
+   "img": "busch2_w",
+   "x": 11,
+   "y": 256
+  },
+  {
+   "img": "zaun_u_w",
+   "x": 0,
+   "y": 272
+  },
+  {
+   "img": "zaun_u_w",
+   "x": 816,
+   "y": 272
+  },
+  {
+   "img": "zaun_o_w",
+   "x": 0,
+   "y": 288
+  },
+  {
+   "img": "zaun_o_w",
+   "x": 816,
+   "y": 288
+  },
+  {
+   "img": "zaun_o_w",
+   "x": 0,
+   "y": 304
+  },
+  {
+   "img": "zaun_o_w",
+   "x": 816,
+   "y": 304
+  },
+  {
+   "img": "busch3_w",
+   "x": -5,
+   "y": 320
+  },
+  {
+   "img": "zaun_o_w",
+   "x": 816,
+   "y": 320
+  },
+  {
+   "img": "hecke_r_1_w",
+   "x": 320,
+   "y": 720
+  },
+  {
+   "img": "hecke_lr_0_w",
+   "x": 336,
+   "y": 720
+  },
+  {
+   "img": "hecke_lr_2_w",
+   "x": 352,
+   "y": 720
+  },
+  {
+   "img": "hecke_lr_1_w",
+   "x": 368,
+   "y": 720
+  },
+  {
+   "img": "hecke_lr_0_w",
+   "x": 384,
+   "y": 720
+  },
+  {
+   "img": "hecke_lr_2_w",
+   "x": 400,
+   "y": 720
+  },
+  {
+   "img": "hecke_lr_1_w",
+   "x": 416,
+   "y": 720
+  },
+  {
+   "img": "hecke_lr_0_w",
+   "x": 432,
+   "y": 720
+  },
+  {
+   "img": "hecke_lr_2_w",
+   "x": 448,
+   "y": 720
+  },
+  {
+   "img": "hecke_lr_1_w",
+   "x": 464,
+   "y": 720
+  },
+  {
+   "img": "hecke_lr_0_w",
+   "x": 480,
+   "y": 720
+  },
+  {
+   "img": "hecke_l_2_w",
+   "x": 496,
+   "y": 720
+  },
+  {
+   "img": "busch3_w",
+   "x": 683,
+   "y": 720
+  },
+  {
+   "img": "busch3_w",
+   "x": 731,
+   "y": 720
+  }
+ ],
+ "lichter": [
+  {
+   "x": 408,
+   "y": 186,
+   "r": 80,
+   "c": "ffd08a"
+  },
+  {
+   "x": 337,
+   "y": 192,
+   "r": 50,
+   "c": "ffd08a"
+  },
+  {
+   "x": 479,
+   "y": 192,
+   "r": 50,
+   "c": "ffd08a"
+  },
+  {
+   "x": 184,
+   "y": 362,
+   "r": 70,
+   "c": "ffb858"
+  },
+  {
+   "x": 184,
+   "y": 506,
+   "r": 70,
+   "c": "ffb858"
+  },
+  {
+   "x": 648,
+   "y": 362,
+   "r": 70,
+   "c": "ffb858"
+  },
+  {
+   "x": 648,
+   "y": 506,
+   "r": 70,
+   "c": "ffb858"
+  },
+  {
+   "x": 280,
+   "y": 266,
+   "r": 70,
+   "c": "ffb858"
+  },
+  {
+   "x": 552,
+   "y": 266,
+   "r": 70,
+   "c": "ffb858"
+  },
+  {
+   "x": 72,
+   "y": 362,
+   "r": 70,
+   "c": "ffb858"
+  },
+  {
+   "x": 72,
+   "y": 522,
+   "r": 70,
+   "c": "ffb858"
+  },
+  {
+   "x": 776,
+   "y": 362,
+   "r": 70,
+   "c": "ffb858"
+  },
+  {
+   "x": 776,
+   "y": 522,
+   "r": 70,
+   "c": "ffb858"
+  },
+  {
+   "x": 264,
+   "y": 618,
+   "r": 70,
+   "c": "ffb858"
+  },
+  {
+   "x": 424,
+   "y": 618,
+   "r": 70,
+   "c": "ffb858"
+  },
+  {
+   "x": 584,
+   "y": 618,
+   "r": 70,
+   "c": "ffb858"
+  },
+  {
+   "x": 396,
+   "y": 646,
+   "r": 36,
+   "c": "fff0c8"
+  },
+  {
+   "x": 450,
+   "y": 646,
+   "r": 36,
+   "c": "fff0c8"
+  },
+  {
+   "x": 711,
+   "y": 548,
+   "r": 44,
+   "c": "ffc070"
+  },
+  {
+   "x": 158,
+   "y": 463,
+   "r": 50,
+   "c": "ffb45a"
+  },
+  {
+   "x": 158,
+   "y": 399,
+   "r": 50,
+   "c": "ffb45a"
+  },
+  {
+   "x": 164,
+   "y": 634,
+   "r": 40,
+   "c": "ffd878"
+  },
+  {
+   "x": 708,
+   "y": 634,
+   "r": 40,
+   "c": "ffd878"
+  },
+  {
+   "x": 695,
+   "y": 304,
+   "r": 74,
+   "c": "ffd890"
+  },
+  {
+   "x": 695,
+   "y": 344,
+   "r": 50,
+   "c": "ffd890"
+  }
+ ],
+ "solid": [
+  "####################################################",
+  "####################################################",
+  "####.####..#.######.#..#.##..#.##..#####.####.######",
+  "##....#........................................#..##",
+  "##.............#..................................##",
+  "##..................................#.............##",
+  "##................................................##",
+  "##.........#.....................................###",
+  "##.#......................................#.......##",
+  "##................................................##",
+  "##.....#..........................................##",
+  "##....................................#.......#...##",
+  "##...........#....###############.................##",
+  "##................#######.#######.................##",
+  "##...#....#.................................#.....##",
+  "##..............................................#..#",
+  "#..................................................#",
+  "#..............#...................................#",
+  "#................#................#................#",
+  "#..................................................#",
+  "#..................................................#",
+  "#..................................................#",
+  "##........................................###.....##",
+  "###...............................................##",
+  "##..#......#............................#.......#.##",
+  "##................................................##",
+  "##.......#...............##.......................##",
+  "##................................................##",
+  "##................##.......................#.....###",
+  "##................................................##",
+  "##.###...#......................##................##",
+  "##...................##....................#......##",
+  "##..........................##....................##",
+  "##.........#............................#.........##",
+  "##..#....#......................................#.##",
+  "##.........................................###....##",
+  "###...........###.....###.........###.............##",
+  "##...............................................###",
+  "##................................................##",
+  "##................................................##",
+  "##..............#.........#.........#.............##",
+  "##.#........#...........................#.........##",
+  "##......#####.....#.....######....#.......#####.#.##",
+  "##................................................##",
+  "####################################################",
+  "####################################################"
+ ],
+ "boden": [
+  "....................................................",
+  "....................................................",
+  "....................................................",
+  "....................................................",
+  "....................................................",
+  "....................................................",
+  "....................................................",
+  "....................................................",
+  "....................................................",
+  "....................................................",
+  "....................................................",
+  "....................................................",
+  "....................................................",
+  "....................................................",
+  ".................pppppppppppppppppp.................",
+  ".................pppppppppppppppppp.................",
+  ".................pppppppppppppppppp.................",
+  ".................pppppppppppppppppp.................",
+  "..,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,..",
+  "..,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,..",
+  "..,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,..",
+  "......,..................,...................,......",
+  "......,....ssssssssssssssssssssssssssssss....,......",
+  "......,....ssssssssssssssssssssssssssssss....,......",
+  "......,....ssseeeeeeeeeeeeeeeeeeeeeeeesss....,......",
+  "......,....sseeeeeeeeeeeeeeeeeeeeeeeeeess....,......",
+  "......,....sseeeeeeeeeeeeeeeeeeeeeeeeeess....,......",
+  "......,....sseeeeeeeeeeeeeeeeeeeeeeeeeess....,......",
+  "......,....sseeeeeeeeeeeeeeeeeeeeeeeeeess....,......",
+  "......,....sseeeeeeeeeeeeeeeeeeeeeeeeeess....,......",
+  "......,....sseeeeeeeeeeeeeeeeeeeeeeeeeess....,......",
+  "......,....sseeeeeeeeeeeeeeeeeeeeeeeeeess....,......",
+  "......,....sseeeeeeeeeeeeeeeeeeeeeeeeeess....,......",
+  "......,....ssseeeeeeeeeeeeeeeeeeeeeeeesss....,......",
+  "......,....ssssssssssssssssssssssssssssss....,......",
+  "......,....ssssssssssssssssssssssssssssss....,......",
+  "......,......................................,......",
+  "......,......................................,......",
+  "......,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,......",
+  "......,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,......",
+  "......................pppppppp......................",
+  "......................pppppppp......................",
+  "......................pppppppp......................",
+  "......................pppppppp......................",
+  "....................................................",
+  "...................................................."
+ ],
+ "zone": [
+  "....................................................",
+  "....................................................",
+  "....................................................",
+  "....................................................",
+  "....................................................",
+  "....................................................",
+  ".............................................hhh....",
+  "............................................hhhh....",
+  ".....h......................................hhhh....",
+  ".....hh..hhh................................hhhhh...",
+  "..hhhh...hhhh..........................hhh...hhh....",
+  "..hhhh...hhh............................hhh.........",
+  "...hhh..................................hhh.........",
+  "......................................hhhhh.........",
+  ".......................................hhh..........",
+  "....................................................",
+  "....................................................",
+  "....................................................",
+  "....................................................",
+  "....................................................",
+  "....................................................",
+  "....................................................",
+  "....................................................",
+  "....................................................",
+  "....................................................",
+  "....................................................",
+  "..hhh.........................................h.....",
+  "..hhh.........................................hh....",
+  "..hhh.........................................hh....",
+  "...h..........................................hh....",
+  "..............................................hh....",
+  "..............................................hh....",
+  "..............................................h.....",
+  "....................................................",
+  "....................................................",
+  "....................................................",
+  "....................................................",
+  "....................................................",
+  "....................................................",
+  "....................................................",
+  "..............h................h....................",
+  "..............h...............hhh...................",
+  "..............hhh..............h....hhh.............",
+  ".............hhhh...................hhhh............",
+  "..............hhh...................hhh.............",
+  "...................................................."
+ ]
+}               {
  "musik": "dorf",
  "innen": true,
  "texte": [
@@ -33866,7 +36510,7 @@ y": 672
    "y": 6,
    "wer": "",
    "t": [
-    "Käsnudeln für zwei. Eine ist angebissen. Der Abdruck hat sehr viele Zähne."
+    "Kasnudeln für zwei. Eine ist angebissen. Der Abdruck hat sehr viele Zähne."
    ]
   },
   {
@@ -33874,7 +36518,7 @@ y": 672
    "y": 6,
    "wer": "",
    "t": [
-    "Käsnudeln für zwei. Eine ist angebissen. Der Abdruck hat sehr viele Zähne."
+    "Kasnudeln für zwei. Eine ist angebissen. Der Abdruck hat sehr viele Zähne."
    ]
   },
   {
@@ -33882,7 +36526,7 @@ y": 672
    "y": 6,
    "wer": "",
    "t": [
-    "Käsnudeln für zwei. Eine ist angebissen. Der Abdruck hat sehr viele Zähne."
+    "Kasnudeln für zwei. Eine ist angebissen. Der Abdruck hat sehr viele Zähne."
    ]
   },
   {
@@ -34003,7 +36647,7 @@ y": 672
    "blick": "f",
    "skript": "ausruhen",
    "t": [
-    "Wirt: Früher hat man ihm Ochsen hingestellt. Heute kriegt er Käsnudeln. Er ist ruhiger geworden.",
+    "Wirt: Früher hat man ihm Ochsen hingestellt. Heute kriegt er Kasnudeln. Er ist ruhiger geworden.",
     "Wirt/ernst: Wenn der Nebel steht, stell ich einen Teller hinters Haus. In der Früh ist er leer. Und abgewaschen.",
     "Wirt: Setz dich. Du schaust aus, als wärst du ihm schon nachgegangen."
    ],
@@ -34153,10 +36797,40 @@ y": 672
   "...............",
   "..............."
  ]
-}    {
+}        {
  "musik": "linz",
  "innen": false,
  "texte": [
+  {
+   "x": 25,
+   "y": 20,
+   "wer": "",
+   "t": [
+    ""
+   ],
+   "skript": "zs_schiff_linz",
+   "wenn": "kap5_ende"
+  },
+  {
+   "x": 26,
+   "y": 20,
+   "wer": "",
+   "t": [
+    ""
+   ],
+   "skript": "zs_schiff_linz",
+   "wenn": "kap5_ende"
+  },
+  {
+   "x": 27,
+   "y": 20,
+   "wer": "",
+   "t": [
+    ""
+   ],
+   "skript": "zs_schiff_linz",
+   "wenn": "kap5_ende"
+  },
   {
    "x": 66,
    "y": 30,
@@ -34908,23 +37582,23 @@ y": 672
    "seite": true
   },
   {
-   "x": 2,
-   "y": 39,
+   "x": 6,
+   "y": 42,
    "wer": "",
    "t": [],
    "skript": "parkbank",
    "seite": true
   },
   {
-   "x": 3,
-   "y": 39,
+   "x": 7,
+   "y": 42,
    "wer": "",
    "t": [],
    "skript": "parkbank"
   },
   {
-   "x": 4,
-   "y": 39,
+   "x": 8,
+   "y": 42,
    "wer": "",
    "t": [],
    "skript": "parkbank",
@@ -35197,6 +37871,15 @@ y": 672
  ],
  "npcs": [
   {
+   "id": "zs_ottilie_l",
+   "bild": "nb_locken",
+   "x": 29,
+   "y": 21,
+   "blick": "f",
+   "skript": "zs_ottilie_linz",
+   "wenn": "kap5_ende"
+  },
+  {
    "id": "brugger_l",
    "bild": "brugger",
    "x": 65,
@@ -35391,7 +38074,7 @@ y": 672
       30
      ],
      [
-      "grottix",
+      "ferrux",
       30
      ],
      [
@@ -35521,8 +38204,8 @@ y": 672
   {
    "id": "l_frau",
    "bild": "besucherin",
-   "x": 43,
-   "y": 38,
+   "x": 44,
+   "y": 39,
    "blick": "f",
    "t": [
     "Frau: Mein Mann und ich haben seit elf Tagen nicht gestritten. Kein einziges Mal.",
@@ -35540,8 +38223,8 @@ y": 672
   {
    "id": "l_pens",
    "bild": "pensionist",
-   "x": 52,
-   "y": 39,
+   "x": 54,
+   "y": 40,
    "blick": "l",
    "t": [
     "Pensionist: Der Zug um 14 Uhr 12 ist um 14 Uhr 12 gekommen. In Österreich! Da stimmt doch was nicht.",
@@ -35676,6 +38359,27 @@ y": 672
    "bis": "ton4"
   },
   {
+   "id": "wq_erna",
+   "bild": "erna",
+   "x": 13,
+   "y": 22,
+   "blick": "f",
+   "wenn": "kap5_ende",
+   "zeit": "nacht",
+   "sitz": 5,
+   "skript": "wq_erna"
+  },
+  {
+   "id": "wq_glostahl",
+   "bild": "echo_glostahl",
+   "x": 15,
+   "y": 22,
+   "blick": "s",
+   "wenn": "wq_l_fertig",
+   "zeit": "nacht",
+   "skript": "wq_glostahl_heim"
+  },
+  {
    "id": "l_trainer",
    "bild": "heidi",
    "x": 69,
@@ -35686,7 +38390,7 @@ y": 672
     "bild": "heidi",
     "team": [
      [
-      "klecksli",
+      "ferrux",
       28
      ],
      [
@@ -35835,6 +38539,105 @@ y": 672
     "Eine Absperrung mit mintgrünem Band: „Hafen. Zutritt nur im Takt.“",
     "Der Mitarbeiter dahinter schaut auf die Uhr. Nicht auf dich. Auf die Uhr."
    ]
+  },
+  {
+   "x0": 29,
+   "y0": 36,
+   "x1": 29,
+   "y1": 36,
+   "ding": 1,
+   "stumm": 1,
+   "bis": "ton4"
+  },
+  {
+   "x0": 45,
+   "y0": 36,
+   "x1": 45,
+   "y1": 36,
+   "ding": 1,
+   "stumm": 1,
+   "bis": "ton4"
+  },
+  {
+   "x0": 29,
+   "y0": 41,
+   "x1": 29,
+   "y1": 41,
+   "ding": 1,
+   "stumm": 1,
+   "bis": "ton4"
+  },
+  {
+   "x0": 45,
+   "y0": 41,
+   "x1": 45,
+   "y1": 41,
+   "ding": 1,
+   "stumm": 1,
+   "bis": "ton4"
+  },
+  {
+   "x0": 10,
+   "y0": 41,
+   "x1": 10,
+   "y1": 41,
+   "ding": 1,
+   "stumm": 1,
+   "bis": "ton4"
+  },
+  {
+   "x0": 10,
+   "y0": 22,
+   "x1": 10,
+   "y1": 22,
+   "ding": 1,
+   "stumm": 1,
+   "bis": "ton4"
+  },
+  {
+   "x0": 50,
+   "y0": 22,
+   "x1": 50,
+   "y1": 22,
+   "ding": 1,
+   "stumm": 1,
+   "bis": "ton4"
+  },
+  {
+   "x0": 24,
+   "y0": 11,
+   "x1": 24,
+   "y1": 11,
+   "ding": 1,
+   "stumm": 1,
+   "bis": "ton4"
+  },
+  {
+   "x0": 18,
+   "y0": 34,
+   "x1": 18,
+   "y1": 34,
+   "ding": 1,
+   "stumm": 1,
+   "bis": "ton4"
+  },
+  {
+   "x0": 23,
+   "y0": 34,
+   "x1": 23,
+   "y1": 34,
+   "ding": 1,
+   "stumm": 1,
+   "bis": "ton4"
+  },
+  {
+   "x0": 27,
+   "y0": 34,
+   "x1": 27,
+   "y1": 34,
+   "ding": 1,
+   "stumm": 1,
+   "bis": "ton4"
   }
  ],
  "beginn": [
@@ -36561,22 +39364,42 @@ y": 672
    "y": 212
   },
   {
-   "img": "gelaender_r",
+   "img": "gelaender_m",
    "x": 528,
    "y": 336
   },
   {
-   "img": "gelaender_r",
+   "img": "gelaender_m",
    "x": 528,
    "y": 212
   },
   {
+   "img": "gelaender_r",
+   "x": 544,
+   "y": 336
+  },
+  {
+   "img": "gelaender_r",
+   "x": 544,
+   "y": 212
+  },
+  {
    "img": "gelaender_l",
-   "x": 640,
+   "x": 624,
    "y": 336
   },
   {
    "img": "gelaender_l",
+   "x": 624,
+   "y": 212
+  },
+  {
+   "img": "gelaender_m",
+   "x": 640,
+   "y": 336
+  },
+  {
+   "img": "gelaender_m",
    "x": 640,
    "y": 212
   },
@@ -36759,6 +39582,12 @@ y": 672
    "img": "lastkahn",
    "x": 126,
    "y": 288
+  },
+  {
+   "img": "schiff_voll",
+   "x": 337,
+   "y": 322,
+   "wenn": "kap5_ende"
   },
   {
    "img": "bahnhof",
@@ -36946,7 +39775,7 @@ y": 672
   },
   {
    "img": "lautsprecher",
-   "x": 191,
+   "x": 159,
    "y": 672,
    "bis": "ton4"
   },
@@ -37021,7 +39850,7 @@ y": 672
   {
    "img": "schirm",
    "x": 511,
-   "y": 688
+   "y": 704
   },
   {
    "img": "blumentopf",
@@ -37075,8 +39904,8 @@ y": 672
   },
   {
    "img": "bank",
-   "x": 32,
-   "y": 640
+   "x": 96,
+   "y": 688
   },
   {
    "img": "bank",
@@ -38057,6 +40886,21 @@ y": 672
    "y": 464
   },
   {
+   "img": "rand_troglo_0",
+   "x": 0,
+   "y": 480
+  },
+  {
+   "img": "rand_troglo_0",
+   "x": 0,
+   "y": 496
+  },
+  {
+   "img": "rand_troglo_0",
+   "x": 0,
+   "y": 512
+  },
+  {
    "img": "rand_trogl_0",
    "x": 0,
    "y": 544
@@ -38610,7 +41454,7 @@ y": 672
   "##########################################################################",
   "#.#.#.#####.######.#######.###.#........############.##########..........#",
   "#.................#.............#...........................###..........#",
-  "#####...................#...............#....#..........................##",
+  "#####...................................#....#..........................##",
   "###################################....###################......#...#....#",
   "###################################....###################################",
   "###################################....###################################",
@@ -38621,28 +41465,28 @@ y": 672
   "###################################....###################################",
   "###################################....###################...###..##...###",
   "#.............................................................#...#......#",
-  "#...#.....#.###.#....###....#..............####...#.....................##",
+  "#...#.......###.#....###....#..............####.........................##",
   "#..........................................................#.............#",
   "#.......................................................#............#...#",
   "#..................................#..#......................#....#......#",
   "#.........................................................#..............#",
-  "#...###..................................................................#",
-  "##########...................................................###..#...#.##",
-  "##########................................................................",
-  "##########.........................#..#...........................###.....",
+  "#........................................................................#",
+  "#............................................................###..#...#.##",
+  "#.........................................................................",
+  "#..................................#..#...........................###.....",
   "##########................................................................",
   "##########..#####################.......################....#.............",
   "#####.####..##.#####.#############.....##################...............##",
-  "#..............#..#...##.#.#....#........#......#.......#.....#....###...#",
+  "#..............#......#..#......#........#......#.......#.....#....###...#",
   "#......####......................#......#...............#..............#.#",
-  "#.##............###....####..#...............#..####.....................#",
+  "#.##............###....####.....................####.....................#",
   "#............#.........####.....................####.......#.............#",
   "#......###..........................###.................................##",
-  "#.###.......#.......................###.............................#....#",
+  "#...........#.......................###.............................#....#",
   "#........................................###..................#..........#",
-  "#..#........#................#...............#.....###.................#.#",
-  "#...............................###..............................#.......#",
-  "#...#.............#...........#.............#...........#...###......#####",
+  "#..#...............................................###.................#.#",
+  "#.....###........................................................#.......#",
+  "#...#.............#...........#.###.........#...........#...#........#####",
   "#.........................###...............................###..........#",
   "#........................................................................#",
   "#........................................................................#",
@@ -38760,7 +41604,7 @@ y": 672
   "..........................................................................",
   ".........................................................................."
  ]
-}    {
+}  {
  "musik": "linz",
  "innen": true,
  "texte": [
@@ -40052,7 +42896,7 @@ y": 672
       40
      ],
      [
-      "kranolf",
+      "rotorkan",
       41
      ],
      [
@@ -40086,7 +42930,7 @@ y": 672
     "bild": "wanderer",
     "team": [
      [
-      "schneckerl",
+      "reifhart",
       40
      ],
      [
@@ -40528,7 +43372,7 @@ y": 672
   },
   {
    "img": "laterne_w",
-   "x": 288,
+   "x": 320,
    "y": 288
   },
   {
@@ -40803,7 +43647,7 @@ y": 672
    "c": "ffb858"
   },
   {
-   "x": 296,
+   "x": 328,
    "y": 250,
    "r": 70,
    "c": "ffb858"
@@ -40833,7 +43677,7 @@ y": 672
   "##.......##.......................##......#.##",
   "##..........................................##",
   "##................#...................##....##",
-  "##.#..............#...........#.............##",
+  "##.#................#.........#.............##",
   "##..................................#....#..##",
   "##..........................................##",
   "##............################################",
@@ -40965,7 +43809,7 @@ y": 672
   "..............................................",
   ".............................................."
  ]
-}       {
+}        {
  "musik": "sperrgebiet",
  "innen": false,
  "texte": [
